@@ -4,7 +4,7 @@ What to install, what changes when you start a colony, and where to find everyth
 @@summary Load Harmony, Taran Magic Framework and World of Naruto before NFRP World (Giddy-Up recommended). Give each ninja a build, buy techniques with Training Points in the Learn techniques window, and use the one-year truce (60 days) to train and research scribe arts and ninja alchemy. Area techniques hit allies too.
 
 ## Install
-- Play on **RimWorld 1.7**: in Steam, RimWorld's Properties → Betas → **unstable**. NFRP World is made and tested there, not on 1.6.
+- Play on **RimWorld 1.7**. It is now released, so you no longer need to select the unstable beta. NFRP World does not support 1.6.
 - Subscribe to [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077), [Taran Magic Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3527502876), [World of Naruto](https://steamcommunity.com/sharedfiles/filedetails/?id=3025338958) and [Giddy-Up](https://steamcommunity.com/sharedfiles/filedetails/?id=3674332861), then NFRP World.
 - Load order: Harmony, Taran Magic Framework, World of Naruto, (Giddy-Up if you use it), NFRP World.
 - Giddy-Up is recommended: with it, NFRP World's big tame beasts are mounts and riders on flying creatures get a **Fly** order. Without it, creatures simply can't be ridden. See [Mounts and flying](mounts-and-flying.html).
@@ -15,7 +15,7 @@ What to install, what changes when you start a colony, and where to find everyth
 - The Kazeraikou clan was created by Marii from NFRP and is used with her permission. Other technique and clan material comes from the NFRP community archive.
 - Optional: **Show Me Your Hands** shows hands on weapons. NFRP World sets the hand positions for all of its weapons and adds its own hands for technique poses, so pawns never show four hands.
 - Known compatibility: NFRP World guards against errors from Surveillance Shift and Alpha Memes when its summons and golems are on the map, and gives its generated pawns a world tile so SimpleLeadership doesn't complain.
-- The mod works in new and existing saves. Factions that are missing from an old world are added when you load it.
+- Keep a backup before updating an existing save. Missing NFRP factions can be added when you load an older world. Recent fixes cover fame auras, deferred gene checks and stale Food Variety references; this does not guarantee compatibility with every modlist.
 
 ## Your first ninja
 - A pawn needs the **Chakra** trait to use techniques: clan genes, ninja backstories and village ninja have it; children awaken it in the academy and adults with a sensei. See [Becoming a ninja](becoming-a-ninja.html).
@@ -23,8 +23,8 @@ What to install, what changes when you start a colony, and where to find everyth
 - Learned techniques show in World of Naruto's ability window, in the Ninjutsu, Clan and other tabs. Each technique has ranks from D to S. Ninja earn **Training Points** and spend them in the **Learn techniques** window; higher ranks need a higher class. See [Training Points](training-points.html).
 - Many trees open only with their **tree scroll**; reading it also teaches the tree's first technique. See [Tree scrolls](tree-scrolls.html).
 - Tree and technique names read Japanese first, with the English meaning in brackets, for example Irekawari (body switch). NFRP's own invented names, the fighting styles, summons and a few clan trees keep theirs.
-- Pawns born into a clan (a gene or xenotype) get that clan's tree for free. See [Clans and bloodlines](bloodlines.html).
-- Some trees are open to every ninja from the start: Summoning arts, Contract bonds and the crafting arts. Medical ninjutsu is open too, but only up to D rank; higher ranks need a Medical Specialist build.
+- Clan membership and bloodline genes open their associated trees. Some clans can also be joined through initiation or a ritual; they are not all inherited genes. See [Clans and bloodlines](bloodlines.html).
+- Some trees are open to every ninja from the start: Summoning arts, Contract bonds and the crafting arts. Medical ninjutsu requires a Medical Specialist build, including D rank.
 
 ## Ninja steps (tips)
 - Over the first five days, five short **Ninja steps** letters explain the ninja build, the technique window and the ways to learn, the ninja world panel, the war and the truce, and ranks and exams.

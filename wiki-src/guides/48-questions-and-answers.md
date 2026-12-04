@@ -4,7 +4,7 @@ Short answers to the questions players ask most, with links to the full guide.
 @@summary Quick answers: what to install, how a colonist becomes a ninja, how to learn techniques and elements, where the rare arts come from, why villages attack, how standing and permits work, playing without guns, children and clans, and how to report a bug.
 
 ## Starting out
-- **What do I need?** Harmony, Taran Magic Framework and World of Naruto, loaded in that order before NFRP World. Giddy-Up is recommended for riding. RimWorld 1.6 or 1.7. See [Getting started](getting-started.html).
+- **What do I need?** Harmony, Taran Magic Framework and World of Naruto, loaded in that order before NFRP World. Giddy-Up is recommended for riding. RimWorld 1.7 (now released). See [Getting started](getting-started.html).
 - **Do I need the DLCs?** No. Some parts use them when they're there: village standing and permits need **Royalty**, the academy and children's inheritance need **Biotech**, ninja ideoligion rituals need **Ideology**, and the Odyssey biomes get our creatures and herbs.
 - **Can I add it to an existing save?** Yes. Factions missing from an old world are added when you load it.
 - **Which scenario should I pick?** The Founding for a normal start, The Founding: two masters for an easy one, The Missing-nin for a hard one. See [Scenarios](getting-started.html#scenarios).
@@ -37,7 +37,7 @@ Short answers to the questions players ask most, with links to the full guide.
 - **Where do the new creatures and herbs live?** Each in its own biomes, some much rarer than others. The [creatures](../creatures.html) and [plants](../plants.html) pages list them.
 
 ## Children and clans (Biotech)
-- **Are clan genes inherited?** Yes, all of them, element genes too. A gene both parents carry always passes on; one parent's gene passes half the time. Grafted bloodlines don't.
+- **Are bloodlines inherited?** Biological bloodlines and element genes can be inherited. Clan membership is separate and can also come from initiation or a ritual. Grafted bloodlines are not inherited. See [Clans and bloodlines](bloodlines.html).
 - **Can a child have two clans?** Yes, for example Ryuugan and Nara. Both work.
 - **What about Uchiha and Hyuuga?** The Sharingan, Byakugan and Ryuugan block each other. A child of two eye clans always gets at least one eye; if they inherit both, one stays dormant and can pass to the next generation. See [Becoming a ninja](becoming-a-ninja.html#children-and-inheritance-biotech).
 

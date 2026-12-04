@@ -34,15 +34,15 @@ A ninja without a [build](builds.html) uses the row of their strongest World of 
 ## Armour points
 NFRP's "anime defence": the ability to take outrageous blows and keep fighting. Every ninja has a pool of armour points, shown in the health tab ("armour points 34 / 50") and the [Shinobi tab](fame-bingo-book-and-rivals.html#the-shinobi-tab).
 
-- **They come first:** violent damage takes armour points before it wounds. 1 point soaks 0.2 damage. A blow bigger than what's left breaks through, less what the points took. A shield belt still takes a blow first.
+- **They come first:** violent damage takes armour points before it wounds. 1 point soaks **2.7 damage**. A blow bigger than what's left breaks through, less what the points took. A shield belt still takes a blow first.
 - **How many:** by build and class points (the handbook's base armour points):
 
 | Build | 1 class point | 5 | each point more | 20 (S class) |
 |---|---|---|---|---|
-| Ninjutsu, Genjutsu or Clan Master | 20 | 40 | +4 | 100 (soaks 20) |
-| Other specialists | 30 | 60 | +6 | 150 (soaks 30) |
-| Taijutsu specialist | 40 | 80 | +8 | 200 (soaks 40) |
-| Taijutsu Master | 50 | 100 | +10 | 250 (soaks 50) |
+| Ninjutsu, Genjutsu or Clan Master | 20 | 40 | +4 | 100 (soaks 270) |
+| Other specialists | 30 | 60 | +6 | 150 (soaks 405) |
+| Taijutsu specialist | 40 | 80 | +8 | 200 (soaks 540) |
+| Taijutsu Master | 50 | 100 | +10 | 250 (soaks 675) |
 
 - **Rest:** as in the handbook's Rest and Recovery, an **extended rest** (6 hours asleep or meditating, once in 12 hours) brings them all back, and every **hour without being hit** brings back as many as Indomitable Fortitude, or the Fortitude save if that is higher (at least 1).
 - Enemy ninja have them too, so raids with ninja take longer to wear down.

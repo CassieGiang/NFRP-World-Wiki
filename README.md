@@ -4,7 +4,7 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 
 **Wiki:** https://cassiegiang.github.io/NFRP-World-Wiki/
 
-Requires Harmony, Taran Magic Framework and World of Naruto (load in that order, then NFRP World). Giddy-Up is recommended for riding. RimWorld 1.6 and 1.7.
+Requires Harmony, Taran Magic Framework and World of Naruto (load in that order, then NFRP World). Giddy-Up is recommended for riding. RimWorld 1.7.
 
 ## This repository
 - `docs/`: the wiki, a static site served by GitHub Pages. It is generated from the mod's own files.
@@ -16,3 +16,7 @@ For RimWorld 1.7, include the installed Kedōin and young tailed-beast definitio
 
 ## Credits
 The Kazeraikou clan was created by Marii from NFRP and is used with her permission. Technique and clan material from the Naruto Forum Role-play (NFRP) community archive. Built on World of Naruto and Taran Magic Framework.
+
+## Catalog baseline (4 December 2026)
+
+Refreshed through installed u706-local on RimWorld 1.7.5028 rev893. The input snapshot includes shared 1.6-directory content and 1.7 overrides, with the mod's XML patches applied before generation. Do not treat the historical folder name as 1.6 support. Static cards report authored XML; runtime rules and progression are described in the guides.

@@ -1,0 +1,1858 @@
+{
+  "reviewed": "2026-12-04",
+  "content_through": "u706-local",
+  "upstream_source": "f0720a918b5ca7291e36f2162fbe71ac932e5173 (u701) plus documented local fixes u702-u706",
+  "runtime": "RimWorld 1.7.5028 rev893",
+  "installed_main_sha256": "1cfff91a250ca4013ab2b026a2d873d893f684ebacd55eab3ce4c0289acb6d83",
+  "recovery_revision": "e68a79232d59a4aff77a9d4b62685919be85e825",
+  "input_files": [
+    {
+      "path": "1.6\\Defs\\KZ_Abilities.xml",
+      "sha256": "0c76f82b02bcc50150debad227780d0fade38924d989562451ba59ee31e7bc05"
+    },
+    {
+      "path": "1.6\\Defs\\KZ_Apparel.xml",
+      "sha256": "7a52bfd6eb60a23699c491d85cc89a70f22a345c12c24c40b3b89ab325a1aee9"
+    },
+    {
+      "path": "1.6\\Defs\\KZ_Genes.xml",
+      "sha256": "69c520dca3dbecb11a62b99b84ee22527c33d392aef77b1a43a7f10fa2e1c6df"
+    },
+    {
+      "path": "1.6\\Defs\\KZ_Hediffs.xml",
+      "sha256": "2ac0f58ab2d1f5e00bc2294b61c14a7958f28fda0d1d334e046dcfbf5abf49f5"
+    },
+    {
+      "path": "1.6\\Defs\\KZ_StormExtra.xml",
+      "sha256": "c78deaa9d13f38503262f983a776555912e5283d7c70e8c84567df341a749d07"
+    },
+    {
+      "path": "1.6\\Defs\\KZ_Things.xml",
+      "sha256": "0f067ca8d3829c3d37361fd67f7acf74d36aedb33b6e47524ca141a6b37d79f9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_aburame.xml",
+      "sha256": "8579b53f12b15fe653128c7d7d6e64b6eeb331da9f91ffdb0e6c10be29d72c95"
+    },
+    {
+      "path": "1.6\\Defs\\NF_aburame_Things.xml",
+      "sha256": "58d253c8bdfff58d39be1008637dae76c3969fb4dbc82039049b2189c4a8036f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_alchemy.xml",
+      "sha256": "df8d09907916e58dc0547507c05d73fbcb8ae2256169fa786703d6fc98ddff6c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_arch2.xml",
+      "sha256": "32974cfd19a400a0d6d166a673d9a3828e6be1a8087e8d94ab534674da39d25f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_arch2_books.xml",
+      "sha256": "e17087160a233fb4b0e394f0aacc7bd7eb789ccede8db4363b48f5fb75c16387"
+    },
+    {
+      "path": "1.6\\Defs\\NF_arch3.xml",
+      "sha256": "6ff1bc7001c8666ebf1150b223a977e5016ce80bb2efe41cb79fed391559bf2a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_arch3_creatures.xml",
+      "sha256": "fa0a1443110389fdaf43f6a30664238587516a68ab1b21499786aafd25d7d175"
+    },
+    {
+      "path": "1.6\\Defs\\NF_arch3_rooms.xml",
+      "sha256": "bed87026d5bb30eae6e7a04a3d5e6c485bcd99433324594b93f91b9ba52767d9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_arch4_gates.xml",
+      "sha256": "cabd39c3ba9871533850204ab8c33a19c3049744d53183e65cd2d939f694d8c0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_backstories.xml",
+      "sha256": "dcfa99897476f7b67fb6cc121fcc57b736a5e9975a364f8175c8526cb08b15b1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_bingo.xml",
+      "sha256": "8698bfdaf17b70487025efad08a5a8794bf84ee22dbe443ca06729a4ff094025"
+    },
+    {
+      "path": "1.6\\Defs\\NF_bloodline.xml",
+      "sha256": "d7d9ecfd0b10e1720096e4959b6ae18e6e434b423bdc51f143a70587ceadba02"
+    },
+    {
+      "path": "1.6\\Defs\\NF_bonding.xml",
+      "sha256": "b16ca19fb994871ab5180c2f351a41a982df68a5ec6fa190b55c3c27a2dc9134"
+    },
+    {
+      "path": "1.6\\Defs\\NF_break.xml",
+      "sha256": "0b29c565dcd64b5768d86ddf6a66394664b42e1f5e2580adc0fc98e270ae750a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_builds.xml",
+      "sha256": "061c4d10f650b3380f699f9b6b74f55aae86c9c13016662aa7b3ed62dfdd8c94"
+    },
+    {
+      "path": "1.6\\Defs\\NF_cedar_lattice_door.xml",
+      "sha256": "fc75b81e238842ec8181d7febd1bb4579a0f41c997db54742ce2e75a5a3f5a53"
+    },
+    {
+      "path": "1.6\\Defs\\NF_chakra_blades_hand.xml",
+      "sha256": "269fe5cfc459d93ae79a5caee6ab5e3294628b992aed8204e3798b60615c5229"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans.xml",
+      "sha256": "6c6031e2ee8808d83fcaf3cad141b0f0382c3e1a8d77900e9e86a418eef34ece"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2.xml",
+      "sha256": "680408e6b30a50cf71230aad315053196958656178646115f2f3dec77337b19d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanDhenada.xml",
+      "sha256": "7083caa48be0beba53290ccec240018e19b13638fae5313e4bc418c260092721"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanDioskouri.xml",
+      "sha256": "a093511d3897513b1bf445e693a282249aba2e56f0e93c9dc32bdfdc03899a97"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanHitobitomae.xml",
+      "sha256": "31d4a1635b64220c15b21b4cf9e32fe87c90fd16d9d737b90f2d073e8d2676e2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanHyoushi.xml",
+      "sha256": "45a6fb8e528f9811a8fe9ae843ab45be167aff9aa72b19e8dc9d9ba0878d9a8a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanKamyuja.xml",
+      "sha256": "09e0c06e762133296dd68cd5da473d936b44db38373106d1285de2095e68d3b4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanKarinui.xml",
+      "sha256": "440e8f68180b3e69656e8b1aa0a9449c0492d93453db8fcfa7323de38dd3b414"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanKasuta.xml",
+      "sha256": "b381eac29139fe766ce7cae29405265adb0e53f9b4dbcd851c31e76896fa0e85"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanKedoin.xml",
+      "sha256": "0248d46f5e59419ab5c01c6b54480354f081025867afa863499248291c19e140"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanKishiyagi.xml",
+      "sha256": "fc92db923498cb6b0aea0ad433c448e988a626520e195b87825d1d4b7331ccc8"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanKitateha.xml",
+      "sha256": "645eb74afcea24afd2d5e1d23d9e786c911152f00a0355e95c9b15d29963a5c5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanLi.xml",
+      "sha256": "3e3c217bf2e942060a87b857c7964e5d468dfe5d9c4e9d9d062956cd20b7ce5d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanMabuki.xml",
+      "sha256": "4b3bac0f29124ed02036f52b243fd6627363761f82e28a1144d89d1fc5c23887"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanOnigami.xml",
+      "sha256": "2900cffdbc6d217fde4b3a75089ad7a52b9c99ba30ca002ee04de647962f9cc3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanRanzatsu.xml",
+      "sha256": "d371499d87ed56386003394359e973ace3f7f0d66120cd3ac2efb459c6482ab0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanRanzige.xml",
+      "sha256": "563a0c45dabaedfa726a411de355174e978e0fec35b56aff1d4d2783a265de65"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanTsubasa.xml",
+      "sha256": "e763650eb51800ee478f19ccfe8340565c393843649ccaaedf06f44bfbdebed2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_NF_ClanZassou.xml",
+      "sha256": "d0560720935b55564e0ccca89e7ee955b98a755ba53b2ca83e477964f148e903"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans2_Things.xml",
+      "sha256": "10f5343df2ea2fc94b8c08faa994bf413b8469da817f1e6a22e46eb46f33a1eb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanAirontoku.xml",
+      "sha256": "fadeccacaf2cb4872b472ab7ce6d83302c783d5d440a19e7bbdfb57caf27dbc2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanAkimichi.xml",
+      "sha256": "e0230cd5158bf51f2399a9d2681c82b80881f2aba246fb7409578aa718cc6864"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanHoshigaki.xml",
+      "sha256": "6b47d7d4e79923c07a43011e0fcd666b6e4a9d7fd34a96bb44058f6643f418a2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanKamizuru.xml",
+      "sha256": "364e9a04f7f7e12406c19715b05caa372feae94c4fb2056f1c15ad76c56f2a24"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanOgumo.xml",
+      "sha256": "8dd59a1a8eac57136a60b5116c9c4236a8fc199ce8af83e7962093089bf0b21f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanProtean.xml",
+      "sha256": "940f1d33669057ad3a42b37f9f82b8bc7482a94075ac84fa07cf9a5682e6e9f1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanToujitakumi.xml",
+      "sha256": "1d493c85ad1d22a466dbecdf4dd2626933bb90099ea70b00cf446f762e30c897"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_NF_ClanYamanaka.xml",
+      "sha256": "7a3ef566fc1a0b596cbada6acfcc83df0158a5db8ee24ac400f85b7163319226"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clans_Things.xml",
+      "sha256": "258d16f65b298494101c9e0d4f66783ea19388074f00cfe52660c25bd486bb5a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_clothes.xml",
+      "sha256": "cb2186e7576eb36a258d4131975c67a2dc97b6b8fa9449611c5fd03abe71269f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_Common.xml",
+      "sha256": "437192c0f94a283690cde2226cf7acdb477d0e0b6e6bd8d19ef07e2478a1ef1e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_crafting2.xml",
+      "sha256": "e2df7086a498615cf828360091b64c7227c2dc929675de4f4b098cd8fffcf8ba"
+    },
+    {
+      "path": "1.6\\Defs\\NF_crafting3.xml",
+      "sha256": "9230dc8d4af4f58e26bec8eabb2d33140ea883597efd5fee18dc105a0ac02e5f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_damage_chakra.xml",
+      "sha256": "6034d6228574cf571aafef7f7ad9ac49a7b5eba2513c6090cb28016e32bbb73f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_damage_elements.xml",
+      "sha256": "ce9d3b52ba441f50429ae91ecaa57d7f2a1e67fd99753d410275b83b8b6ae09f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements.xml",
+      "sha256": "a3d73d29e3b1b9337762c79139319540b726a8b8a966eae550b832fbd29bcc48"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2.xml",
+      "sha256": "f83e6323c7fcddf81254b7a45984335d72602ab052fa75a3a120752d367bbce0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsEarth.xml",
+      "sha256": "eda5e10e5cc8fcf489c09a8d611f3770ca646d113e7abb9ef4122e5d74e69d85"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsIce.xml",
+      "sha256": "d92f66733156c7b6b47b277a467e40c747d32b9e17f33ef4217d306230fb8166"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsLightning.xml",
+      "sha256": "0d9885a1eb783dfa86510ca67c0733db9dd8139c2d582a973159ebcb4f463f96"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsSand.xml",
+      "sha256": "4808a81bbbc2e8f55911c27883dd9de7d5f638fe14e2e24a90395cd313900a7d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsWater.xml",
+      "sha256": "2f818ecbe1b4885c32ce821dddbc7bc9fa3c132a10062feca154b03ce7255de1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsWind.xml",
+      "sha256": "3e1072f70499763cc227632f5e2555d67e7e5fe90948c2ed69564f0362118e04"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_NF_ArtsWood.xml",
+      "sha256": "5755cdbfefc5eade3298a599dc4274e65467f702e9eaa9a7c1b5cc41058b9947"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements2_Things.xml",
+      "sha256": "0224072f90b0e8b5e494ff3e4fe656090601d4897798bdd2bf4683b4e8657766"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements_NF_NinjutsuPaper.xml",
+      "sha256": "4e18f8d3337d179fd30e3e06df422383209a949b4cb3987f8057f248548ed4c9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_elements_Things.xml",
+      "sha256": "4f342ff1eec9975397dd87a96d0f93e91c49f26b145b44aed17acf8640ca6da5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_extras.xml",
+      "sha256": "63a681c1646c0f90f5029d5ce21d8afd0c2435a9194191a195b48a9dc8873bfb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_factions.xml",
+      "sha256": "4c88c1f644b39e0ebddf8e8bde2f4a0c246c2a15bb8ea48e41504ae1d7c0b952"
+    },
+    {
+      "path": "1.6\\Defs\\NF_fame.xml",
+      "sha256": "9e356f76b7e7908eac68505eb2b0cc3edaeb59d064aff6179e2b5adc28ded4a5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_fame_b.xml",
+      "sha256": "3fc21ca8ea7192e3727c534f6e7f034b54a62f191b504b793583f2c86bf9373f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_fame_c.xml",
+      "sha256": "0dd7c02f80c552e08d0674c67dd16ac86373cf2a34544d8076371efa1c347256"
+    },
+    {
+      "path": "1.6\\Defs\\NF_fx_more.xml",
+      "sha256": "686d84d7152dc37a08b043d2fce28079e810ba32fbc19e5f19892abe655d18cd"
+    },
+    {
+      "path": "1.6\\Defs\\NF_fxtheme.xml",
+      "sha256": "777287b8a583d349760652cfeb3293f032f91791b37c02887bc3479501483a40"
+    },
+    {
+      "path": "1.6\\Defs\\NF_gadgets.xml",
+      "sha256": "3ab36e3ec0f95db6176f851dc7536a4de4bcaeb099cbf8c91e84f37f67e58893"
+    },
+    {
+      "path": "1.6\\Defs\\NF_gear.xml",
+      "sha256": "2219a20a75647382f608a5d17f09f674a08110c388252da909be27f5f111b839"
+    },
+    {
+      "path": "1.6\\Defs\\NF_genjutsu.xml",
+      "sha256": "f0655dc47f58272fbe2638168e6525364727a69657772a351badd7a48204a0f5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_genjutsu_NF_GenCompulsion.xml",
+      "sha256": "faacc850d19c62126cda051f00bde81b9c944fbb80c0baba6059356ff46488b6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_genjutsu_NF_GenEnchantment.xml",
+      "sha256": "f35446078fddf38e445a24486b2b54e5567a8b1a9a558714094ff377aeab706a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_genjutsu_NF_GenNightmare.xml",
+      "sha256": "de4499fcd9d509038010595787d01c7f67891f423caf337072bcb8870daf9ec2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_genjutsu_Things.xml",
+      "sha256": "ec3106a14e72e0ad5870e33afb96957e5c268bda986e7abdade515d570f71d72"
+    },
+    {
+      "path": "1.6\\Defs\\NF_hands_smyh.xml",
+      "sha256": "8a5bc912d084751e4f9b574f7d9ba86a0e7080302840918532c48a8ee49e1a4a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_hiraishin_edo.xml",
+      "sha256": "b9738ba738ba40188ff57a301e516bc2cb1bb75a3adf866da0f9acc70850ea0d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_hyuuga.xml",
+      "sha256": "babd4102784a2d8530aec0e4b8340e5dbb6743d4a141bc535ed1bf6f4d21bd0e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_hyuuga_Things.xml",
+      "sha256": "a384b0516e919412a1b00f70b474cea4bf1a7124e558496f5d4458d02fead16f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_inuzuka.xml",
+      "sha256": "354957b0793cd07e5310c195f35ddeb8dd3ea1c57ca6aee1d262ac114c0b20ca"
+    },
+    {
+      "path": "1.6\\Defs\\NF_inuzuka_Things.xml",
+      "sha256": "6d505fde36bdce2f95fcbf7384e3400f031a5b96a4e032d996063718f523642c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_ironsand.xml",
+      "sha256": "91bff32b62f00cbbd96cf7bdc3a579280d3bdb5cd6a593818a4a379706d697c1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_ironsand_Things.xml",
+      "sha256": "12d5dddb0385f18748dc37d5f3bfb3c3f1171ea8bed1ccabb2c01af0af561280"
+    },
+    {
+      "path": "1.6\\Defs\\NF_items2.xml",
+      "sha256": "a147a17d74c39874a3310f92f7113a3626724255058f8a5537d5874f165ef07c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_items_phaseA.xml",
+      "sha256": "053bc6044791e2e905c61bd8f1db1aa8d522372db2cc1f0906327589162772e3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_items_Things.xml",
+      "sha256": "760b816d9956d23c94cb96eb37e5c005f7900e4b112cbcdbd1a8e2d30a0e377c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_japanese_architecture.xml",
+      "sha256": "53d922654cc2f0d2f00a0e7753953748295074271b345930cef8913cc50cdd68"
+    },
+    {
+      "path": "1.6\\Defs\\NF_kaguya.xml",
+      "sha256": "f2059454cb951837f5942446223d617f1182683504a2cc6442f5e7dc9a655340"
+    },
+    {
+      "path": "1.6\\Defs\\NF_kaguya_Things.xml",
+      "sha256": "fe8668eaff1ce2e5cbe090f07a817abc393cf4477e4e58517ffcb64145eb1b3e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_legend.xml",
+      "sha256": "c428f5608f19d216103da5efd969bd4cd4e2ce3c6b3e1d80f5d41d5abaf52a35"
+    },
+    {
+      "path": "1.6\\Defs\\NF_legendary_carry_hands.xml",
+      "sha256": "fe6ca4760b92763cece7a581a3527731f680891c70f56189bb1c9bf4cbe416e8"
+    },
+    {
+      "path": "1.6\\Defs\\NF_living.xml",
+      "sha256": "e2879ad15283eb2a9231b21da251e7f1412516926f0779669c93b18077add81d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_living3.xml",
+      "sha256": "86fcc88cf3e9604a7c3101e7d1766392530e1faf055712af348843528a97c9e9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_medical.xml",
+      "sha256": "f17ba246da3cc2a1d7e27613b7b8ed8a2a2eb72cbc41ac1fc23da79472dcf4e8"
+    },
+    {
+      "path": "1.6\\Defs\\NF_medical_Things.xml",
+      "sha256": "abb2faff6cef8a09db5bb78f4ca26114aec84f916dc46c0934044f260123ee3f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_missions.xml",
+      "sha256": "f41ca3ca8875d017b2b65ca4df7938348f7bdc61b8faa1fb930b9e56c3ae93a2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_names.xml",
+      "sha256": "f2752ae51634547485af95098b33d6de791f26993a3d2ebb4789aef3c2a87c74"
+    },
+    {
+      "path": "1.6\\Defs\\NF_nara.xml",
+      "sha256": "9825d1aaefaa6a12c057f065b1f499b10619c965d6d9f81efade8e6883a45670"
+    },
+    {
+      "path": "1.6\\Defs\\NF_nara_Things.xml",
+      "sha256": "90a36c198d843804f7c22c6bc1001ed702894a21ba725910188777c866df6661"
+    },
+    {
+      "path": "1.6\\Defs\\NF_onehand.xml",
+      "sha256": "bb9df90865287e7c3e22674789fabf2931f7e4c8e3249612741404e69d8b5760"
+    },
+    {
+      "path": "1.6\\Defs\\NF_procfx.xml",
+      "sha256": "8ded52e527a1a588d0fa3e17ba1fdcbd6391e21d8feefe6af819c311ee714e59"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions.xml",
+      "sha256": "4f07e8ebec90310d0c751c6b19e902ada213cc003a849c296321406d910c5e5c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions_NF_ProfANBU.xml",
+      "sha256": "decc33f88771a1b14e1147554449f781f42474a7866ea1b8758e403d3cebf8f1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions_NF_ProfSensor.xml",
+      "sha256": "545fa5659b24c082a4df41fde7023324b7b1e02b2bc3d7e005dddc0f9e27a7d6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions_NF_ProfSoulcaster.xml",
+      "sha256": "5341dc20ade5da60f93b67913f8cb3e13e6810b870c960954bd2b07b256b3267"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions_NF_ProfTrainer.xml",
+      "sha256": "54252a87b755c094f32c1a461bf2f3d5fb50ead7d195cafd0d1a337f36c88346"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions_NF_ProfVenator.xml",
+      "sha256": "189484c4a411e3bd2f3cc8f69feaf5fecda79d5decd4139fbadf1f0d592c3a3a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_professions_Things.xml",
+      "sha256": "ffbbae8278474fa025d070b891ae8636c5fd823a8d1ae128f514f5be73eda0c0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_research.xml",
+      "sha256": "923e71f5ef6e44ec99c639bdc8200407e94ca818a2ccce28f0273f38aa7c0e10"
+    },
+    {
+      "path": "1.6\\Defs\\NF_retreat.xml",
+      "sha256": "ee276f8eedc67b2e3950a57a5c652871b65bf9f87756585b9140c623f00c39b7"
+    },
+    {
+      "path": "1.6\\Defs\\NF_rivals.xml",
+      "sha256": "1344df351058a2db889f91b031b380bc8c4944612a598ae50dd677430e265100"
+    },
+    {
+      "path": "1.6\\Defs\\NF_samurai.xml",
+      "sha256": "c0fc6526d2e8975feecdb0694a2cf53ea5c821c813824b564fc3aa0164214918"
+    },
+    {
+      "path": "1.6\\Defs\\NF_scenario.xml",
+      "sha256": "aa079bf487a0ea154ddec248f3c16bd94cba9146ee45d3a42a097bc3e016f171"
+    },
+    {
+      "path": "1.6\\Defs\\NF_seals_Things.xml",
+      "sha256": "87c43960a6f6873925b11ecafc8d7aedcf4ec424d41d1d05f875224aa2eedcea"
+    },
+    {
+      "path": "1.6\\Defs\\NF_shoji_and_shutters.xml",
+      "sha256": "ca645da110a3bf30d5bd38e2bb7929f66493c0882f7a1dd54239fc0f2b9fe4ad"
+    },
+    {
+      "path": "1.6\\Defs\\NF_sig_schools.xml",
+      "sha256": "0cc20ad415dff4f50531977485779f9cde941e35f44d26761da2dfdaaedcc3ad"
+    },
+    {
+      "path": "1.6\\Defs\\NF_signature.xml",
+      "sha256": "bbffbb4c9863e3bad890ba0223356ccdf543eb3d8a619acfcd2a6bb63877deec"
+    },
+    {
+      "path": "1.6\\Defs\\NF_squadlive.xml",
+      "sha256": "fe28aa24f284025abecb9e0365562616746ff66fcbff35db73242cf3f60ccbf7"
+    },
+    {
+      "path": "1.6\\Defs\\NF_stances.xml",
+      "sha256": "2863d47d7861610d495be5a074f957c5a455d1cd1f26e3932f880a9036a862cf"
+    },
+    {
+      "path": "1.6\\Defs\\NF_storytellers.xml",
+      "sha256": "efb7b449066e4180c81d649b8714ee5f29bf25d183c77d41781cd476c90c7908"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles.xml",
+      "sha256": "aa2ea3b4b670fb34a0890c01c29a72eb2852df7aad204a62699af92d256c438d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleAikido.xml",
+      "sha256": "7363625e0dea61a7c6e225d380095a7afc633852ebbbdbd20e1c4c28433e399c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleArmiger.xml",
+      "sha256": "58886d4ef220bd0546296e1c1a964c11c6f6be65baf02a0c05672981845f0280"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleBojutsu.xml",
+      "sha256": "14cb6894c2c00b937ddbfecfe210dcf66fc6f7dcd586f2b1cd58b61468eb93aa"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleCapoeira.xml",
+      "sha256": "6ba49d7a8d021b17ce9815cf19bd877516cf6705b2e99ce4c66f27737e5951a1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleDrunken.xml",
+      "sha256": "6ae08953af5b562f7d291c4067b0a90e386ed21e45d1822f1c7f716ee3572de3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleGintsuki.xml",
+      "sha256": "cdca28618c96fa0d514b4e84327238d9594b22462c87415f51481edc07b0944a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleKamashi.xml",
+      "sha256": "f55fa8e09d4c6fb798aa77e635ce5d04eef39797a00941fedacf3a7fe894e13b"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleKempo.xml",
+      "sha256": "9ea940a011375c364088cda8afd919ff7ebe50fc86c76317b756cc628ff76469"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleKenseijin.xml",
+      "sha256": "23163bef06edabdfd43363da90be5d10f15c577962d0ce8ba744477ec8e69a95"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleKravMaga.xml",
+      "sha256": "694fa49a67ffa7eaee000080cbc98fa06c6e6c5f82563199d6377cb3d2164ad0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleKyokugoma.xml",
+      "sha256": "44d5ab8c69fc360c9e65c8aeb17f695bc356c3c1cb51c2b943d5262e1ba60882"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleKyusho.xml",
+      "sha256": "091cf1d30c8cddba6b771b7c2bf4959e860569af8eefb238dd3143f5d5fbd494"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleMarksman.xml",
+      "sha256": "8dffed94332daa92c22a02e801901daaeae35883abbfaa128974cdbf145543c6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleMuayThai.xml",
+      "sha256": "e375a8dabff0c573655be79b5a9536aacdab22dc8c56f6cd6e9f6c803638e668"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleRapier.xml",
+      "sha256": "d40ccb779c3863bd267d2a69f41205e8abcbedeb0f40719d6a388724ad17eaed"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleRedLeg.xml",
+      "sha256": "77dd3c0561691b1894b971854300ed8366845416f0ca4184b83dc4b71fb4b503"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleSantoryu.xml",
+      "sha256": "a97339e38bb1b10ff0a9d67238b699d1720865371879f33c130994f05566223f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleSkySkates.xml",
+      "sha256": "bde9456fef28808338ac636546ec7fdd9850f113ac346c6dc4ddc3e719d50655"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleTensora.xml",
+      "sha256": "10a1d4d58ebf4c1770485b7101386541fce7677908ebc5c187bb00375b0ba956"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleTessen.xml",
+      "sha256": "675cb3e679188c26f672818db2d5b693dbd571c285761f9e3d0f30d34a841ab6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleThrowing.xml",
+      "sha256": "c2a99f34c2625b9e39f0a5156c750328738ffdcd83f052e71a734530bbe5f6d1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleTonfa.xml",
+      "sha256": "eed801b3b326b085d329998f47f075752abdd58bfc4b249e5f4cb4fa80c43636"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleWeaver.xml",
+      "sha256": "4136a192c9d3e9a58e52d922946db76025404a3c9fdde9f86ba2ccd5e7a93c6f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_NF_StyleWrestling.xml",
+      "sha256": "a13b4e5c57b3a858f1e3455c2382b3694307e28837117496e6e668afe60cc834"
+    },
+    {
+      "path": "1.6\\Defs\\NF_styles_Things.xml",
+      "sha256": "befca0b51c1866243f75f2fbd711ce81a33d0e9b99484d4ebcad62f2f7e2915f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_summons.xml",
+      "sha256": "3403a41032e0b5e50024ac9b6e3dc5cf1e58f6e565fdad881759d030110a6482"
+    },
+    {
+      "path": "1.6\\Defs\\NF_swaps_u218.xml",
+      "sha256": "282f6814b83c6a68154d26a9f38a71898e9350a801ac1323e7eecbbb4f1a0184"
+    },
+    {
+      "path": "1.6\\Defs\\NF_toolkit.xml",
+      "sha256": "6b2f6b415ef8828aa6b13492965d40d942f4dbccd3b9a3ee349442013c7440fb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_traits.xml",
+      "sha256": "3e539e427df866a0084feecb8d4e49d0d7b09544d1768a1781e17f345db51ed5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u116_stunlooks.xml",
+      "sha256": "c668e5912e4021df003758455a89e7b598732b1a41254a4bac12f6499f890a1e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u223_clayblast.xml",
+      "sha256": "9b44974f5f60ccc69d20ba3356acd31243ca356568e943cf12936d5cd2f77b24"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u269_shinobi_style.xml",
+      "sha256": "0bee815f604618ccce9055ab57670e14726a7d1a907a96fbfec1ca726b5683d1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u293_goodwill.xml",
+      "sha256": "a6a7e0b56a51913f72e15eea4d9d22a1156434edff1d978323762678c4a5f825"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u33.xml",
+      "sha256": "2101551738907d4d2356c92a461e91106dfea80c91643627e8156d09cbd6f91f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u331_rare_arts.xml",
+      "sha256": "34e90c16d93cf1b84681bdbaedefd600956190618879be1040ed8bc3ac0a7551"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u335_village_standing.xml",
+      "sha256": "808fe075381067c90b2142d552b4806bf3ffa8369b834065a6f30e4a6ae53631"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u350_ideo_presets.xml",
+      "sha256": "d2b026fa497588c5fcefa781613b5a51daafcb7a9ef57bb01be36520d59c0152"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u358_animal_names.xml",
+      "sha256": "0d08eb83460628a304aaa51c24cc4c474efe4853e9180c77af8cba4a9e5575e9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u369_roost.xml",
+      "sha256": "9fe37b04d86417fd4786818874d7ba11942814ec6ad04db81ed401834b5ca77f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u414_shinobi_style2.xml",
+      "sha256": "4ac35327ff4083595b0a9ca71dd0b996464858c003225c76018d243760681b75"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u42.xml",
+      "sha256": "4fdd9490d05a749ce42ca6edfbf04f2d7ce3733b57b887941ea6cde5907ef7c9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u424_preservation.xml",
+      "sha256": "8571307eb1865bbf29b4565af7b0fa2b3c73f5d9e7ccb2033be6a8598c7ce433"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u430_lamp_oil.xml",
+      "sha256": "063c14f2fdd230f80a52f0f63d4407c9b7ee7bc195c924bc5700716ce09730a7"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u447_wanderers.xml",
+      "sha256": "c94142218e97a7fc7eadf20f29defc2ca8f9dcc5703b1c44bfd60aef7b91f8fb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u448_labs.xml",
+      "sha256": "2defbb7a07a2e379d8517fc3bf13b8c7e854eb7d8b6768929055c7754da3a632"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u454_chakra_power.xml",
+      "sha256": "ec944583ff288c0cc1460d8f285672409cab6395e1e8ba84f452de4d7b3106a7"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u459_gau.xml",
+      "sha256": "c78cd3fb89f5636beff0b383692307cf8367b0264a9a75002ae515ca6fcb7143"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u465_archive_b1.xml",
+      "sha256": "133e390842d86637d9bef69e5e33981839b75263d50f675ce3f5c374ca03d3bb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u465_archive_b2.xml",
+      "sha256": "1ddd37a5a0958b97f1dbbc063b10d3866b6587ca6071967a112fc20ecb9e87ac"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u465_archive_b3.xml",
+      "sha256": "4aaa81acdeded7651437fd302457022f1af188deeacc4441ace2aa3899d1ac16"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u465_archive_b4.xml",
+      "sha256": "2adbc0f97720134df4712efd2a07e20f6b0e6a0f6b07c4aaf28adf34ed0e4a25"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u465_archive_b5.xml",
+      "sha256": "8b8d7f5666efe886cc3c0f0b00aacff53f88dbb421293c677159e95afa43cf54"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u465_archive_b6.xml",
+      "sha256": "22942d3f738009264c2e8be07a9dff5df335c75e0a08ee6376e8fdb5acc399f0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u466_whip.xml",
+      "sha256": "128237e0882fa410213beb773034dd4cf35bc99be452b15db25745a86840f532"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u468_react.xml",
+      "sha256": "fa5b69e47b287852e51f0de1826292140123cbcbdaaddbe2b2a272530c82fdd8"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u469_mods.xml",
+      "sha256": "af6d5fd2748ee93bfaaed5dfdbd2376ec84ac84c9182a5dd4d1484c51b8f9a39"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u46_nature.xml",
+      "sha256": "0b60653ec59ac0c4db2e982edc76ed2a46aaf20e26f47198db3be36ca0691a61"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u46_train.xml",
+      "sha256": "11ba043cffea98104b546cc105549b1d8981c60d53a752e5d03494aab2c88a73"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u46_village.xml",
+      "sha256": "fa506fe311aae2e581b05ad5dbb22bdf227c97c5ed07711896469d81f4ea739a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u470_pools.xml",
+      "sha256": "97b2f4fe32e4e9f02247227f4222d29768d27f7428d7dd6f19269d0272d3928d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u472_stances.xml",
+      "sha256": "29e7c80ffde420c047b0c48b3fe16d3433e716dd93d8dba1cef8c579baf51631"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u473_clones.xml",
+      "sha256": "22b46c5d6ada545c65ed4b571ac191da260ab3762e3f3a24ca017ec1f7fc82fa"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u474_rituals.xml",
+      "sha256": "0d9458255eccc702ed498ba50ddb7fcd12fae649ce01cbc7b6615c80b5a1530c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u475_escapes.xml",
+      "sha256": "5b3502b9fbb6c5c11b5859a2d84afeb71e1ff6c09cf1910712d9dbf2aefd0cab"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u476_terrain.xml",
+      "sha256": "c0a7111e30ba5dc4331396101e4c792216646f5f64cf1e0a770711fe53411632"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u477_sense.xml",
+      "sha256": "798838aa343e1db68f48ca6b54adf81f7a5830d6a23c12bfc42d90d4193766d7"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u478_control.xml",
+      "sha256": "4f6367ed010b5c3b262252a856a6dd8d4bc342b4b62a8ff678b1c1befb640d2f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u479_oneoffs.xml",
+      "sha256": "fc12c6aa37fb90e6a79e73e5261cb4471d3ff00e557efc915f46720da9452ba3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u487.xml",
+      "sha256": "e62b42c1d5157c0107c70252c89f5bdff5351275c15e06134d45655d546feefe"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u48_life.xml",
+      "sha256": "3c6f55ffa6467dc363dc855c6ea08e7477495783d7a55bfb1e5a2406bee333f4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u48_panel.xml",
+      "sha256": "6556a1321f2b9f658e2ebf61e65b08c23d836ab404792bef3038b1da92111365"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u504_outworld.xml",
+      "sha256": "312b81a728a85612b3e12813f3731b660f3d8cacbdf8d3f907d3bde23a29e95b"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u507_tree_scrolls.xml",
+      "sha256": "f035f971402a2f2caf45723edc15ec7e75bb818197f27d27e819a1af8be16d80"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u50_combo.xml",
+      "sha256": "9900067e475333a3944eb71e94526e64be70f4d69f94ca42a5c864cc2b2524e4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u50_village.xml",
+      "sha256": "333e829f24226955b992c3437cd191d49352d866c833d6306a7d852fe0125b51"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u51_ideo.xml",
+      "sha256": "929ecb9f168813a19f55f9c1695bb85d896a9820368bc9cff64eb108142489b9"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u522_saves.xml",
+      "sha256": "9937f26882f97ddda6e1b1d6b36d6c64c63a1915dc33c04f4928ba966ee8e429"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u523_save_techniques.xml",
+      "sha256": "ed7dabcb6eec78e228ea3b1fb36a1162bbd6fbbb73897d5c9319498eb75c7ddc"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u524_impact.xml",
+      "sha256": "a3e3221d368c39de9009c525ecc255ce53deae91d4168b18a54155c9c95b142c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u528_impact_gear.xml",
+      "sha256": "3a782734b7cc20651e052ad6db69d739b1d967cb4f23121316254129e4ac1b01"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u52_beasts.xml",
+      "sha256": "8551d99a8763d557c5bd01c338e3fed27d438dff189a8c05b6ee86839ea70b97"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u52_endgame.xml",
+      "sha256": "0ee1b77aa184fde4f9e740d1f17c058310755464f525e7bccfff16612115e3f1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u52_life2.xml",
+      "sha256": "6db4e3b6c4f2bc873b48f421de311eb53bbf11f7bf54a8c24c9f76d2dd0d6de5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u52_onboard.xml",
+      "sha256": "6613cdda143b0ce9241ab24ab41c599023b8f10d6744878f2766be553932b7a0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u52_rituals.xml",
+      "sha256": "eca3428fb68fdda09092af1625345b7a25f5c64b51a606bbb78ab9a47bec53de"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u532_ability_damage.xml",
+      "sha256": "8db5e1a2bcc75cc786235e291414d996bdd8be0e1baeb5434800f8d9594b1108"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u535_chakra_sapped.xml",
+      "sha256": "3a1da5fb045462915abb5beacc3ddb4a389f192fc030fd6fd3ee97358c1030d5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u536_jashin.xml",
+      "sha256": "7bf45625797c6331f7a38538ecf061802229cd3768be6407a7cc916882a592f4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u536_phasec.xml",
+      "sha256": "0b9c0baa24ffe1e13ccddd922d91f63bb008502889af71f4874de76c3b50d95f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u538_puppets.xml",
+      "sha256": "ba7c4950b1d0a76f64ddede3b5b141162f7d54b0322a14c6cdc6a3a5a1d288d3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u53_beastarts.xml",
+      "sha256": "3af78d0fa6aa0d09aa7d59264865abc012cea65e8190542cbdfd85a08ab7e122"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u543_disposal.xml",
+      "sha256": "bca2be787d129171a4259af62f98c0f1416b3c6cc7f9ec6603d662c28f044357"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u548_genjutsu_g1.xml",
+      "sha256": "df58d6c84a609d69b1ba113336e399202e93731750046196c55c9078cbc78a45"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u549_genjutsu_g2.xml",
+      "sha256": "5d74d25b1fed203bd3c900f359304047844960a2b649f06654c35dcdd373a501"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u54_bajutsu.xml",
+      "sha256": "53369bb08707dd9106e406884b5bca767f185c3d8a028d8bdf8f21bd2b72cb17"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u550_goutetsu.xml",
+      "sha256": "e0cef2578527703c76f4cd209184a12a53edbe3c8569b89440e8590181ae235a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u551_massgrave.xml",
+      "sha256": "28fc20d1cba74d15b78bd2ef10477457bd5d0dfff07f40ca164de72f28c5e288"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u552_drunken.xml",
+      "sha256": "60fd86642af7975dd02f0d44a590f4893f136d52318ba0dcb77c8cafe7f6b1bd"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u553_muaythai.xml",
+      "sha256": "b83abb22263a2dcb7ceca9a9a3176076f8ec24f360f9c5dd9262580712584d8f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u556_rinnegan.xml",
+      "sha256": "4189b87048a8d467cdd3250569328cff33a7ba7aefdfcf3809a4fb96eb411767"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u557_redleg.xml",
+      "sha256": "51f36e8f8e455f74b4d53e2992932d45abb7562aa1416b880ced152a44feb6f6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u558_skyskates.xml",
+      "sha256": "1857539b76accf6c3006ddcda71ed953babab7533b6ed056f06b7e554e7825d4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u559_fire.xml",
+      "sha256": "e12f989db6470213b52d1fce54fb5608d95ac3fe195a285b9c2e6179194d1188"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u560_water_earth.xml",
+      "sha256": "7fe466dda47c2e19257386deef6988da0b8a57566c32d3a8931a3ab04335398c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u561_lightning.xml",
+      "sha256": "ac26a0d03b9a552c41b197f203be49e88b6027006455c7433fb5c4c6f0a9ffb5"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u562_wind.xml",
+      "sha256": "14c152781d89b1f6503154564114d0b91403ae94666d928877f01d53803b43f3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u563_ice.xml",
+      "sha256": "0df9bcd5b44d032fe1129f90f5197583792db529deee25ff9b3c6023198234e6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u564_wood.xml",
+      "sha256": "d5fba85a64ec1c4ec10a777401bed431d62e99e79a58c81a193c428a34cb8f2e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u565_sand.xml",
+      "sha256": "09df70cd2c169160074d023fc35ea4387a3366e4367992217a8a1d8bb43388fb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u566_crystal.xml",
+      "sha256": "6a8d3f9d986d4f25ab4cd814b7a01b0224e4737316d89751a0a6b7587223b124"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u567_paper.xml",
+      "sha256": "54898a9947ae9f0b26534074465df1893e99ff6d335761c089c3f52ed61d0bec"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u568_clans.xml",
+      "sha256": "9e594af0aee83d12f2d17c91ab35937553386026cfee50a7f220c8a2e1c3494a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u569_styles.xml",
+      "sha256": "df075d6f177146335840d30147a2b8cf5ef8c9743d35d3f8f4f621169b276dfb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u577_mangekyou.xml",
+      "sha256": "e85ea2c92e3a7f9880bb094caaeaaffe28541b386f363942d453c2e46cb25f6d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u612_gates.xml",
+      "sha256": "dd3e1d1459c8f03ad4dcf1450f6daf9e453cc213da448ba525fa60d25dc067ae"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u614_masteries.xml",
+      "sha256": "1c1880695f528bec04fcf05b6fcc85c331189723ca5e480ab3d6b189055448ef"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u615_perceptions.xml",
+      "sha256": "5927e01d116bb5ee3dd5e8346eebdc591a18d599c8881108505b91c819309567"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u618_leftovers.xml",
+      "sha256": "1e9d28bc1bf350bd4cb44e653b2a11c2eed93a805aa2195c9ca6483217b5e6bc"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u619_bloodlines.xml",
+      "sha256": "53d53909e91b6992b0f0c43d7e58317203cd5b693f3652a6c5e639f82dca3a3f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u620_traitperks.xml",
+      "sha256": "a385403488445b975ae5f8818c68390f4bfcaa01e4d942753a3d9cef8363740a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u621_hyuuga.xml",
+      "sha256": "57ba5d8460274d344d51200e62405d282f0d8048254a0fe5481feae6ee4ae0fa"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u648_kajiba.xml",
+      "sha256": "265b0d4579dcce654706ca28032bece0974002c7869064f09903550d98243b83"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u64_visual.xml",
+      "sha256": "79b514a6059b2b24bab61828ab9ba9fdbdbc0b90167b33b6890c68d85e592830"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u651_biju.xml",
+      "sha256": "863742570e99ad0d70d724fd22041fa9e9bfdf0b218c8a5b3a942d79c20ee90a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u656_chibaku_core.xml",
+      "sha256": "9d0202c77d8b13c9b5ebdc85432b31505e73d6c6618b63f26582aca90335a3fb"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u656_stasis_seal.xml",
+      "sha256": "4af668c71e0b1f62786fe427b5f53ce7f66cd01dbe685e7b50b8784e92453266"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u658_artisan_alchemy.xml",
+      "sha256": "634dadc8fe6d0cf13c6f01ea0bc7cc51fdfd0e9e7cd814a876a745a60d9bebdf"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u660_bard_medic.xml",
+      "sha256": "15696e471107845107e47b62869d8daf8df9d88cf535b42afd5a3be6ba69b5e4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u662_fire_earth.xml",
+      "sha256": "dffa46b50b58d42bd5b112e05fb800fb1260c750123f8d77424103fb50e9e68a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u663_releases_misc.xml",
+      "sha256": "1fd5fd98045e53c76f6e03101844599b468115e1d4efb5750faff8cfdc2c5d6e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u664_bloodlines.xml",
+      "sha256": "55871fbe7f24e5b5cc477e350aa5949468417826a6078012a3505d6415907397"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u665_zeriouja_wings.xml",
+      "sha256": "1e546da97f6d4338b85e35e63cc269fee90548de4b9bb101c00875e843ba0615"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u666_handvines.xml",
+      "sha256": "46b1e4b8d646cb86baee4427b0fb5ef0fb09f0e736f8ad70df605a6d7cd3b2f3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u667_hoshigaki.xml",
+      "sha256": "c3a540f101111f960e2f7cd4beca5ad958b6a15096890fc34258efdc8f332687"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u668_airontoku_karinui_mabuki.xml",
+      "sha256": "442c9c370f9d4beb748fa596d1ddeaf025c910ffa21e72b6bbc0d84fbb027432"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u671_kitateha_yokushin_hair.xml",
+      "sha256": "4e209ee8602f4dff46ead93e123b46548a25566f6f88cc97a17d59a84c0ff5b4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u672_clans.xml",
+      "sha256": "4e866d8b10c329518a41822b49713f14d9770b16ec72146b27108e3e08ba9145"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u673_leftovers.xml",
+      "sha256": "e9d25004366b5748f79182e99a76429e0382f488cf7e9b219c36e18aa838164a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u674_genjutsu.xml",
+      "sha256": "965c0a1d6530a980b514cf7377edcaf691f148c957e9c26409d6125411a9a66e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u676_boxing.xml",
+      "sha256": "77a48285718d46344acc5fd32ff38304f5f6efba7a12a00083b1151689d5b15b"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u677_kamashi_kyokugoma.xml",
+      "sha256": "ef13f237ea8fc1ef70a99b624d81b15640101681316d2f2e42ed2bf69127ab0f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u678_weaver_santoryu.xml",
+      "sha256": "65ec8d4ad63bb72d4f2121e706dc35a6e36dea334997299cbcf4f8a006542d78"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u679_styles.xml",
+      "sha256": "96bb8ed68bf69dc1e6abdcbabe9d1c880fa4accc06efb8fc8eeb2c7ab86e1ddf"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u680_styles.xml",
+      "sha256": "e800392e164b7f19ddad5e78e1825bd18e6668d5d50eeb161990c1d64ab219c2"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u681_styles.xml",
+      "sha256": "991233b5a8ce11644fa2af5da6f0199a6c2b376e9f470f943536ef4f3392ed86"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u682_cloud_sand.xml",
+      "sha256": "dbeac25f2cab079fc8dc794e14961d1b709766564fc79e2aff2baa920e16d1e1"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u687_suckers.xml",
+      "sha256": "9dddce8048af727764d83b1e952a1afd660a92cd9bb784b6211076170e131a4a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u688_living_weapon.xml",
+      "sha256": "aaf290de258cd51d04783c3ad2b1e0df8fa1f561df5334df252f363d2da6096c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u689_bfs.xml",
+      "sha256": "f3c51bf96b280686a59de6e6e3a7bb3b5910ff668c5e33550ed44b6ca39736e6"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u689_glow.xml",
+      "sha256": "00ef161c7d9978adcb31bab0780b6bb07f26fe48d2823d802b6cdf08dbc13cd4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u690_wires.xml",
+      "sha256": "ef43066117fbc30b8ca2744219798c389181bdf8439f848db6110ef4db9af9e7"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u691_aspects.xml",
+      "sha256": "8b5977dd8834c7f3826c9c560591102335c5dd771bd061331250e674733ac021"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u692_clay.xml",
+      "sha256": "f023b6bdf77ff839e4a1a4d6a2420326d2f5685981faea02e0a9f2e81b50e371"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u693_pens.xml",
+      "sha256": "c3a9b6f4c3ff7ae9dc8d253a6492ba6f26e14955b7344f97389c541ca6e61b3f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_u694_naiseru.xml",
+      "sha256": "4b66d35cb8faf07726a25c462a57fea84704c5fb69e672efb02b20552920d728"
+    },
+    {
+      "path": "1.6\\Defs\\NF_uchiha.xml",
+      "sha256": "f57d2dafc4534442e9838b340c98eea46675556c8b3a8405e3fdb042aa685d4b"
+    },
+    {
+      "path": "1.6\\Defs\\NF_uchiha_Things.xml",
+      "sha256": "50815cb03aacd60a3f0d3abd7c2f365bc33c0f8bed36556f59a8beccbe9af17f"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unfinished_scribing.xml",
+      "sha256": "668f3d36940771d72a6b488ce62d960ef747ed736f588fd474be10c4b10ba2e0"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai.xml",
+      "sha256": "56a6592e29c16c56cdd4b48f3ce0541c2266bc7bcea0c6c3003eda272cffa0cd"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiCombat.xml",
+      "sha256": "53cacf981c56de62d19391fa34d8c0441f056fd85fa251c290a23bd2efd1de6d"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiFeint.xml",
+      "sha256": "943538c4c7266f6048c601c7a1fb51190c416532be92e9a3c3c71baa34d6fa6c"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiJump.xml",
+      "sha256": "4bbb13995872b96233c17c0a5406c26cf20ee26f5b6fe2bb3a2d8cf397f94e7b"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiParry.xml",
+      "sha256": "f94261702eb3af2fe175839ac5a4d012004f86666f4ec584e550c20cb5befeef"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiPower.xml",
+      "sha256": "5416dc4131f6f6509234cb910db5b2830ed19f661e7c00fba9b2409415257675"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiTeam.xml",
+      "sha256": "059e5e5e0da4162549891f637ca16abb8eb91734c42ff715f1e940cbbd4fb89e"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiWeapon.xml",
+      "sha256": "e6e6fc80bc50837ff9212ed2c2fa0178868d93a112748209377e1939a87add42"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_NF_UTaiYouth.xml",
+      "sha256": "230be2c51fc3a00785aa5e55d5f3ad1b28eef8b0d6ee5fe87e0219effbb612ac"
+    },
+    {
+      "path": "1.6\\Defs\\NF_unitai_Things.xml",
+      "sha256": "e9ee5678949f898c0a64855b0fc779ff0b44e3613c5cc264a026f9ee2a3bf0c3"
+    },
+    {
+      "path": "1.6\\Defs\\NF_universal.xml",
+      "sha256": "a874ae6e92b1222eb533d37758ae474478f332ad37f3b5eb2e9fbdf3d0683d59"
+    },
+    {
+      "path": "1.6\\Defs\\NF_universal_NF_UnivEnhance.xml",
+      "sha256": "09785ed05e2b6d89008a2702667df0c68587c1c64eec0db5c12d689d9ca74a56"
+    },
+    {
+      "path": "1.6\\Defs\\NF_universal_NF_UnivShape.xml",
+      "sha256": "17ef0e59d22c87e3cf2843a8e1cb15d2020938bdc69e1668d1dc7ffc28c3a6f4"
+    },
+    {
+      "path": "1.6\\Defs\\NF_universal_Things.xml",
+      "sha256": "eb27ae16b2bc8b16343433f5af53b00d3da597b96085dc7239924f71d95b1ebf"
+    },
+    {
+      "path": "1.6\\Defs\\NF_weapon_held_hands.xml",
+      "sha256": "f08830e8f48776e8d200784e8fa227eb5865e4f4b535afab86bd3abc0f0da644"
+    },
+    {
+      "path": "1.6\\Defs\\NF_weapons_Things.xml",
+      "sha256": "ed0b8d5a8f40ce730488932efcc3fa6c41fe30bf1fdff1b59bb01845a158419a"
+    },
+    {
+      "path": "1.6\\Defs\\NF_weapons_u217.xml",
+      "sha256": "b14f060453c2554de7914eb4be503caba278b3519e4cbaaf0fee1f75ef585197"
+    },
+    {
+      "path": "1.6\\Defs\\NF_world1.xml",
+      "sha256": "9cfd35990c10aee3ee91e69378bbc8e5c561be5a2289aa7535031df831831886"
+    },
+    {
+      "path": "1.6\\Defs\\NF_world2.xml",
+      "sha256": "59e4a1ac06b5c1a46a833f524071b4f688140a11c428bfd8ffc4ac373aecee94"
+    },
+    {
+      "path": "1.7\\Defs\\FlyingCreatureRigs.xml",
+      "sha256": "20c189dea1ba89c7b6416c75c0ae9e4ed119529e97e9a3b822a7074892c2b968"
+    },
+    {
+      "path": "1.7\\Defs\\NF_AikidoReleaseExpansion.xml",
+      "sha256": "85fd5243f4404a326b7e65fe0a57dda68ef1608f2f17eff5ed199e920c931934"
+    },
+    {
+      "path": "1.7\\Defs\\NF_BoxingReleaseExpansion.xml",
+      "sha256": "41d29734de2b04238068fa87c7e1abc89e4ff879f117062e34cf29ebd433d7cb"
+    },
+    {
+      "path": "1.7\\Defs\\NF_ClanVisualReleaseExpansion.xml",
+      "sha256": "7c7b925e5158e21b38cde8b2104a3a6d6edce146f68296db4914ca78bf6bc1b8"
+    },
+    {
+      "path": "1.7\\Defs\\NF_CrystalReleaseExpansion.xml",
+      "sha256": "3a79f6c070ebd4d55c2c7ef4d6a8131248eb406eea4d5b00c249a0ec2638ac20"
+    },
+    {
+      "path": "1.7\\Defs\\NF_EarthReleaseExpansion.xml",
+      "sha256": "95b193908238f9d5673576af1073bcdade59e141db34056481883ac33a51f64b"
+    },
+    {
+      "path": "1.7\\Defs\\NF_FireAnnihilationReleaseExpansion.xml",
+      "sha256": "93ca78d08e572acb12c1847dd2cb4ce078e391fe25fb1c6b68736985e818bf88"
+    },
+    {
+      "path": "1.7\\Defs\\NF_FireReleaseExpansion.xml",
+      "sha256": "cb15e03b7a4d79add38250713543a080c74c7be3c612b852954c715935237907"
+    },
+    {
+      "path": "1.7\\Defs\\NF_GenjutsuReleaseExpansion.xml",
+      "sha256": "29214f857370aba0f288a4f41c022add07055d6a569415bdc3c6f57442070175"
+    },
+    {
+      "path": "1.7\\Defs\\NF_IceReleaseExpansion.xml",
+      "sha256": "b876d5316953f4c024d692864943392944a590a7b843c2d2bcbf322a49472870"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KarinuiArts.xml",
+      "sha256": "d75b7f84abdda893fa0ae521e02c86af5706bd99450c6b4f7c47d86d1fd99c5f"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KarinuiCounters.xml",
+      "sha256": "825b666261703e347d219f9a63325609f6dd337b1cd11047398855ce4d013b66"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinBodyPockets.xml",
+      "sha256": "f9ac920c2aa1c7c2d427ccbb4264b0f8439a3769d684727613ccb5bc35bda5f5"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinHomunculi.xml",
+      "sha256": "7e8f7e4fe4b9271c2195f51d271bf6e87488ea1966404e842d8eabd050810466"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinMawUpgrades.xml",
+      "sha256": "a45024594e8977a7ce777dc4424f33020af20981f745deebde68e29ac77fed5b"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinReattachment.xml",
+      "sha256": "24122c31926d3856f5817e50e750c78d7c4e3f6e14528b0497629058fe5f44f1"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinRecoveryArts.xml",
+      "sha256": "9838174f56aa96c58542bcdf7ecc5765961313739c0f6a85ed2a4f74bb59a469"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinUtilityArts.xml",
+      "sha256": "5bd73732438be26ced9a6460c82217df973d5f45a6173d4d3a9ea7be0ae0062a"
+    },
+    {
+      "path": "1.7\\Defs\\NF_KedoinVisage.xml",
+      "sha256": "0c5aa8e7a45512231202e72d2d4b8efebc0889662159998656e59d14b522d252"
+    },
+    {
+      "path": "1.7\\Defs\\NF_LightningReleaseExpansion.xml",
+      "sha256": "3300af27823e023494a72505a6357b261773f5fd73575f591819f17cfa5f45ba"
+    },
+    {
+      "path": "1.7\\Defs\\NF_PlanetaryKirin.xml",
+      "sha256": "b70f2891323776a12ffa5a67b250916621d7ca9df5a1cb9ef5dd48214d8f498f"
+    },
+    {
+      "path": "1.7\\Defs\\NF_SandReleaseExpansion.xml",
+      "sha256": "b97e5100d95c3645f0d9b62779e88e548c1e97c4fa28e421a7c8fdabb98252dc"
+    },
+    {
+      "path": "1.7\\Defs\\NF_TenTailsReleaseExpansion.xml",
+      "sha256": "2b33354f646d56dfb0b3bceaca727810f76c8d9ffae359786aa541a412badcba"
+    },
+    {
+      "path": "1.7\\Defs\\NF_WaterReleaseExpansion.xml",
+      "sha256": "1ff9d47a8a3d8c2f74763fd293fe30f10e73b65b048eda29c23a7fee6bc3fcb0"
+    },
+    {
+      "path": "1.7\\Defs\\NF_WindReleaseExpansion.xml",
+      "sha256": "00b418de9e2d08e2fd3cd77738552caf81242d4a4ce1cb9e9664a2931150af63"
+    },
+    {
+      "path": "1.7\\Defs\\NF_WoodReleaseExpansion.xml",
+      "sha256": "f84a471dd13caeac1fb8d760ffd701aab318f93721d5dd472630214697eb3185"
+    },
+    {
+      "path": "1.7\\Defs\\NF_YoungBeastRest.xml",
+      "sha256": "095bafa14b2d332eae5866fd2345ddb8c567e6ffd01eee32f7d7fbeda46c4187"
+    },
+    {
+      "path": "1.7\\Defs\\NukegaraBoss.xml",
+      "sha256": "fdad5b675ad4762013b9824b0216085ec1720c69f567ce95600acb025c33e349"
+    },
+    {
+      "path": "1.7\\Defs\\YoungChomei.xml",
+      "sha256": "23a0e86352d38f313995a6e56344a1591557a9c7f890646f35bb2e909a12bdef"
+    },
+    {
+      "path": "1.7\\Defs\\YoungGyuki.xml",
+      "sha256": "d2e11e332b5ae7bff5ddac24e9948e0c43ffab3503eaa08061a9e3305d850566"
+    },
+    {
+      "path": "1.7\\Defs\\YoungIsobu.xml",
+      "sha256": "a8db03496ecac100dbefd4715efc79e5ca3b880f9f2d491d2c6edcfb622c68b2"
+    },
+    {
+      "path": "1.7\\Defs\\YoungKokuo.xml",
+      "sha256": "3999abba02e15393d10f241e8f690292ad4c56a1632a487d14b5408d95e92a61"
+    },
+    {
+      "path": "1.7\\Defs\\YoungKurama.xml",
+      "sha256": "2d2c5eeac104e824cd725a9ac0879825c11d1e9ebab8c3b9662ce3f2a679fb4d"
+    },
+    {
+      "path": "1.7\\Defs\\YoungMatatabi.xml",
+      "sha256": "9dd29de212e75bf785c0e3d865c8f529d75ecbf78d750619b0e4e57dfe9e5856"
+    },
+    {
+      "path": "1.7\\Defs\\YoungSaiken.xml",
+      "sha256": "9e74db9c36e3d9016008885f5002e26447c10455e8c36caeb8ddf5b1b8e28b5f"
+    },
+    {
+      "path": "1.7\\Defs\\YoungShukaku.xml",
+      "sha256": "2607c58697ac79d025f0642e49a4f427db92a7f235f349c6ab74aa5cdb4e66ea"
+    },
+    {
+      "path": "1.7\\Defs\\YoungSongoku.xml",
+      "sha256": "ce4679c2e05267dbfc4f0bb961335a4d4bfd037a0c19c922432ac83f0faf7f76"
+    },
+    {
+      "path": "1.6\\Patches\\KZ_ClanTree.xml",
+      "sha256": "9e7c89c715d51d316a83f096697d7f051d058772e95f70450334fde9f5f78083"
+    },
+    {
+      "path": "1.6\\Patches\\NF_alchemy.xml",
+      "sha256": "e08fc410daca1b6df8de1f848ceae1bc0d9299d4334e41212736581be059ee20"
+    },
+    {
+      "path": "1.6\\Patches\\NF_arch2.xml",
+      "sha256": "1331961230fc706f092bd645346649576d3182a6967e039a60b11d574d26c7fb"
+    },
+    {
+      "path": "1.6\\Patches\\NF_arch3.xml",
+      "sha256": "933f4e9d6fba5d9f785043e265f7ec20c6d578f97a60cb85539266ed8c3824c5"
+    },
+    {
+      "path": "1.6\\Patches\\NF_arch3_rooms.xml",
+      "sha256": "0cd5f114ec1ff9f1fcc6386e9ad0ae23928e67ba2105b462556fa37df8ce9d02"
+    },
+    {
+      "path": "1.6\\Patches\\NF_arch4_gates.xml",
+      "sha256": "5466190b3b9cf364ba068266c6ec76455cf2b68fc4ec3dfed9a040971ec8945d"
+    },
+    {
+      "path": "1.6\\Patches\\NF_b94_plantvariants.xml",
+      "sha256": "8bacb0e246d8b7285cf46815eece96265727874fd52416acb293f14243fe1c14"
+    },
+    {
+      "path": "1.6\\Patches\\NF_b96_signature_projectiles.xml",
+      "sha256": "3b9eb93f53f2c01b9ce25bc095875eecd341c2bd3b2a514014e28b1408c7c520"
+    },
+    {
+      "path": "1.6\\Patches\\NF_backstories.xml",
+      "sha256": "6626329c60e810c191982162d5a8884da24bef1e99bbb9ac78d90f44dcc9ad21"
+    },
+    {
+      "path": "1.6\\Patches\\NF_backstories_chakra.xml",
+      "sha256": "90c52a0a826f9b42a7b98cceb2ccbff83e9794c34140a89cf276e2d42e15518c"
+    },
+    {
+      "path": "1.6\\Patches\\NF_building_direction_art.xml",
+      "sha256": "46ddab71e66ca00a62df81bea12d428478ee6b1de74263b76e74ab3d6c73bdee"
+    },
+    {
+      "path": "1.6\\Patches\\NF_chakra_blades_art.xml",
+      "sha256": "b24057c3a4e92e0cad35890de6c3f4d1655f8d7a53661e8474dc95476a32a178"
+    },
+    {
+      "path": "1.6\\Patches\\NF_chomei_flight.xml",
+      "sha256": "48339ba3106c9386ed76079c3c08f0f5b0eb4905b0ec70d395b9bd1c23891719"
+    },
+    {
+      "path": "1.6\\Patches\\NF_crafting2.xml",
+      "sha256": "7944453f0e470380df36e7d8919d6705b443cf23e8a0cd7be8ef9db5358a7021"
+    },
+    {
+      "path": "1.6\\Patches\\NF_crafting3.xml",
+      "sha256": "6631668112f0ed4baaa44d23c31c901ca3581469b027b42ac4b4dbd31e2eb833"
+    },
+    {
+      "path": "1.6\\Patches\\NF_creature_sizes.xml",
+      "sha256": "ed3cf508e66cffff9caa6710fd1b9c82fac9f326d449686edecc3194cbccc227"
+    },
+    {
+      "path": "1.6\\Patches\\NF_extras.xml",
+      "sha256": "fcfafa866be407b95685c7a167d1954f94b8b24f8533a1312c37cf68fd6390cd"
+    },
+    {
+      "path": "1.6\\Patches\\NF_finish_room_building_art.xml",
+      "sha256": "317b052be99128cfc4e7583e5ae59e34c74dd775afd07904c19c071c0312e4ff"
+    },
+    {
+      "path": "1.6\\Patches\\NF_fx_things.xml",
+      "sha256": "66a53d0a23aa97c6356bcf095d1bdd4ab1a92d2de7e505dfe46455ae3a1c612e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_gear.xml",
+      "sha256": "b9c879db657e90a3202961da45b49b58c8bf08a0f5a2f2cb87bc85a0631e10ce"
+    },
+    {
+      "path": "1.6\\Patches\\NF_gems_stuff.xml",
+      "sha256": "539998388a4f59d5fa0e93ec1e0c221e69d5bf019ebde3cdf40c6dff734374d2"
+    },
+    {
+      "path": "1.6\\Patches\\NF_hiraishin_edo_trees.xml",
+      "sha256": "86161ef6b5eb7bfc1c448795e89599aa5f578004cda730831f9af55f7b39ce93"
+    },
+    {
+      "path": "1.6\\Patches\\NF_icons_b246.xml",
+      "sha256": "6c7128049c672b39d5e6279a7d4abc211321df513c17dab7051013a6ab0e51a8"
+    },
+    {
+      "path": "1.6\\Patches\\NF_item_sizes.xml",
+      "sha256": "d1a6e0d3a1329b879c7c513c958298566059bcc1814006170464b94f0c939f07"
+    },
+    {
+      "path": "1.6\\Patches\\NF_items2.xml",
+      "sha256": "7a4c7fd53e5f759f8c27ae8722badad840ac67e3ca9755718680e66f39ae727d"
+    },
+    {
+      "path": "1.6\\Patches\\NF_legend.xml",
+      "sha256": "5f022d3f108b7597cc5495ca40f064af40ca34b838f79981e50a88a92487ea1a"
+    },
+    {
+      "path": "1.6\\Patches\\NF_legendary_carry_art.xml",
+      "sha256": "cea1ff2403f21ca3084e9ea807e65d09bfeaeff925bf4ae0bf5e7ee0455f788a"
+    },
+    {
+      "path": "1.6\\Patches\\NF_mist_swords_art.xml",
+      "sha256": "ef5e8fc2e49bcac89e0cc0ed2a56a0f27bab11e8d73ae64ea7ee9c9d3f032f4e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_mo_compat.xml",
+      "sha256": "abfcad2c6d1746e5e07298ef4a013da3ee328a966bc852a8890b59c6ce46de5d"
+    },
+    {
+      "path": "1.6\\Patches\\NF_names_won.xml",
+      "sha256": "03b7188455452dc1c6a389c543352acc48d06e9fb5814bc7d3a03b6aa74b7ada"
+    },
+    {
+      "path": "1.6\\Patches\\NF_research_facilities.xml",
+      "sha256": "cf2a6b4a2931fcec62528b70a6cd242076387c771ab22827ea6e6598b6d5d23b"
+    },
+    {
+      "path": "1.6\\Patches\\NF_room_seal_pilot_directions.xml",
+      "sha256": "64a99b7bd984da2e661a6713d6c9dcca2f362d152adcb658942826d17e7ea18f"
+    },
+    {
+      "path": "1.6\\Patches\\NF_signature.xml",
+      "sha256": "a8dbc5cebb8dd47745a75a7ef47e55925e592e810f02f5006a3a216b3ade3249"
+    },
+    {
+      "path": "1.6\\Patches\\NF_storm_blade_charge.xml",
+      "sha256": "5551d4280fc685ca471681362fdd2293c014a0e3fc8796951e71f4255efbc383"
+    },
+    {
+      "path": "1.6\\Patches\\NF_summons_tree.xml",
+      "sha256": "26aeef4a1dde4474d2b346e72cdda6e80d05a10796c9df2ad8a4b73455db9649"
+    },
+    {
+      "path": "1.6\\Patches\\NF_Trees.xml",
+      "sha256": "d17b8cd1b9d468a225552980059310d552c1e57d39e19228dbd03f3efcd1cca5"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u221_WoN_swaps.xml",
+      "sha256": "e125b881319b89a8082f24bd8cd5f1c4e1d61df7a140968596d02458729e650e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u313_WoN_swaps.xml",
+      "sha256": "9f7206a9e1bb1a7d1195f6f4492e7a99e31b3c2bd2ec3943e160789aabb42e90"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u314_WoN_hiraishin.xml",
+      "sha256": "abe81eea382839912eaf45cc8559c384828d80a65b9115f9d2d4a710a1b50e8a"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u33.xml",
+      "sha256": "41e519da0cf75c772440645125fbd7718ef458169e4cc9032de39dcbb6065b82"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u330_odyssey_biomes.xml",
+      "sha256": "ef5aa2b8a7cae789aae3e24b3ac5b94a0ce18b10a0372f02b035ed501b56b36b"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u331_rare_arts.xml",
+      "sha256": "f03ec690bc74f0a61dc2d70281af9bf3c4659e491dd4a951b54297a1d149e70d"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u335_village_standing.xml",
+      "sha256": "8bd0f91b8390679f464bdcdf9f8f461b798fb49eee643fa9ef3aa23fdce40b03"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u359_animal_names.xml",
+      "sha256": "f3dfc2238fde295e5a5f44ae716e934ebce59f92fb111f0ab8c0d91430ce4ddc"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u414_shinobi_style2.xml",
+      "sha256": "06cd738997605e6b03a17a475f1b837dc60f9b36c88ae0191c10c1357a17ca6e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u41_books.xml",
+      "sha256": "ba08588a7b274998e31af3d1aab69d44eae639abd94bf1e9b7ad8da76353d831"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u42.xml",
+      "sha256": "39f48bb7a845d1b99bdf8d1746bdba16978cdadf9b4bcd76863ab4766550f8c2"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u438_pack_mass.xml",
+      "sha256": "e247d7ccf95e137cbb061bdea1869eb908db5e4c212f662d662416aed99f1b7f"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u438_won_descriptions.xml",
+      "sha256": "1596d3681aaee21a4af2732c47cf2d178032dd6444c0f70d57d8ff7623b55f76"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u43_chestgear.xml",
+      "sha256": "4c6828ef08f51d1d9ba00b68f862944a274c85f8abbac44427c297a495b18c0c"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u43_hats.xml",
+      "sha256": "9003aa29c37ca342945b58cfdaf9bd41daae0a11e81eca13b8b1931dd8f90049"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u444_education_melee.xml",
+      "sha256": "ee298bf76ebc3f84b30c4564ef9eda366bef7ada414f01dcb9c5ac2c6943907e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u446_practice_cells.xml",
+      "sha256": "3eafac9e1aef0034fdd8217b568554c3a9c9a73f56a3949beef47c0fb4b3a936"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u459_gau.xml",
+      "sha256": "fbabda6f0d62f999e6336d913dbf839dffacdafbe47a5219cc1c3b4a6e96200e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u45_hidesmall.xml",
+      "sha256": "78690dfe29a2498d8fb05359526d91ec29b656d2cdc5f352754439d8ef5f00af"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u45_injector.xml",
+      "sha256": "4a8856902ac358e41306b409e2f282f35f0b78a980d047559f66a611b741052f"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u45_packsize.xml",
+      "sha256": "5cdbda2cf604a378e9e272fed2aab19b0e3428206d0d59b4b8a0a855ea562bfd"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u45_stormclone.xml",
+      "sha256": "76f07b326c0a476970476bf31ac8503c04aaf97ac81d809004905306932e91ad"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u462_body_mass.xml",
+      "sha256": "382f3c5702dc33ee4da661c421a30e7c9094df1cf6b2b393895abbc8fa83135e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u463_cheatspot.xml",
+      "sha256": "7d643a083b28b2b96209fb7c84935f0dfcd329dde2d067ef83de498cc3228d64"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u465_archive_b1.xml",
+      "sha256": "e5b7f513afe84773b1b16a0a83389ccce0249cd4ceb145e7b7317757ec27af12"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u465_archive_b2.xml",
+      "sha256": "4895e63837fbec508d40dd0eeff6d8d084a7c76e6cc7fd79fbc2dd34e3eb8a7d"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u465_archive_b3.xml",
+      "sha256": "7465d87f23d63df472b4af2d7a8ff436bf2874b58db0f1d124d8e12c99cb5199"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u465_archive_b4.xml",
+      "sha256": "6bb2572ba3c71fbf57606a195a09792ab3268864cb43061b72a9a790cb13a6d3"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u465_archive_b5.xml",
+      "sha256": "33d8c7a3d7a01bb5b780f56394e8bb6763c4b5fd6b229ad8681b1c2b57ccffa2"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u465_archive_b6.xml",
+      "sha256": "897441e6b7fd74acc82310d043a2a58b973df12029001e90347e240f909cf5a8"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u468_react.xml",
+      "sha256": "1117c9f6b608f99fb750e0e557ed346feae586afc2ac13917e5c8c414fb4b6a7"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u469_mods.xml",
+      "sha256": "3d9f327776a1cd8d05eea525acf682308f6c318b4a673117735f21d1538ddb3c"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u46_gateaura.xml",
+      "sha256": "38141c5debbed20b03ac40977aa7fa8fc23a06a56e039bdeb245651fa25a253e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u46_train.xml",
+      "sha256": "18255e5a7a788b6a4bbbe274c6b651451fdfb76d0bae44aafebb67fdacef533f"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u470_pools.xml",
+      "sha256": "7504c9c0a62827709154daaae241febda32ffca71d83bff190db4d71be643ac9"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u472_stances.xml",
+      "sha256": "cd3795062931ddb481647955c9066f47930efc15e94faed960a1a8f5b25e7541"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u473_clones.xml",
+      "sha256": "cc072c16783df0e1be8f5e65ede9d28b7daae50770249dfef20fb80de3d0ae05"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u474_rituals.xml",
+      "sha256": "e41ff91a43a32bbaaabf61d7cb1bc4fc3e11b956423fe4205bd3118f08bb5cb8"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u475_escapes.xml",
+      "sha256": "64f0871b912bfb14f4f7e2885c4b30c3b2426732d5b2324ff4b5598b2698fd34"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u476_terrain.xml",
+      "sha256": "60ef0ee5bb7f86b9a11520e51c5506280b773c42943b6993bdd89b2f320a15e0"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u477_sense.xml",
+      "sha256": "cb819bcff6318f610cbe567fd581f2b4a6ce493da0da31aeac5628944eae48d0"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u478_control.xml",
+      "sha256": "09211740445fde02aa0de3f256d44ef7ead61ff13ecfb4383a0d3b1f7022e6a7"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u479_oneoffs.xml",
+      "sha256": "bfad1f27fb81ebdfcf60a9135196ff39fd031ecb0452890976bbd93e0d3da05e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u48_life.xml",
+      "sha256": "71bf9dc4bed71da3782b6bc3015ab81a8da91fb946d7ca422178241516bb0f3e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u49_linelauncher.xml",
+      "sha256": "1f4206ffc080ae8e87a44aa8ece1cdf8754aaf98e2422e494a29c908b1d44e79"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u504_outworld.xml",
+      "sha256": "192ba4b95a25ae21707dc2023aed094b385684818eafab6f099fa852903f24ce"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u514_won_descriptions.xml",
+      "sha256": "6b60a9661e4beaa0cb87edbe6a5b837cfcea695274f51e1cf638fdcb6de53aed"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u51_ideo.xml",
+      "sha256": "66ec7d10023209c3fc36d0aa1a13833bae0bd4479ede6b5fee34d8144d3ac52c"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u528_unlock_potential_tree.xml",
+      "sha256": "9896b62a5b7f6328d6d7a9be06715b8042a6042076a07dcc360ecd62746a6746"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u52_beasts.xml",
+      "sha256": "ababb50ac79c1329e058ca7fb3f9476a17688fc0dfb633b3e39a7465af283caf"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u52_creatures.xml",
+      "sha256": "47e0ea4a4d3c75fc3fa0a4f44e84da81a6021c6e6a65ab779260e11b07ad9a52"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u52_rituals.xml",
+      "sha256": "d6b1a51fe306bbcf835ab51c20acc2fc837cc25dbf2921a15c422a0888082bf1"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u536_phasec.xml",
+      "sha256": "7f8b8f2ad97c5ffc4a76be1f3a3de61e23ddb7186dd7ac121e6b621121ed1bdd"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u538_puppets.xml",
+      "sha256": "1bd08494efd6071f786e030798105f54c15d59c97f705b664b6c8fc5f5a7f93a"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u53_beastarts.xml",
+      "sha256": "ed8c96b99735a9cf4992438f98bffd8c2ac99506e817a7656e02edd0a92d47df"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u548_genjutsu_g1.xml",
+      "sha256": "f6f336154d9223d5e5257c1b7014b30988c2a4721b0b83ee5e5f269828202d4e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u556_rinnegan.xml",
+      "sha256": "41927348be79c7758f73708f84f7b0cea7887bd06da864db0c132c6b825dd050"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u569_retire.xml",
+      "sha256": "c2997612f337d6a72a7e4b7c7a7af8b5897229c3614310b353bfb326a07970e1"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u586_layout.xml",
+      "sha256": "148d763dd01c98ba92a7d23f14122615453bdbf395195d8d667209a7c027c9a8"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u589_cornerstones.xml",
+      "sha256": "92655bf45eda58d750d8fd55486835771593b0921a42d68a49fdc3f78297f998"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u619_bloodlines.xml",
+      "sha256": "291c22b8d6d51e712dd37126089d4573bd48a0e4c8b275296bade28d3677514d"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u622_won.xml",
+      "sha256": "8018070ca712e99068cba8f55901af0e5893c7ec052208911defea7915a130f1"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u624_fixes.xml",
+      "sha256": "c4ac88edb01428a2e2cbfb0eff6c56c8e800f7ec1069a3a8d3624e21b06c19d8"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u656_chibaku_description.xml",
+      "sha256": "95324c5893f92866c1bc83e08cf83f1c403ccbc51be726be08a0837bf4bd7154"
+    },
+    {
+      "path": "1.6\\Patches\\NF_u699_dec_art.xml",
+      "sha256": "c32d113d6b380f55d37f02ba92cb135650c1b4f782c7aee7166c22664b9d122b"
+    },
+    {
+      "path": "1.6\\Patches\\NF_unfinished_apparel.xml",
+      "sha256": "e043fe93312256c43c9e472ba164b1313d4a5167563e724c50b3e277460f1682"
+    },
+    {
+      "path": "1.6\\Patches\\NF_unfinished_scribing.xml",
+      "sha256": "fdd94fa5e4cac067705c715e6f86addda534f413dc6d57b8f518b84d6fde2a20"
+    },
+    {
+      "path": "1.6\\Patches\\NF_weapon_sizes.xml",
+      "sha256": "89c2dc1632288e134d1e2192b0afa5977da7dbcf73af28d4782a52bbf9fcbc1e"
+    },
+    {
+      "path": "1.6\\Patches\\NF_world1.xml",
+      "sha256": "ba295567798bb092a854ccad00a1c49e8b329d5bb5b4ff418f9a8335cee72a23"
+    },
+    {
+      "path": "1.6\\Patches\\NF_world2.xml",
+      "sha256": "634b5b31899509f3e2e8c4d0258bbfb63fef02a99c398ac0d34e765f92ed404f"
+    },
+    {
+      "path": "1.6\\Patches\\NF_zz_weapon_held_art.xml",
+      "sha256": "f7a2b93104bf7268b340958cc39bb2d1e37a6b756183b0f627fe27bb65c4e2bb"
+    },
+    {
+      "path": "1.6\\Patches\\NF_zzz_remaining_art.xml",
+      "sha256": "34953246cff12b6b67d2ecb56a2d91f589f9bfd60486481951a612a2b27e6dd9"
+    },
+    {
+      "path": "1.7\\Patches\\NF_KarinuiSutures.xml",
+      "sha256": "dc24deed7708e8f5caa9142bd2344e199a83fe17b52d2f9f074e1378c3e305fa"
+    },
+    {
+      "path": "1.7\\Patches\\NF_KedoinIcons.xml",
+      "sha256": "b1002313e7a481045243d039d3f5f4ada17b642690d0e702013857f375ad6019"
+    },
+    {
+      "path": "1.7\\Patches\\NF_KedoinRecovery.xml",
+      "sha256": "81986f0bfae4269379c577d54799569b26ab9ad5e57dc9779e993facf90870a6"
+    },
+    {
+      "path": "1.7\\Patches\\NF_KedoinUtility.xml",
+      "sha256": "3e9738b9a499b091f27f833922d003d8fc2fadf4e4673b7e27a669cb354e5f12"
+    },
+    {
+      "path": "1.7\\Patches\\NF_ToujitakumiCanonSprites.xml",
+      "sha256": "3623e7f2d536478227eb54c1e88b7f2c9814db9b600dab785c0b47c3234228b2"
+    },
+    {
+      "path": "1.7\\Patches\\ZZ_NF_KedoinProgression.xml",
+      "sha256": "a11246a098bf24d59a7f28ed4368e3bc9aa20ae9c7d39993e41fd7c8c84bb6ba"
+    }
+  ],
+  "patch_stats": {
+    "absent_targets": 213,
+    "PatchOperationAdd": 2259,
+    "PatchOperationAddModExtension": 15,
+    "PatchOperationReplace": 3905,
+    "optional_conditions": 21,
+    "PatchOperationRemove": 181
+  },
+  "scope": "NFRP-authored definitions and own XML patches; absent cross-mod targets omitted. Optional FindMod conditions use the current active dependency names. Runtime C# rules are described in guides, not simulated by the catalog.",
+  "validation": {
+    "catalog_mismatches": 0,
+    "pages": 239,
+    "links_checked": 24540,
+    "search_entries": 4666,
+    "link_issues": 0
+  }
+}

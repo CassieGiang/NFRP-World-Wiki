@@ -1,12 +1,27 @@
 # Clans and bloodlines
-Clans come from genes, and the only way to take another clan's power is surgery.
+Bloodlimits are inherited powers. Clan membership is a separate status, with its own joining rules and techniques.
 
-@@summary Each clan is a gene with its own tree. Another clan's power comes only from surgery: a Medical Specialist (medical arts B or higher, Medicine 8) extracts tissue and grafts it, capped at B rank. A graft can be rejected; the graft is lost, never the patient.
+@@summary Bloodlines remain genes; clans use membership, gained by birth, initiation or a clan ritual. Old clan genes are converted on load. Ice, Wood, Crystal and Paper can be learned through prerequisites; Yuki and Senju keep their own inherited advantages.
 
-## Clans
-- Each clan is a gene (and a xenotype) with its own tree in the Clan tab: Kazeraikou, Inuzuka, Nara, Kaguya, Masamune (Iron Sand), Hozuki, Akimichi, Yamanaka, Hoshigaki, Ōgumo, Kamizuru, Protean, Toujitakumi, Airontoku and eighteen more from the archive.
-- World of Naruto's own Sharingan, Byakugan and Bug Control genes get companion trees: Uchiha arts, Hyuuga arts and Aburame arts. The eye techniques need the eye switched on.
-- Crystal Release and Paper Release are genes with ninjutsu trees.
+## Clan membership
+- Clans that use membership can be born into or joined. Their old clan genes are converted into membership when generating pawns or loading older saves, and existing technique requirements continue to recognise the member.
+- For a clan joined by permission, select a member and use **Initiate into …**. The candidate must be an awake, free colonist, meet that clan's technique requirements and have no forbidden bloodline or conflicting membership. Both stay together for three in-game hours.
+- Clans with a joining ritual use that ritual instead. Membership does not remove a clan's prerequisites or its restrictions on other arts.
+- A biological bloodlimit, such as an eye power, remains a gene. Membership is not a substitute for that bloodlimit, and grafting tissue is not a general way to join a clan.
+- Uchiha and Hyuuga techniques still require the appropriate eye power. The Rinnegan can be opened and closed; its Six Paths techniques require it open. The shaped Mangekyō tree is under the Uchiha tree.
+
+## Advanced releases, Yuki and Senju
+These releases can be learned without being born with a corresponding bloodline, provided the ninja meets the prerequisites and build limits:
+
+| Release | Prerequisite |
+|---|---|
+| Ice | Water and Wind Release Skills |
+| Wood | Earth and Water Release Skills |
+| Sand | Wind and Earth Release Skills |
+| Crystal | 500 TP spent in Earth arts, or 250 TP in Lightning and 250 TP in Sand arts |
+| Paper | 500 TP spent in Wood arts |
+
+Yuki and Senju retain their inherited head starts and their own Clan trees. Senju refers to the **Senju body**; Senju cast Wood one class higher. Demonic Ice Mirrors remains Yuki-only. Crystal and Paper are no longer birth-only genes. The Ice arts tree is in Ninjutsu.
 
 ## Kedōin in RimWorld
 
@@ -36,9 +51,16 @@ See the [Kedōin technique tree](../trees/nf-clankedoin.html) for ranks, icons a
 - **Extract bloodline tissue** from a living clan prisoner (painful, a 15% chance of death, and the colony won't like it), or from a fresh clan corpse at the butcher table.
 - **Take bloodline eye**: for eye bloodlines (Sharingan, Byakugan, Ryuugan and others), remove the eye itself. The eye is lost for good, but the sample is rejected much less.
 - Success: B 40%, A 60%, S 80%, adjusted by Medicine skill. Samples rot after 4 days unless kept cold.
-- **Graft bloodline**: gives the clan gene and its tree, capped at **B rank** (A rank when an S-rank Medical Specialist grafts living tissue).
+- **Graft bloodline**: gives the eligible bloodline gene and its tree, capped at **B rank** (A rank when an S-rank Medical Specialist grafts living tissue).
 
 ## Rejection
 - A graft brings **graft rejection**, an illness that can be tended. If it runs its full course the graft is lost, never the patient.
 - One graft per person. A second graft risks losing both.
 - Some members of the Black Ink Syndicate carry stolen, grafted bloodlines of their own.
+
+## New body and forbidden arts
+**Mabuki living weapons:** transform into a weapon that an ally can wield, and turn back when released or dropped. Mabuki and Yokushin weapon-form learning lets you choose individual forms. Temporary candy weapons cannot be crafted at workbenches.
+
+**Ritual of Wires:** replace the body with wire after a day's coma. Stolen hearts provide extra lives; Heart Control can open a stolen heart's elemental release beyond the normal build, and Wings of Wire adds its own wing appearance. The wire body has no genjutsu. Repeated death checks in the same instant are covered by the same heart rescue.
+
+**Naiseru's Dead Cell Seal:** placement and removal, egg production, tissue-hardening training and seal-child summons. Check the technique cards for ranks and egg costs.

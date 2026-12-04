@@ -132,7 +132,8 @@ def rank_of(label):
     return m.group(1) if m else None
 
 def group_of(t):
-    if t.startswith(('NF_Clan', 'KZ_Clan')) or t in ('NF_NinjutsuCrystal', 'NF_NinjutsuPaper'): return 'Clans and bloodlines'
+    if t.startswith(('NF_Clan', 'KZ_Clan')): return 'Clans and bloodlines'
+    if t in ('NF_NinjutsuCrystal', 'NF_NinjutsuPaper'): return 'Elements'
     if t.startswith('NF_Arts'): return 'Elements'
     if t.startswith('NF_Gen'): return 'Genjutsu'
     if t.startswith('NF_Style'): return 'Fighting and weapon styles'
@@ -235,7 +236,12 @@ def tree_gate(el):
     g = el.find("modExtensions/li[@Class='CassieNFRP.NFGeneTree']")
     if g is None: return None
     if g.findtext('gene'):
-        return 'Unlocks for pawns with the ' + gene_label(g.findtext('gene')) + ' gene.'
+        gene = g.findtext('gene')
+        for h in T('HediffDef').values():
+            membership = h.find("modExtensions/li[@Class='CassieNFRP.NFClanMember']")
+            if membership is not None and membership.findtext('gene') == gene:
+                return 'Requires membership in the ' + (membership.findtext('clan') or gene_label(gene)) + ' clan. See the clans and bloodlines guide for initiation and rituals.'
+        return 'Unlocks for pawns with the ' + gene_label(gene) + ' gene.'
     if g.findtext('parentTree'):
         pt = trees.get(g.findtext('parentTree'))
         if pt is not None: return 'Unlocks once the pawn has ' + pt.findtext('label') + '.'
@@ -244,9 +250,14 @@ def tree_gate(el):
     return None
 
 NOTE = {
-    'NF_Medical': 'Every ninja can learn it, but only up to D rank. Higher ranks need a Medical Specialist build.',
-    'NF_ProfSensor': 'Counts as a medical tree: D rank only, unless the pawn has a Medical Specialist build.',
-    'NF_ProfSoulcaster': 'Counts as a medical tree: D rank only, unless the pawn has a Medical Specialist build.',
+    'NF_Medical': 'Requires a Medical Specialist build, including D-rank techniques.',
+    'NF_ProfSensor': 'Displayed under Other; requires a Medical Specialist build.',
+    'NF_ProfSoulcaster': 'Displayed under Other; requires a Medical Specialist build.',
+    'NF_ArtsIce': 'Ice arts are in Ninjutsu. Requires Water and Wind Release Skills; Yuki has an inherited head start. Demonic Ice Mirrors remains Yuki-only.',
+    'NF_ArtsWood': 'Requires Earth and Water Release Skills. Senju has inherited advantages and a separate Clan tree.',
+    'NF_ArtsSand': 'Requires Wind and Earth Release Skills unless the pawn has the corresponding inherited power.',
+    'NF_NinjutsuCrystal': 'Requires 500 TP spent in Earth arts, or 250 TP in Lightning and 250 TP in Sand. Crystal is no longer birth-only.',
+    'NF_NinjutsuPaper': 'Requires 500 TP spent in Wood arts. Paper is no longer birth-only.',
 }
 by_tree = {}
 for dn, a in abilities.items():
@@ -396,7 +407,7 @@ def tech_card(dn, up, url_tree):
     return f'''<details class="card unit" id="{slug(dn)}"><summary>{icon(a.findtext('uiSkillIcon'), up)}<div class="sum"><h3>{E(label)} {seals_r(rk)}</h3><p class="line">{E(short)}. {E(desc)}</p></div></summary>
 <div class="body"><p>{E(desc)}</p><div class="tags">{tags}</div>{rows}</div></details>'''
 
-COST_NOTE = ('<p class="note">Chakra is the technique\'s base cost, the number in its def. In play it is multiplied by the pawn\'s '
+COST_NOTE = ('<p class="note">Catalog reviewed through u706 on 4 December 2026. Cards show authored XML values; runtime progression can grant entry techniques or masteries for free, change repeat-training prices, or add restrictions. Read the in-game explanation before buying. Chakra is the technique\'s base cost, the number in its def. In play it is multiplied by the pawn\'s '
              '<b>chakra energy usage multiplier</b>, which traits (chakra artificer 90%, volatile conduit 110%), World of Naruto genes and jutsu enhancements change, '
              'so the technique window can show a slightly different number for each ninja. Cooldowns are in-game time, as the technique window shows them, '
              'and the pawn\'s cooldown stat shortens or lengthens them. World of Naruto gives every ninja a base of 100 maximum chakra; genes and traits change it.</p>')

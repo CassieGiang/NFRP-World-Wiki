@@ -121,7 +121,7 @@ def chakra(t):
 def expected(dn):
     a = abilities[dn]
     ti = [x for x in (tier_info(li.text) for li in a.findall('abilityTiers/li')) if x]
-    passive = bool(ti) and all(t['kind'] == 'passive' for t in ti)
+    passive = a.findtext('abilityClass') in ('NFRPKedoin.HomunculusMastery', 'NFRPKedoin.MawMastery') or (bool(ti) and all(t['kind'] == 'passive' for t in ti))
     rows = [] if passive else [(t['rank'] or '–', chakra(t), cd_text(t['cd']) if t['kind'] != 'passive' else '–', TP_TEXT(t['rank'], t.get('tp', 0))) for t in ti]
     return dict(label=a.findtext('label') or dn, ranks=[t['rank'] for t in ti if t['rank']], rows=rows, passive=passive,
                 passive_lvls=[f'{t["rank"] or "–"} {t["lvl"]}' for t in ti] if passive else [],

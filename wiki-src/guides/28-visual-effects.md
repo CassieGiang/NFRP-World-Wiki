@@ -118,3 +118,12 @@ Since update 285 every technique also has a painted piece of its own that plays 
 
 ## Barriers and shots
 **Barriers slow and deflect shots** (a gameplay setting, on by default): hostile shots slow down just outside NFRP World's barriers and domes before they hit, and wind barriers bend about half of them away; a bent shot flies on and can hit someone else. Shots from the barrier owner's friends pass untouched.
+
+## Recent animation upgrades
+Hyuuga palm sequences use more hand and body choreography. Protection of the White God has a translucent chakra torso and separate animated arms. Sakurai users have floating lightning cherry blossoms, and the Uchiha gunbai has a painted fan sprite.
+
+Great Fireball has mouth-casting art that follows the firing direction. Kazeraikou's Cyclone, Lightning Leaf Storm, Hurricane, Storm Bullets, Thunderclap, Dragon Breath, Storm Hammer, Storm Spears and Deep Strike have upgraded effects.
+
+Chōjū Giga opens a scroll, launches a painted ink beast and summons it when the ink lands. December additions include fire lions, dragon fire, lightning snakes and ravens, sharks, bird volleys, crystal leaves, sand snakes, wire wings and masks, plus procedural fields, domes, barriers and physical strikes. Bard songs use music-themed effects.
+
+Visual effects alone do not prove damage has landed. Projectile techniques follow their gameplay projectile; some volleys and multi-hit techniques apply gameplay effects at cast time while their cosmetic sequence continues. Test combat against a real target to judge the result.

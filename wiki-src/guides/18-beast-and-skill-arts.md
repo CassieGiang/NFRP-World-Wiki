@@ -1,12 +1,12 @@
 # Beast arts and skill techniques
-@@summary Clan beast arts (hive mind, scent, web) that show only for pawns with the clan's gene, the open Troll tree, five skill-technique trees that sharpen everyday work, and the Black Sun, Veritas and artisan paths.
+@@summary Clan beast arts (hive mind, scent, web) that show only for members of the associated clan, the open Troll tree, five skill-technique trees that sharpen everyday work, and the Black Sun, Veritas and artisan paths.
 ## Beast arts
 - **Hive mind**: for the insect-control clan. Linked minds, shared senses, remote control and a chakra conduit through the swarm.
 - **Scent**: for the hound clan. Tracking, picking out fear, disease and poison by smell.
 - **Web**: for the spider clan. Webs that trap, poison or stun, web lines, protective webs and sticky shelters.
 - **Troll** (Taijutsu tab, open to anyone who unlocks it): a fearsome presence, tusks, bursts of vigour, curses and a rain of rocks.
 
-The hive mind, scent and web trees only show for pawns with that clan's gene. They are learned with Training Points like other trees (the class sets the highest rank) and train Ninjutsu.
+The hive mind, scent and web trees only show for pawns with that clan membership or bloodline. They are learned with Training Points like other trees (the class sets the highest rank) and train Ninjutsu.
 
 ## Skill techniques
 Five trees in the Ninjutsu tab that sharpen everyday skills and toughness, most of them passives. **Basic skill techniques** are open to every ninja.

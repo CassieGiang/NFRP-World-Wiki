@@ -8,7 +8,7 @@ In NFRP a ninja only enters some trees after a master teaches the first lesson. 
 - The tree opens and its **base technique** (its stance, posture or perception, or else its first low-rank technique) is learned **for free**. The rest of the tree is bought with [Training Points](training-points.html).
 - The tree counts toward the [ninja build](builds.html). If the build has no room for it, the scroll can't be studied and isn't used up.
 - A **powerful** scroll needs a ninja of **B class** (1,500 TP).
-- The four beast arts and the Eight Gates still need their clan gene or World of Naruto's Taijutsu Specialist as well; the gene no longer opens them by itself.
+- The four beast arts and the Eight Gates still need their associated clan membership/bloodline or World of Naruto's Taijutsu Specialist as well; the gene no longer opens them by itself.
 - Trees a ninja already had open in an older save stay open. Village and enemy ninja get their trees from their build as before.
 
 @@mock tree-scroll

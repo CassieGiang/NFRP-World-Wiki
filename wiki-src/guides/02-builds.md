@@ -34,3 +34,10 @@ Under **Miscellaneous (trade a mastery)** a free mastery can become:
 
 ## Try the build window
 @@mock build
+
+## Tree masteries and entry techniques
+Several trees now grant their archive mastery automatically after enough TP has been spent in that tree, rather than asking you to buy the mastery separately. This includes Heat, Gaia's Commune, Temperature Manipulation, Weapon Casting and several fighting styles. Follow the individual technique's description for its threshold.
+
+Opening a gated tree also grants its entry technique for free: a Release Skill for basic elements, a Perception for genjutsu or a stance for a fighting style. The other techniques in that tree require the entry technique. Where several stances qualify, any one is enough. An older ninja with the tree is given its missing entry technique on load.
+
+Profession trees appear under **Other** in Learn Techniques and the Jutsu palette. Their build slots, prices and specialist requirements still apply.

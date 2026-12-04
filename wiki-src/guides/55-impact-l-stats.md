@@ -15,13 +15,13 @@ NFRP's seven Ability Categories, from the Player's Handbook: Intelligence, Might
 ## What each step gives
 | Letter | Per step of 2 points | Every 2 steps |
 |---|---|---|
-| **I** Intelligence | +5 handseals, +3% chakra damage | +1 Intellectual |
-| **M** Might | +5% melee damage, +1 break pressure per blow, +5% carrying | +1 Mining and Construction |
+| **I** Intelligence | +5 handseals, +2 archive chakra-damage points (+5.4 damage per technique hit) | +1 Intellectual |
+| **M** Might | +5 archive melee-damage points (+13.5 damage per blow), +5% carrying | +1 Mining and Construction |
 | **P** Perception | +1 Will save, +5% sensing range | +1 Shooting |
 | **A** Agility | +1 movement, +0.05 move speed | +1 Melee |
 | **C** Charisma | +1 to the difficulty of your own Will-save techniques | +1 Social |
 | **T** Toughness | +5 armour points, +1 Fortitude save, +1 Spring Time of Youth point | |
-| **L** Luck | +5% learning, +1 melee dodge (about +2%), +2% on luck rolls | |
+| **L** Luck | +5% learning, +1 archive defence (2.7 less damage per hit), +2% on luck rolls | |
 
 **Luck rolls:** a chakra paper slip showing a new nature, awakening chakra at the apparatus (the student's or the sensei's Luck, whichever is higher), and the scrolls, seals and blades a mission, a ruin or a casket gives. A squad mission uses the squad's best Luck; quest offers, ruins and caskets use the colony's best. Luck only raises a chance that exists: it never adds a prize a rank doesn't have.
 
@@ -55,7 +55,7 @@ Every ninja has a number of movements per turn, +1 per Agility step:
 | Taijutsu specialist | 4 | 6 | 8 | 10 | 12 |
 | Taijutsu Master | 5 | 8 | 10 | 13 | 16 |
 
-- Each movement above 3 gives **+4% melee attack speed**.
+- Melee attack speed follows the movement allowance relative to the base three: the bonus is **(movements − 3) / 3**, with a minimum of zero. Six movements gives +100%; sixteen gives about +433%.
 - **Jutsu chain steps:** 5 movements open a second step, 8 a third (see [jutsu chains](jutsu-chains-and-solo-combos.html)).
 - **Break combo slots** follow the class: D 2, C 3, B 4, A and S 5, and a village leader 5.
 

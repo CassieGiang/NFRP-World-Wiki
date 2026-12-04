@@ -3,6 +3,80 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 648–706: forge, forbidden arts and new techniques
+
+### New systems
+
+- **Artisan Forge (Kajiba):** design an item before crafting it, choose its material and quality, and add quality-based benefits and enchantment seals. Higher grades require more skill, work and silver.
+- **Ninja Stasis Seal:** a dedicated containment building that stores ninja in suspended animation without ageing, with glowing sealing and release effects.
+- **Chibaku Tensei retraining:** up to ten additional trainings at 50 TP each, increasing its pull radius and crushing damage. Loose weapons and items are drawn into the sphere and crushed; surviving items fall back out when it collapses.
+- **Mission teams:** any ranked ninja can now lead or join a team. Unranked pawns remain excluded.
+- **Animal Pen and Breeding Kennel:** new buildings for holding and feeding animals, with breeding supported by the kennel.
+
+### Tailed beasts
+
+- Wood Release can subdue a rampaging tailed beast and calm a jinchūriki losing control.
+- Sharingan gains a technique for calming a jinchūriki. Mangekyō Sharingan can control one tailed beast while the technique is maintained, with ongoing chakra upkeep.
+- Rinnegan gains chakra receivers for binding a tailed beast for the user's lifetime.
+- Ordinary taming and control techniques no longer work on tailed beasts.
+
+### More techniques and training
+
+- Expanded Fire, Earth, Lightning, Sand, Paper and Crystal arts, including Dragon Fire, Vampire Mud Dome, Black Cat, Sand Sphere, Crystal Leaves, Byōga and Hunting Bullet.
+- More clan and bloodline techniques for Protean, Hōzuki, Zassou, Kamyuja, Sadojin, Iron Sand, Hitobitomae and others.
+- Hoshigaki gains more water and shark techniques, including Moisture Condensing, Aquifer, Orca's Trident Barrage, Megamouth School Bus and Feeding Frenzy.
+- Airontoku gains Demonic Flame Blade and its related fire arts. Karinui gains more cloth-body, stitching, unravelling and light-thread techniques.
+- More techniques for Kitateha, Yokushin, Tsubasa, Ranzige, Inuzuka, Yamanaka, Li, Aburame, Kamizuru, Kishiyagi and Uchiha, plus Roaring Fire Lion and Leaf Explosion.
+- Expanded Boxing, Kamashi, Kyokugoma, Demon Weaver, Santoryu, Buredono, Rapier, Musha Shukke, Air Treck, Riders, Muay Thai, Capoeira, Drunken Boxing, Krav Maga, Marksman, Brawler, Meimei, Bojutsu, Armiger, Kumotate, Tessen, Throwing, Busosen, Tensora, Tonfa, Five Star Rodeo and Combat Taijutsu.
+- More bard songs, reactions and passives, including Shield of Songs. Added healing and cleansing techniques, more Genjutsu Kai training and Favour's Focus.
+- Added further Eight Gates chakra slots, aspect capacity and chakra-infused jutsu training.
+- Power Training replaces Weighted Scroll Training: weapons launched from scroll techniques can penetrate lower-rank deflection.
+- Corrected post-based timings on the new December techniques to use six seconds per archive post.
+
+### Crafting, clay and transformations
+
+- More Artisan and Alchemy training, including fast item creation, focused crafting skills, additional apprenticeship crafts, poison specialisation and alchemical item reinforcement.
+- Added eighteen enchantment seals and a mounted guard seal whose bonuses apply while riding.
+- **Toujitakumi clay:** Sankuchi clay, flavoured clay, training clay and pouches holding 20–80 slots. Bombs now spend clay, with Mouth Control, Clay Life and Clay Practice training.
+- **Mabuki living weapons:** transform into a weapon that an ally can wield, and turn back when released or dropped.
+- Weapon-form training now lets players choose individual forms for Mabuki and Yokushin's candy weapons.
+- **Ritual of Wires:** a wire body, stolen hearts that serve as extra lives, Heart Control and Wings of Wire. Usable stolen hearts can open their elemental release trees beyond the normal build limits.
+- **Dead Cell Seal:** egg production, tissue-hardening training and seal-child summons.
+
+### Animations and interface
+
+- Chōjū Giga gains its own scroll, leaping ink-beast and splash animations. Summoned beasts appear when the ink lands.
+- New art and effects for fire lions, dragon fire, lightning snakes and ravens, sharks, bird volleys, crystal leaves, sand snakes, wire wings and masks.
+- Added procedural effects for techniques such as Black Cat, Sand Sphere, Demonic Flame Blade, Mud Dome and Shield of Songs, plus more hand, body and weapon choreography and bard-song visuals.
+- Expanded animation coverage for the newly added techniques, with fitting strikes, cuts, volleys, barriers and other effects replacing generic fallback visuals.
+- Added more technique icons and improved the Ninja tab's learned-technique grids to prevent overlapping icons.
+- **Profession trees now appear under Other** in Learn Techniques and the technique palette, including Artisan, Alchemy, Puppetry and Rituals. Costs and learning requirements are unchanged.
+- Technique descriptions more clearly identify what each bonus improves.
+
+### Fixes and compatibility
+
+- Fixed stolen hearts being spent without saving the ninja, including repeated death checks from the same blow.
+- Fixed the conflict between Kamashi's Harvest passive and Harvest of Souls.
+- Fixed puppet-workshop bills not being worked.
+- Fixed duplicate or missing technique references, shield-definition errors, hidden-passive loading errors on RimWorld 1.7, missing icons, Sankuchi clay graphics and clay-recipe sounds.
+- Improved Pack Mule compatibility with Vanilla Expanded Framework and prevented temporary candy weapons from gaining crafting recipes through other mods.
+- Fixed player-faction lookup errors during NPC generation.
+- Fixed fame-aura loading errors in older saves while preserving the displayed names and aura duration.
+- Improved Food Variety save compatibility: stale pawn references are safely skipped, and dietary records no longer carry over from a previously loaded world.
+- Fixed gene-related ability checks running before save loading had finished.
+
+
+## Updates 606–647: archive scale, clans and rank ladders
+- Damage, armour, dodge and attack speed follow the archive's scale; **1 Armour Point absorbs 2.7 damage**. Around 200 passives and the 56 NFRP traits were brought to the archive's values.
+- Several tree masteries unlock automatically at their TP threshold. Opening a tree grants its Release Skill, Perception or qualifying stance, and the tree's other techniques require it.
+- Bloodlimits remain genes while clans use membership, with birth, initiation and ritual joining. Existing clan genes are converted. Ice, Wood, Crystal and Paper become learnable through their archive prerequisites; Yuki and Senju have their own Clan trees.
+- The Rinnegan opens and closes, and Six Paths techniques require it open. The shaped Mangekyō tree sits under Uchiha.
+- Hyuuga techniques were brought closer to the archive, missing techniques and icons added, and affected older saves repaired.
+- Nearly 300 additional ranks, retrainings and relearns expand clan, elemental, universal, weapon, taijutsu and medical arts. Clone counts follow the archive, and elemental clones use their own element rather than copying the caster's weapon.
+- Expanded techniques include Chōjū Giga, Meteor Crush, Graffiti of Warding, Block and Charge, Transitional Membrane, Tetraplate, Elemental Dominance, Human Firebomb, Fire Link, Soul of a Titan, Petrify and Vector Arrow. Sand Scorpion Duplicate adds C and B ranks; Paper Familiar spans D–S with mice, cranes, wolves, horses and a dragon.
+- Jutsu Focus lets a ninja choose a category whose techniques become harder to resist. Clay Infusion follows rank order and preparation requirements. Tempest-channel handseals need working hands without the appropriate training.
+- Cherry blossoms for Sakurai, a new gunbai, upgraded Kazeraikou storms and Great Fireball, plus new gate, mastery, Hyuuga and passive icons.
+
 ## Update 605: new puppet and Hiraishin art, clean new games
 - Kankurō's puppets Karasu (Crow), Kuroari (Black Ant) and Sanshōuo (Salamander) are now wooden puppets on the map and in the inventory, in place of the old stone-golem look. The ten puppetry technique icons were redrawn to show them and their chakra threads.
 - The six Hiraishin (Flying Thunder God) icons show Minato's three-pronged kunai.

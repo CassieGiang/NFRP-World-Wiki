@@ -61,3 +61,13 @@ When a swordsman dies in the living world (old age, war), another ninja of his v
 
 ## The weapon-sealing scroll
 A great scroll worn in the belt slot, written at a scribe desk. It holds up to 10 weapons: seal them from your hands or inventory, then **Buki Kaihō (Weapon Release)** rains them all on an area up to 14 cells away (15 chakra). Each weapon strikes a foe there with its own force and lands on the ground to be picked up again. While it is worn, **Sōshōryū (Twin Rising Scrolls)** is 50% stronger.
+
+## Chibaku Tensei retraining
+Once Chibaku Tensei is learned, buy up to **10 additional trainings at 50 TP each**. Each training expands the affected field and raises crushing damage: the pull radius grows from **7.9 to 12.9 cells**, and the crush amount from **10 to 20** at the cap.
+
+The sphere can also pull loose ground weapons and items, then crush them. Surviving objects drop when the sphere crumbles. This can destroy loot, so aim carefully. Retraining requires a living, unsuspended Rinnegan user with a Training Points build.
+
+Normal Kirin and the combined **Planetary Devastation: Kirin** have dedicated effects; ordinary Chibaku Tensei remains available. The old separate Chibaku retraining addon is now included in the main mod.
+
+## Tailed-beast control
+Wood Release can subdue a rampaging tailed beast and calm a jinchūriki losing control. Sharingan has a calming technique; Mangekyō can maintain control of one beast with ongoing chakra upkeep. Rinnegan chakra receivers bind a beast for the user's lifetime. Ordinary animal taming and generic control techniques cannot tame a tailed beast.

@@ -31,3 +31,10 @@ Room seals are written at the **scribe desk** and placed like furniture, on the 
 ## Attachments and quivers
 - Red dot sights, scopes, stabilizers and pistol grips are fitted to ranged weapons like seals.
 - **Quivers of special arrows** are worn in the belt slot: broad-head, bullet-point, blunt, superheated, screaming, whistling, net, boreworm and tracer arrows. The quiver's effect works with every hit of the wearer's bow, crossbow or sling.
+
+## Ninja Stasis Seal
+A dedicated stationary containment building stores one humanlike pawn in suspended animation, without ageing. It uses cryptosleep-style suspension, with a glowing seal and sealing/release effects.
+
+Select a colonist and right-click the seal to enter it, or use **Seal … in stasis** to carry an eligible downed pawn inside. The target must be living and humanlike; quest lodgers are excluded. Open the seal to release its occupant. Release does not apply technological cryptosleep sickness.
+
+This building is included in NFRP World; the earlier separate local stasis addon is no longer needed.

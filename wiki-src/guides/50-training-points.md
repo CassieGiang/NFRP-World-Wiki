@@ -1,7 +1,7 @@
 # Training Points
 Every ninja of yours has a pool of **Training Points (TP)**, as in NFRP. TP set the ninja's class (D to S) and pay for techniques, which you choose yourself in the **Learn techniques** window.
 
-@@summary One pool of Training Points per ninja sets the class (D, C at 500, B at 1,500, A at 3,000, S at 5,500) and pays for techniques at NFRP's prices (E 5, D and C 10, B 40, A 80, S 100). TP come from training, classes, missions, exams, fights and a little casting. Techniques are bought in the Learn techniques window and never learn themselves.
+@@summary One pool of Training Points per ninja sets the class (D, C at 500, B at 1,500, A at 3,000, S at 5,500) and pays for techniques at NFRP's prices (E 5, D and C 10, B 40, A 80, S 100). TP come from training, classes, missions, exams, fights and a little casting. Buy techniques in Learn Techniques; tree entry techniques and threshold-based masteries can be granted automatically.
 
 ## Class
 The total TP a ninja has ever earned sets the class. Spending never lowers it.
@@ -21,7 +21,7 @@ E 5, D 10, C 10, B 40, A 80, S 100 TP, the same at every class. A technique with
 - **Free:** Academy techniques for genin and up (see [Ninja ranks](ranks.html)); the eye itself (Sharingan, Byakugan) and other techniques that come with a gene, trait or item; your signature techniques; a weapon's own technique.
 - **Fixed archive prices:** a few techniques keep the archive's own price instead of their rank's: Ganjō (Toughness) 30, Kongō Ganjō (Epic toughness), Tesshin (Steel mind) and Fukutsu (Unbowed) 20, and Impeccable Will and Indomitable Fortitude 10, 10, 20, 20, 30, 30. See [Saves and armour points](saves-and-armour-points.html).
 - **Technique scrolls**, **written scrolls** and grimoires teach at half price (the scroll or grimoire says up front if the pool is short); teachers and wandering masters charge the full price. Under Training Points a written scroll has no class level gate: the class, the TP and any prerequisite decide.
-- **Prerequisites:** a technique that builds on another needs it first, as in the role-play: Greater Blade Rush needs Blade Rush, Wind Kage Bunshin needs Shadow Clone, Kirin needs Chidori and Great Fireball, and the Great Fireball needs the Sharingan, so only Uchiha learn Kirin. The grey row names the missing technique.
+- **Prerequisites:** a technique that builds on another needs it first, as in the role-play: Greater Blade Rush needs Blade Rush, Wind Kage Bunshin needs Shadow Clone, Kirin needs Chidori and Great Fireball, and their own tree and eye prerequisites still apply. The grey row names the missing technique.
 - **Element body flickers** need their nature: Kaze Shunshin (Wind Flicker) wind; Mizu Shunshin (Water Flicker) and Kiri Shunshin (Mist Flicker) water; Tsuchi Shunshin (Earth Flicker) earth; Hi Shunshin (Fire Flicker) fire; Rakurai Shunshin (Bolt Flicker) lightning; Suna Shunshin (Sand Flicker) sand; Yuki Shunshin (Snow Flicker) ice. One already learned in an older save stays.
 - There is no Taijutsu or Ninjutsu level gate for Training Points ninja: only the class, the price and the prerequisites.
 - Learning still has to fit the [ninja build](builds.html) and any tree lock (a [tree scroll](tree-scrolls.html), a bloodline, the Sharingan and so on).

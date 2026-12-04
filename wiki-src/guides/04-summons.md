@@ -23,3 +23,6 @@ Golems, fabled animals, a bone steed and animals sealed into scrolls.
 
 ## Capturing animals
 - Monster Trainers learn **Capture Seal** (C/B/A). Weaken a wild animal below half health, or down it, then seal it into a **capture scroll**. Using the scroll later releases the animal, tamed and bonded to the user.
+
+## Tailed beasts are not ordinary captures
+Tailed beasts cannot be tamed with normal animal taming or generic capture/control techniques. Their special Wood Release, Sharingan, Mangekyō and Rinnegan controls are described in [Rare arts](rare-arts-and-legendary-blades.html#tailed-beast-control).

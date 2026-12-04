@@ -35,3 +35,6 @@ All of these need the First Gate learned.
 - **Wages of Sin** (S): a crushing blow that leaves the target helpless.
 
 Damaging strikes hit anyone in the way, friends included. Technique and style material from the Naruto Forum Role-play (NFRP) community archive.
+
+## Further training
+The Gates now include Middle and Higher chakra slots, Enhanced Aspect Capacity, Chakra-Infused Jutsus and Twin Aspect. These have their own repeated learnings; the technique cards list the available ranks. Twin Aspect's release options are choices within its learning cap, not eight separate copies of the cap.

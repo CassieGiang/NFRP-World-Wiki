@@ -41,3 +41,16 @@ Made by any alchemist at the alchemy table:
 - **Exploding spiders**: flame, frost and shock traps, built from the Security tab.
 - **Create fire** and **create stone** vials (thrown): a line of fire or a short stone wall.
 - **Sunrod**: leaves a floating light for a day.
+
+## Artisan Forge (Kajiba)
+Design an item before crafting it at the **Artisan Forge**. Choose its material and quality, then add quality-based benefits and enchantment seals. Higher grades demand more crafting skill, more work and more silver. The design window shows the requirements before committing to the job.
+
+Artisan and Alchemy now have more repeated training, including fast creation, focused crafts, poison specialisation and item reinforcement. Crafting Time bonuses speed up the bill being worked. Eighteen additional enchantment seals and a mounted guard seal expand the equipment options.
+
+## Toujitakumi clay
+Toujitakumi bombs spend clay. Use **Sankuchi clay**, flavoured clay or training clay as appropriate, and clay pouches with **20–80 slots** to carry supplies. The NPC exemption keeps generated enemies from requiring a player supply chain.
+
+**Mouth Control** covers safer handling and two-mouth bombs; **Clay Life** adds creature bombs through D–S ranks; **Clay Practice** supports training. Learn the required Clay Infusion rank in order before preparing a bomb of that rank.
+
+## Animal keeping
+The **Animal Pen** and **Breeding Kennel** hold and feed animals: five small, three medium or one large animal. The kennel pairs a fertile female with a male of her kind for breeding.

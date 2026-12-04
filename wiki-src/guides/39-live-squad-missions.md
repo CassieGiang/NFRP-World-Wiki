@@ -63,3 +63,6 @@ The **Mission records** window lists every mission with its full log, your missi
 
 ## Settings
 Settings → World and events → Living world: **Live squad missions**, **Mission bonding**, and sliders for rewards, injuries, relic chance and replay speed.
+
+## Creating a team
+In **Ninja world → Missions**, any **ranked** ninja can lead or join a team. A genin does not need a chūnin leader merely to create the team. **Unranked pawns remain excluded.** Mission difficulty, rank checks for rewards and the team's combat strength still matter.

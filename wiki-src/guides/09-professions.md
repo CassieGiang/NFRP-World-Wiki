@@ -60,3 +60,8 @@ Ninja who already had a discipline, or already knew a technique of one of these 
 - **Black Secret Technique: Machine One Shot** (A): with a foe caught in Black Ant and Crow within 3 cells of it, Crow's blades go through the barrel. Very heavy damage.
 
 Puppet poison slows and weakens; it wears off in about two days and does not kill. Puppets themselves can't be poisoned.
+
+## Finding profession techniques
+Use **Other** in Learn Techniques and in the Jutsu palette for Artisan, Alchemy, ANBU, Bard, Sensor, Soulcaster, Monster Trainer, Venator, Puppetry, Rituals and Contract Bonds. The move changes where the trees are displayed, not the costs or the requirements for taking a profession.
+
+Artisans can use the [Artisan Forge](crafting.html#artisan-forge-kajiba) to design equipment. New Alchemy and Artisan training includes faster item creation, craft specialisation, apprenticeship crafts, poison specialisation and alchemical reinforcement. Browse the current tree cards for ranks and repeated learnings.
