@@ -39,7 +39,7 @@ The side panel shows the current facing, frame/material, control load, weapon so
 | Armoured | Salamander | 3 | 2 / 1 / 1 |
 | Human | Preserved humanoid | 3 | 2 / 1 / 1 |
 
-Light frames move faster and their mechanisms wear faster. Armoured frames move more slowly. Damaged mechanisms reduce movement. The material selector supports **20 materials**: the original wood, steel and plasteel, plus 17 NFRP resources. Material changes packed mass, mechanism/module wear resistance, armour and chassis tint. It does not multiply chakra damage or copy weapon/apparel seal effects. Donor skin and hair retain their original colours. The durability column below describes mechanism wear resistance, not a multiplier to pawn health or core survival.
+Light frames move faster and their mechanisms wear faster. Armoured frames move more slowly. Damaged mechanisms reduce movement. The material selector supports **20 materials**: the original wood, steel and plasteel, plus 17 NFRP resources. Material changes packed mass, mechanism/module wear resistance, armour-point capacity and chassis tint. It does not multiply chakra damage or copy weapon/apparel seal effects. Donor skin and hair retain their original colours. The durability column below describes mechanism wear resistance, not a multiplier to pawn health or core survival.
 
 | Construction bill | Materials |
 |---|---|
@@ -72,9 +72,25 @@ The work is performed at the workshop. Queuing a bill does not instantly spawn a
 | zalantar wood | 100% | ×1.125 |
 | golden beech wood | 70% | ×1.0 |
 
-NFRP timber frames use **120 of the selected wood, 90 steel and 40 cloth**. NFRP metal frames use **180 of the selected metal, 60 wood and 40 cloth**. These are puppet-specific recipes. Durability uses the resource’s MaxHitPoints factor; mass is scaled from its resource mass. Added sharp/blunt/heat armour is mapped from its StuffPower values at 0.15/0.30/0.15 respectively. This is a chassis mapping, not automatic inheritance of every equipment property.
+NFRP timber frames use **120 of the selected wood, 90 steel and 40 cloth**. NFRP metal frames use **180 of the selected metal, 60 wood and 40 cloth**. These are puppet-specific recipes. Durability uses the resource’s MaxHitPoints factor; mass is scaled from its resource mass. Material armour-point capacity uses its durability factor and sharp/blunt StuffPower values at 0.15/0.30. It does not add percentage armour ratings. This is a chassis mapping, not automatic inheritance of every equipment property.
 
 Human preservation and reconstruction keep their base package and add **60 selected material** when using a non-wood frame. Changing an existing frame’s material costs the normal refit package **plus 60 of the new material**; changing only modules keeps the old refit cost. NFRP-material servicing adds **6 of that material** to the normal service package. The queued bill lists its exact ingredients. Existing saved bills and Wood/Steel/Plasteel blueprints retain their identifiers.
+
+## Puppet armour points
+
+Designed puppets use the main NFRP armour-point damage dispatch: **1 AP absorbs 2.7 damage before wounds**. The health tab and Puppet control show current / maximum AP. A 27-damage hit spends 10 AP; once the pool is empty, the remaining damage reaches the body and mechanisms normally. This respects the main mod’s Saves and Armour setting and its existing damage exclusions.
+
+| Frame | Base AP before material/plating |
+|---|---|
+| Light | 20 |
+| Standard | 30 |
+| Trap | 40 |
+| Armoured | 60 |
+| Human | 40 |
+
+Maximum AP is `round(base × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus **20** for reinforced plating. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional addon balance values, not verified archive puppet statistics.
+
+**Workshop servicing and body reconstruction restore AP.** Folding, deploying, rest, saving/loading and a module/material refit preserve remaining AP (clamped to the new maximum); they do not refill it. Unlike living ninja, mechanical frames do not regain armour points through sleep. Old designed puppets receive their initial pool once on migration. Legacy puppets without a designer profile keep their existing behaviour.
 
 ## Mechanisms
 
@@ -86,7 +102,7 @@ Each mechanism can be fitted once. Cable, crushing arm, shield frill, capture ch
 | Weapon | Crushing arm | A slower blunt blow with a short stun. |
 | Weapon | Needle launcher | Three needles per volley; 36 rounds before reloading. |
 | Weapon | Retracting cable | Pull a foe within eight cells to a clear space beside the puppet. |
-| Defence | Reinforced plating | Adds sharp and blunt protection while usable. |
+| Defence | Reinforced plating | Adds 20 armour points to the chassis pool. |
 | Defence | Reinforced joints | Halves mechanism-frame wear; competes with plating/shield. |
 | Defence | Shield frill | Armoured bodies only; needs the controller's Salamander Shield technique. |
 | Utility | Poison smoke launcher | Three charges; the area can poison allies as well as enemies. |

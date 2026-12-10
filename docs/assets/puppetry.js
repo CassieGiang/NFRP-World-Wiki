@@ -19,20 +19,21 @@
     if(s.modules.includes('Shield')&&s.frame!=='Armoured')return 'The shield frill needs the Armoured frame.';
     return null;
   }
+  function armour(s){const m=materials[s.material];const frame=s.human?40:s.frame==='Light'?20:s.frame==='Armoured'?60:s.frame==='Trap'?40:30;return Math.max(1,Math.round(frame*m.durability*(1+m.sharp+m.blunt))+(s.modules.includes('Plating')?20:0));}
   function render(){
     const body=state.human?'Human':state.frame==='Trap'?'BlackAnt':state.frame==='Armoured'?'Salamander':'Crow';
     const im=$('[data-pp-image]');im.src='../assets/puppetry/'+body+'_'+facings[face]+'.png';im.alt=labels[face]+'-facing '+body+' chassis';im.style.transform=face===3?'scaleX(-1)':'';
     const mat=materials[state.material];
     im.style.filter=state.material==='Steel'?'saturate(.35) brightness(.8)':state.material==='Plasteel'?'saturate(.6) hue-rotate(15deg)':'';
     $('[data-ppface]').textContent='Facing: '+labels[face];$('[data-pp-headnote]').hidden=!state.human;
-    $('[data-pp-name]').textContent=state.name;$('[data-pp-body]').textContent=state.frame+' / '+mat.label;
+    $('[data-pp-name]').textContent=state.name;$('[data-pp-body]').textContent=state.frame+' / '+mat.label+' · '+armour(state)+' AP';
     const load=(state.human?3:state.frame==='Light'?1:state.frame==='Standard'?2:3)+state.modules.reduce((n,id)=>n+modules[id].load,0);
     $('[data-pp-load]').textContent=load+' / 10 capacity';
     $('[data-pp-slots]').textContent=['Weapon','Defence','Utility'].map(k=>state.modules.filter(id=>modules[id].socket===k).length+' / '+(k==='Weapon'?(state.frame==='Trap'?1:2):1)+' '+k.toLowerCase()).join(' · ');
     $('[data-pp-count]').textContent=state.signatures.length+(state.human?' / 4':'');
     $('[data-pp-cost]').textContent=state.human?mat.humanCost:mat.buildCost;
     $('#pp-material').value=state.material;
-    $('[data-pp-materialstats]').textContent='Mechanism durability '+Math.round(mat.durability*100)+'% · packed mass ×'+mat.massFactor+' · added armour '+Math.round(mat.sharp*100)+'% sharp / '+Math.round(mat.blunt*100)+'% blunt / '+Math.round(mat.heat*100)+'% heat. Material tint is shown in game.';
+    $('[data-pp-materialstats]').textContent='Armour points: '+armour(state)+' AP · absorbs '+(armour(state)*2.7).toFixed(1)+' damage before wounds. Mechanism durability '+Math.round(mat.durability*100)+'% · packed mass ×'+mat.massFactor+'. Workshop service restores AP; folding and rest do not.';
     $('#pp-name').value=state.name;$('[data-pp-signatures]').hidden=!state.human;
     all('[data-frame]').forEach(b=>b.setAttribute('aria-pressed',state.frame===b.dataset.frame));all('[data-material]').forEach(b=>b.setAttribute('aria-pressed',state.material===b.dataset.material));
     all('[data-module]').forEach(b=>{const on=state.modules.includes(b.dataset.module);b.textContent=on?'Remove':'Fit';b.setAttribute('aria-pressed',on);});
