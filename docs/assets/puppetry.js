@@ -3,6 +3,8 @@
   const root=document.getElementById('puppetry-demo');if(!root)return;
   const $=s=>root.querySelector(s),all=s=>Array.from(root.querySelectorAll(s));
   const data=JSON.parse(document.getElementById('puppetry-modules').textContent);
+  const materialData=JSON.parse(document.getElementById('puppetry-materials').textContent);
+  const materials=Object.fromEntries(materialData.map(m=>[m.id,m]));
   const modules=Object.fromEntries(data.map(m=>[m.id,m]));
   const defaults=f=>f==='Trap'?['Blade','Plating','Capture']:f==='Armoured'?['Blade','Shield','Smoke']:['Blade','Needles','Plating','Smoke'];
   let state={name:'Crow',frame:'Standard',material:'Wood',human:false,modules:defaults('Standard'),signatures:[]},face=0,saved=[];
@@ -20,14 +22,17 @@
   function render(){
     const body=state.human?'Human':state.frame==='Trap'?'BlackAnt':state.frame==='Armoured'?'Salamander':'Crow';
     const im=$('[data-pp-image]');im.src='../assets/puppetry/'+body+'_'+facings[face]+'.png';im.alt=labels[face]+'-facing '+body+' chassis';im.style.transform=face===3?'scaleX(-1)':'';
+    const mat=materials[state.material];
     im.style.filter=state.material==='Steel'?'saturate(.35) brightness(.8)':state.material==='Plasteel'?'saturate(.6) hue-rotate(15deg)':'';
     $('[data-ppface]').textContent='Facing: '+labels[face];$('[data-pp-headnote]').hidden=!state.human;
-    $('[data-pp-name]').textContent=state.name;$('[data-pp-body]').textContent=state.frame+' / '+state.material;
+    $('[data-pp-name]').textContent=state.name;$('[data-pp-body]').textContent=state.frame+' / '+mat.label;
     const load=(state.human?3:state.frame==='Light'?1:state.frame==='Standard'?2:3)+state.modules.reduce((n,id)=>n+modules[id].load,0);
     $('[data-pp-load]').textContent=load+' / 10 capacity';
     $('[data-pp-slots]').textContent=['Weapon','Defence','Utility'].map(k=>state.modules.filter(id=>modules[id].socket===k).length+' / '+(k==='Weapon'?(state.frame==='Trap'?1:2):1)+' '+k.toLowerCase()).join(' · ');
     $('[data-pp-count]').textContent=state.signatures.length+(state.human?' / 4':'');
-    $('[data-pp-cost]').textContent=state.human?'Selected donor · 80 steel · 20 plasteel · 20 industrial medicine':state.material==='Wood'?'120 wood · 90 steel · 40 cloth':state.material==='Steel'?'60 wood · 180 steel · 40 cloth':'40 wood · 90 steel · 60 plasteel · 40 cloth';
+    $('[data-pp-cost]').textContent=state.human?mat.humanCost:mat.buildCost;
+    $('#pp-material').value=state.material;
+    $('[data-pp-materialstats]').textContent='Mechanism durability '+Math.round(mat.durability*100)+'% · packed mass ×'+mat.massFactor+' · added armour '+Math.round(mat.sharp*100)+'% sharp / '+Math.round(mat.blunt*100)+'% blunt / '+Math.round(mat.heat*100)+'% heat. Material tint is shown in game.';
     $('#pp-name').value=state.name;$('[data-pp-signatures]').hidden=!state.human;
     all('[data-frame]').forEach(b=>b.setAttribute('aria-pressed',state.frame===b.dataset.frame));all('[data-material]').forEach(b=>b.setAttribute('aria-pressed',state.material===b.dataset.material));
     all('[data-module]').forEach(b=>{const on=state.modules.includes(b.dataset.module);b.textContent=on?'Remove':'Fit';b.setAttribute('aria-pressed',on);});
@@ -36,6 +41,7 @@
     const box=$('[data-pp-saved]');box.replaceChildren();if(!saved.length){const p=document.createElement('p');p.textContent='No plans saved in this demonstration yet.';box.append(p);}saved.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='mbtn';b.dataset.load=String(i);b.textContent=s.name+' · '+s.frame;box.append(b);});
   }
   const moduleBox=$('[data-pp-modules]');data.forEach(m=>{const row=document.createElement('div');row.className='pp-module';const name=document.createElement('strong');name.textContent=m.label+' ['+m.socket+']'+(m.load?' · +1 load':'');const b=document.createElement('button');b.type='button';b.className='mbtn';b.dataset.module=m.id;b.setAttribute('aria-label','Fit or remove '+m.label);const p=document.createElement('p');p.textContent=m.description;row.append(name,b,p);moduleBox.append(row);});
+  $('#pp-material').addEventListener('change',e=>{state.material=e.target.value;render();status('Material selected; review costs and frame properties.');});
   root.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b||!root.contains(b))return;
     if(b.dataset.pptab){show(b.dataset.pptab);return;}

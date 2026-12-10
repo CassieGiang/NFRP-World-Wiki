@@ -39,7 +39,7 @@ The side panel shows the current facing, frame/material, control load, weapon so
 | Armoured | Salamander | 3 | 2 / 1 / 1 |
 | Human | Preserved humanoid | 3 | 2 / 1 / 1 |
 
-Light frames move faster and their mechanisms wear faster. Armoured frames move more slowly. Damaged mechanisms reduce movement. Steel and plasteel add protection and change carried weight; better metal does not multiply chakra damage.
+Light frames move faster and their mechanisms wear faster. Armoured frames move more slowly. Damaged mechanisms reduce movement. The material selector supports **20 materials**: the original wood, steel and plasteel, plus 17 NFRP resources. Material changes packed mass, mechanism/module wear resistance, armour and chassis tint. It does not multiply chakra damage or copy weapon/apparel seal effects. Donor skin and hair retain their original colours. The durability column below describes mechanism wear resistance, not a multiplier to pawn health or core survival.
 
 | Construction bill | Materials |
 |---|---|
@@ -49,6 +49,32 @@ Light frames move faster and their mechanisms wear faster. Armoured frames move 
 | Human preservation | Selected donor, 80 steel, 20 plasteel, 20 industrial medicine |
 
 The work is performed at the workshop. Queuing a bill does not instantly spawn a puppet. A refit changes the mechanisms/material of an existing body family: it cannot turn Black Ant into a Salamander or transfer a human donor into another identity.
+
+## NFRP construction materials
+
+| Material | Mechanism durability | Packed mass multiplier |
+|---|---|---|
+| fire-forged steel | 100% | ×1.3 |
+| frost-forged steel | 100% | ×1.3 |
+| stormium | 100% | ×1.3 |
+| darksteel | 120% | ×1.3 |
+| cold iron | 110% | ×1.3 |
+| alchemical silver | 90% | ×1.3 |
+| mithral | 120% | ×0.39 |
+| adamantine | 200% | ×1.3 |
+| dragonsteel | 140% | ×1.3 |
+| venator's alloy | 120% | ×1.3 |
+| glassteel | 55% | ×1.3 |
+| starmetal | 160% | ×1.3 |
+| ironwood | 160% | ×1.75 |
+| silverbark wood | 80% | ×1.0 |
+| chakra metal | 130% | ×1.04 |
+| zalantar wood | 100% | ×1.125 |
+| golden beech wood | 70% | ×1.0 |
+
+NFRP timber frames use **120 of the selected wood, 90 steel and 40 cloth**. NFRP metal frames use **180 of the selected metal, 60 wood and 40 cloth**. These are puppet-specific recipes. Durability uses the resource’s MaxHitPoints factor; mass is scaled from its resource mass. Added sharp/blunt/heat armour is mapped from its StuffPower values at 0.15/0.30/0.15 respectively. This is a chassis mapping, not automatic inheritance of every equipment property.
+
+Human preservation and reconstruction keep their base package and add **60 selected material** when using a non-wood frame. Changing an existing frame’s material costs the normal refit package **plus 60 of the new material**; changing only modules keeps the old refit cost. NFRP-material servicing adds **6 of that material** to the normal service package. The queued bill lists its exact ingredients. Existing saved bills and Wood/Steel/Plasteel blueprints retain their identifiers.
 
 ## Mechanisms
 
