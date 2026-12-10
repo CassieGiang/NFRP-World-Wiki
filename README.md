@@ -20,3 +20,7 @@ The Kazeraikou clan was created by Marii from NFRP and is used with her permissi
 ## Catalog baseline (4 December 2026)
 
 Refreshed through installed u706-local on RimWorld 1.7.5028 rev893. The input snapshot includes shared 1.6-directory content and 1.7 overrides, with the mod's XML patches applied before generation. Do not treat the historical folder name as 1.6 support. Static cards report authored XML; runtime rules and progression are described in the guides.
+
+## Optional puppetry guide (10 December 2026)
+
+`wiki-src/guides/57-puppetry.md` documents the separately supplied Puppetry Expansion test addon. Its designer/control mockups are under `wiki-src/mockups/`, with scoped behaviour/styles in `puppetry.js` / `puppetry.css` and art in `puppetry-assets/`. The generator copies these assets and adds the guide to navigation and search. The guide identifies the addon boundary and does not imply it is included in the main Workshop release. This focused update does not advance the u706 base-catalog baseline.

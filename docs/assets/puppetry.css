@@ -1,0 +1,31 @@
+#puppetry-demo .pp-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+#puppetry-demo .pp-tabs button{flex:1 1 115px}
+#puppetry-demo button,#puppetry-roster button{min-height:44px}
+#puppetry-demo button[aria-selected="true"],#puppetry-demo button[aria-pressed="true"]{border-color:var(--w-on);background:var(--w-sel);color:#fff}
+#puppetry-demo button:focus-visible,#puppetry-roster button:focus-visible,#pp-name:focus-visible{outline:2px solid var(--w-on);outline-offset:3px}
+#puppetry-demo .pp-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(210px,1fr);gap:14px;align-items:start}
+#puppetry-demo .pp-editor,#puppetry-demo .pp-preview{min-width:0;border:1px solid var(--w-line);padding:14px;background:var(--w-groove)}
+#puppetry-demo [hidden]{display:none!important}
+#puppetry-demo .pp-buttons,#puppetry-roster .pp-buttons{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 16px}
+#puppetry-demo .pp-buttons>button{flex:1 1 150px}
+#puppetry-demo h4,#puppetry-roster h4{color:var(--w-text);margin:12px 0 6px;font-size:14px}
+#puppetry-demo p,#puppetry-roster p{margin:8px 0 12px}
+#puppetry-demo .pp-caption{color:var(--w-soft)}
+#pp-name{width:100%;margin:7px 0 12px;padding:10px;border:1px solid var(--w-line);background:var(--w-top);color:var(--w-text);font:inherit}
+#puppetry-demo .pp-stage{height:240px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#puppetry-demo .pp-stage img{width:100%;height:100%;object-fit:contain;min-height:0;min-width:0;display:block}
+#puppetry-demo [data-ppface]{width:100%}
+#puppetry-demo dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 10px;margin:16px 0;overflow-wrap:anywhere}
+#puppetry-demo dt{color:var(--w-soft)}
+#puppetry-demo dd{margin:0}
+#puppetry-demo .pp-module{border-bottom:1px solid var(--w-line);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
+#puppetry-demo .pp-module p{grid-column:1/-1;margin:0;color:var(--w-soft)}
+#puppetry-demo .pp-status,#puppetry-roster .pp-status{border-top:1px solid var(--w-line);padding-top:12px;min-height:64px;color:var(--w-text)}
+#puppetry-roster .pp-roster-row{padding:10px 0;border-top:1px solid var(--w-line)}
+.puppetry-art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.puppetry-art figure{margin:0;padding:14px;background:var(--tag);border-radius:4px}
+.puppetry-art img{width:100%;height:220px;object-fit:contain;display:block}
+.puppetry-art figcaption,.pp-game-shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.pp-game-shot{margin:20px 0}.pp-game-shot img{max-width:100%;height:auto;display:block}
+@media(max-width:1100px){#puppetry-demo .pp-layout{grid-template-columns:minmax(0,1fr)}#puppetry-demo .pp-preview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 16px}#puppetry-demo .pp-preview .pp-stage{grid-row:2/6;grid-column:1}#puppetry-demo .pp-preview h4,#puppetry-demo .pp-preview>p{grid-column:1/-1}#puppetry-demo .pp-preview dl{grid-column:2;grid-row:2/5}#puppetry-demo [data-ppface]{grid-column:2}.puppetry-art{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#puppetry-demo .mwin,#puppetry-roster .mwin{padding:12px}#puppetry-demo .pp-preview{display:block}#puppetry-demo .pp-stage{height:200px}#puppetry-demo .pp-module{grid-template-columns:minmax(0,1fr)}#puppetry-demo .pp-module button{width:100%}.puppetry-art{grid-template-columns:minmax(0,1fr)}}

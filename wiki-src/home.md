@@ -6,3 +6,5 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 New here? Read [Getting started](guides/getting-started.html), check the [recommended mods](guides/recommended-mods.html), learn about [mounts and flying](guides/mounts-and-flying.html), then browse the [technique trees](trees/index.html), the [creatures](creatures.html) and the [plants](plants.html).
 
 **Wiki refreshed 4 December 2026, through u706.** Explore the [Artisan Forge](guides/crafting.html), [clan memberships and bloodlines](guides/bloodlines.html), [stasis seals](guides/seals.html), new clay and wire arts, and the expanded [technique catalog](trees/index.html). See the [update notes](guides/update-notes.html) for u606–u706.
+
+**New guide, 10 December:** [Puppetry and human puppets](guides/puppetry.html), including an interactive workshop designer, control-panel example and new artwork. This covers the separate Puppetry Expansion test addon; the main Workshop release and u706 catalog are identified separately.

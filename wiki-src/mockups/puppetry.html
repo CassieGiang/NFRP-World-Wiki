@@ -1,0 +1,49 @@
+<figure class="mock bronze" id="puppetry-demo">
+  <div class="mwin">
+    <div class="mtitle">Puppet workshop / Designer</div>
+    <p class="pp-caption">Interactive example · no game items or bills are created</p>
+    <div class="pp-tabs" role="tablist" aria-label="Puppet designer pages">
+      <button type="button" class="mbtn" role="tab" id="pp-tab-blueprints" aria-controls="pp-blueprints" aria-selected="true" data-pptab="blueprints">Blueprints</button>
+      <button type="button" class="mbtn" role="tab" id="pp-tab-frame" aria-controls="pp-frame" aria-selected="false" data-pptab="frame">Frame</button>
+      <button type="button" class="mbtn" role="tab" id="pp-tab-modules" aria-controls="pp-modules" aria-selected="false" data-pptab="modules">Mechanisms</button>
+      <button type="button" class="mbtn" role="tab" id="pp-tab-human" aria-controls="pp-human" aria-selected="false" data-pptab="human">Human puppets</button>
+      <button type="button" class="mbtn" role="tab" id="pp-tab-build" aria-controls="pp-build" aria-selected="false" data-pptab="build">Build &amp; service</button>
+    </div>
+    <div class="pp-layout">
+      <div class="pp-editor">
+        <section id="pp-blueprints" role="tabpanel" aria-labelledby="pp-tab-blueprints" data-pppage="blueprints">
+          <h4>Ready-made frames</h4><p>Choose a starting point. Existing puppets stay unchanged until explicitly refitted.</p>
+          <div class="pp-buttons"><button type="button" class="mbtn" data-preset="Standard">Crow</button><button type="button" class="mbtn" data-preset="Trap">Black Ant</button><button type="button" class="mbtn" data-preset="Armoured">Salamander</button><button type="button" class="mbtn" data-preset="Light">Light scout</button></div>
+          <h4>Saved blueprints</h4><div data-pp-saved><p>No plans saved in this demonstration yet.</p></div>
+        </section>
+        <section id="pp-frame" role="tabpanel" aria-labelledby="pp-tab-frame" data-pppage="frame" hidden>
+          <label for="pp-name">Name</label><input id="pp-name" maxlength="64" value="Crow" autocomplete="off">
+          <h4>Frame</h4><div class="pp-buttons" data-ppframes><button type="button" class="mbtn" data-frame="Light">Light</button><button type="button" class="mbtn" data-frame="Standard">Standard</button><button type="button" class="mbtn" data-frame="Trap">Trap</button><button type="button" class="mbtn" data-frame="Armoured">Armoured</button></div>
+          <h4>Construction material</h4><div class="pp-buttons"><button type="button" class="mbtn" data-material="Wood">Wood</button><button type="button" class="mbtn" data-material="Steel">Steel</button><button type="button" class="mbtn" data-material="Plasteel">Plasteel</button></div>
+          <p>Light favours movement; Trap carries the capture chamber; Armoured carries the shield frill. Select a donor on Human puppets for a preserved body.</p>
+        </section>
+        <section id="pp-modules" role="tabpanel" aria-labelledby="pp-tab-modules" data-pppage="modules" hidden><h4>Fit mechanisms</h4><p>Remove an occupied socket before fitting another module.</p><div data-pp-modules></div></section>
+        <section id="pp-human" role="tabpanel" aria-labelledby="pp-tab-human" data-pppage="human" hidden>
+          <h4>Examine remains</h4><p>Fresh dead humanlike donor · intact head and torso. The example controller has Master Preservation, allowing four signatures.</p>
+          <button type="button" class="mbtn" data-donor>Select example donor: Renji</button>
+          <div data-pp-signatures hidden><h4>Supported learned signatures</h4><div class="pp-buttons"><button type="button" class="mbtn" data-signature="Flame Dart">Flame Dart · tier 1</button><button type="button" class="mbtn" data-signature="Drench">Drench · tier 1</button><button type="button" class="mbtn" data-signature="Gust">Gust · tier 1</button><button type="button" class="mbtn" data-signature="Rock Bolt">Rock Bolt · tier 1</button></div><p>Excluded examples: profession passives, clones and evolving ocular systems. The game lists unsupported techniques actually learned by your donor.</p></div>
+        </section>
+        <section id="pp-build" role="tabpanel" aria-labelledby="pp-tab-build" data-pppage="build" hidden>
+          <h4>Construction</h4><p>A qualified Puppeteer must work the bill and supply its materials.</p>
+          <div class="pp-buttons"><button type="button" class="mbtn" data-ppsave>Save blueprint</button><button type="button" class="mbtn pri" data-ppqueue>Queue construction bill</button></div>
+          <h4>Existing puppet</h4><p>In game, select a packed puppet on the ground, a preserved core or a human wreck before queuing the matching bill.</p><div class="pp-buttons"><button type="button" class="mbtn" data-service="Refit">Queue refit of selected puppet</button><button type="button" class="mbtn" data-service="Service">Queue repair and reload</button><button type="button" class="mbtn" data-service="Poison">Load poison: 2 neutroamine + 1 medicine</button></div>
+        </section>
+      </div>
+      <aside class="pp-preview" aria-label="Live blueprint">
+        <h4>Live blueprint</h4><div class="pp-stage"><img data-pp-image src="../assets/puppetry/Crow_south.png" alt="South-facing Crow puppet" width="256" height="256"></div>
+        <button type="button" class="mbtn" data-ppface>Facing: South</button>
+        <p data-pp-headnote hidden>Chassis art: donor head and hair are added in game.</p>
+        <dl><dt>Name</dt><dd data-pp-name>Crow</dd><dt>Body</dt><dd data-pp-body>Standard / Wood</dd><dt>Control load</dt><dd data-pp-load>2 / 10 capacity</dd><dt>Sockets</dt><dd data-pp-slots>2 / 2 weapons · 1 / 1 defence · 1 / 1 utility</dd><dt>Signatures</dt><dd data-pp-count>0</dd></dl>
+        <h4>Construction package</h4><p data-pp-cost>120 wood · 90 steel · 40 cloth</p>
+      </aside>
+    </div>
+    <p class="pp-status" role="status" aria-live="polite" data-pp-status>Choose a preset. This demonstration does not affect a game.</p>
+  </div>
+  <figcaption>Designer mockup based on the 9 December expansion. Names and donor records are examples; socket limits, costs and control-load calculation follow the installed code. Plans saved here last only until the page is reloaded.</figcaption>
+</figure>
+<script type="application/json" id="puppetry-modules">[{"id": "Joints", "label": "Reinforced joints", "description": "Halves wear on the mechanism frame. Competes with plating or a shield frill.", "socket": "Defence", "load": 0}, {"id": "Plating", "label": "Reinforced plating", "description": "Additional sharp and blunt protection.", "socket": "Defence", "load": 0}, {"id": "Shield", "label": "Shield frill", "description": "Armoured frames only. Requires the controller's Salamander Shield technique.", "socket": "Defence", "load": 1}, {"id": "AmmoRack", "label": "Ammunition rack", "description": "Doubles carried needle ammunition to 72 rounds.", "socket": "Utility", "load": 1}, {"id": "Capture", "label": "Capture chamber", "description": "Barrel/trap frames only. Releases captives safely when folded or destroyed.", "socket": "Utility", "load": 1}, {"id": "Explosive", "label": "Explosive compartment", "description": "Three explosive charges. ALL pawns in the blast can be hit, including allies and the controller.", "socket": "Utility", "load": 1}, {"id": "RepairKit", "label": "Field repair kit", "description": "Two repair charges for adjacent friendly puppets. Workshop service reloads them.", "socket": "Utility", "load": 0}, {"id": "Poison", "label": "Poison reservoir", "description": "Twelve poisoned hits per load. Load at the workshop with 2 neutroamine and 1 medicine; competes with smoke/capture.", "socket": "Utility", "load": 0}, {"id": "Smoke", "label": "Poison smoke launcher", "description": "Three charges. Poisons flesh in its area, including allies.", "socket": "Utility", "load": 0}, {"id": "CrushingArm", "label": "Crushing arm", "description": "A slow close-range crushing blow with a short stun. Uses one weapon socket.", "socket": "Weapon", "load": 1}, {"id": "Blade", "label": "Hidden blades", "description": "A dedicated close-range blade strike. Mount damage reduces its force.", "socket": "Weapon", "load": 0}, {"id": "Needles", "label": "Needle launcher", "description": "Three needles per volley; 36 rounds. Refill at the workshop.", "socket": "Weapon", "load": 0}, {"id": "Cable", "label": "Retracting cable", "description": "Catch an enemy within eight cells and pull them beside the puppet.", "socket": "Weapon", "load": 1}]</script>

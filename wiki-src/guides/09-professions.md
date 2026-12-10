@@ -41,6 +41,8 @@ Ninja who already had a discipline, or already knew a technique of one of these 
 - Weapons: battle umbrellas, throwing disks, war boomerangs, senbon, and two legendary blades, the clockwork blade and the blade of the dhampir.
 
 ## Puppeteer
+The paragraphs below describe **base NFRP World puppetry**. The separate **Puppetry Expansion** test addon adds designed frames, mechanisms, a control panel and human preservation. See [Puppetry and human puppets](puppetry.html) for its interactive workshop mockup, requirements, costs and different control/range rules. It must be supplied and enabled separately.
+
 **Take Puppeteer…** in the ninja build (Miscellaneous, trades a mastery) opens the tree **Kugutsu no Jutsu (Puppet Technique)**. Puppets are built objects: a Puppeteer makes them at the **puppet workshop** (research: puppet making), carries them folded in the pack, and unseals them in a fight.
 
 **On the threads.** An unsealed puppet stands beside its Puppeteer and is ordered like a drafted fighter. It must stay within 12 cells: farther than that, or if the Puppeteer is downed, stunned or gone, the threads snap and the puppet folds up where it stands. **Seal puppet** folds it on purpose; within 2 cells it goes back into the pack. A puppet keeps its damage until repaired. At 0 it leaves a **broken puppet**, which the workshop rebuilds for a third of the materials.

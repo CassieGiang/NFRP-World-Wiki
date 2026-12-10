@@ -115,7 +115,7 @@ for f in glob.glob(os.path.join(SRC, 'Patches', '*.xml')):
 # icons next to bolded names in the guides (Cassie, 29 Oct: "the wiki doesn't have much of visuals"): label -> image, filled as pages are built
 NAMEIC = {}
 import hashlib as _hl   # a new stylesheet or script reaches visitors at once (their browser cached the old one)
-ASSET_V = _hl.sha1(b''.join(open(os.path.join(HERE, f), 'rb').read() for f in ('style.css', 'mock.css', 'search.js', 'mock.js'))).hexdigest()[:8]
+ASSET_V = _hl.sha1(b''.join(open(os.path.join(HERE, f), 'rb').read() for f in ('style.css', 'mock.css', 'search.js', 'mock.js', 'puppetry.css', 'puppetry.js'))).hexdigest()[:8]
 def _nkey(s): return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', ' ', (s or '').lower())).strip()
 def name_icon(label, im, prio):
     k = _nkey(label)
@@ -277,10 +277,10 @@ GUIDE_GROUPS = [
     ('Your ninja', 'What a ninja can become.', ['bloodlines', 'tree-scrolls', 'world-of-naruto-techniques', 'rare-arts-and-legendary-blades', 'signature-techniques', 'custom-mangekyou', 'more-arts', 'genjutsu-schools', 'beast-and-skill-arts', 'eight-gates', 'hand-signs', 'chakra-paper', 'kazeraikou', 'names-and-backstories']),
     ('Fighting', 'How fights work, and how to win them.', ['break-and-combos', 'jutsu-chains-and-solo-combos', 'elemental-combos', 'stances-and-squads', 'ninja-tool-kit', 'shinobi-weapons', 'summons', 'contract-bonds', 'creatures-and-undead', 'visual-effects']),
     ('The world', 'Villages, missions and the people in them.', ['factions', 'world', 'diplomacy', 'living-world', 'live-squad-missions', 'fame-bingo-book-and-rivals', 'reputation-duels-and-intel', 'storytellers']),
-    ('Village and crafting', 'Building your hidden village.', ['crafting', 'seals', 'gear', 'professions', 'ninja-research', 'rituals', 'ideology', 'stronghold-rooms']),
+    ('Village and crafting', 'Building your hidden village.', ['crafting', 'seals', 'gear', 'professions', 'puppetry', 'ninja-research', 'rituals', 'ideology', 'stronghold-rooms']),
     ('More', '', ['for-modders', 'update-notes']),
 ]
-GUIDE_NEW = {'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
+GUIDE_NEW = {'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
 REFERENCE = [('trees/index.html', 'Technique trees'), ('items.html', 'Items and gear'), ('seals.html', 'Seals'), ('creatures.html', 'Creatures'),
              ('plants.html', 'Plants'), ('factions.html', 'Factions')]
 def _guide_titles():
@@ -330,6 +330,8 @@ def seals_r(ranks):
 def page(path, title, body, depth=None, desc='', with_rail=True):
     depth = path.count('/') if depth is None else depth
     up = '../' * depth
+    puppet_css = f'<link rel="stylesheet" href="{up}assets/puppetry.css?v={ASSET_V}">' if path == 'guides/puppetry.html' else ''
+    puppet_js = f'<script src="{up}assets/puppetry.js?v={ASSET_V}"></script>' if path == 'guides/puppetry.html' else ''
     top = 'guides/index.html' if path.startswith('guides/') and path != 'guides/update-notes.html' else 'trees/index.html' if path.startswith('trees/') else \
           'world.html' if path in ('creatures.html', 'plants.html', 'factions.html') else 'items.html' if path == 'seals.html' else path
     nav = ''.join(f'<a href="{up}{h}"{" class=on" if h == top else ""}>{E(l)}</a>' for h, l in NAV)
@@ -340,7 +342,7 @@ def page(path, title, body, depth=None, desc='', with_rail=True):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&display=swap">
 <link rel="stylesheet" href="{up}assets/style.css?v={ASSET_V}"><link rel="stylesheet" href="{up}assets/mock.css?v={ASSET_V}"><link rel="icon" href="{up}assets/icon.png">
-</head><body>
+{puppet_css}</head><body>
 <header><div class="hin"><a class="brand" href="{up}index.html"><img src="{up}assets/icon.png" alt=""><span>NFRP World</span></a>
 <nav>{nav}</nav>
 <div class="search"><input id="q" type="search" placeholder="Search techniques, guides, items…" autocomplete="off" aria-label="Search"><kbd>/</kbd><div id="hits"></div></div>
@@ -348,7 +350,7 @@ def page(path, title, body, depth=None, desc='', with_rail=True):
 <main{" class=wide" if with_rail else ""}>{body}</main>
 <footer>NFRP World is a RimWorld mod by Cassie, an add-on for World of Naruto and Taran Magic Framework. Technique and clan material from the Naruto Forum Role-play (NFRP) community archive. The Kazeraikou clan was created by Marii from NFRP and is used with her permission. This wiki is generated from the mod's files.</footer>
 <script>window.ROOT="{up}";</script><script src="{up}assets/search.js?v={ASSET_V}"></script><script src="{up}assets/mock.js?v={ASSET_V}"></script>
-</body></html>'''
+{puppet_js}</body></html>'''
     p = os.path.join(OUT, path); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, 'w', encoding='utf-8').write(doc)
 
@@ -798,6 +800,11 @@ for g, d, l in GUIDE_GROUPS:
     gi += f'<section class="group" id="{slug(g)}"><h2>{E(g)}</h2>' + (f'<p>{E(d)}</p>' if d else '') + '<div class="glist">' + \
           ''.join(f'<a href="{x}.html"><b>{E(GUIDE_TITLES[x])}{" <span class=new>NEW</span>" if x in GUIDE_NEW else ""}</b><small>{E(short(GBLURB.get(x, ""), 110))}</small></a>' for x in l) + '</div></section>'
 page('guides/index.html', 'Guides', gi)
+index.extend([
+    ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Optional Puppetry Expansion'],
+    ['Human puppet preservation', 'Guide', 'guides/puppetry.html#human-puppets', 'Donors, signatures and unique cores'],
+    ['Puppet control', 'Guide', 'guides/puppetry.html#control-and-chakra', 'Orders, ammunition and control capacity'],
+])
 
 # ───────────────────────────── world hub
 def _count(path, pat='class="item unit"'):
@@ -835,7 +842,8 @@ page('index.html', 'Home', hero + stats + '<h2>Find it by what you are doing</h2
 
 # ───────────────────────────── assets
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
-for f in ('style.css', 'search.js', 'mock.css', 'mock.js'): shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
+for f in ('style.css', 'search.js', 'mock.css', 'mock.js', 'puppetry.css', 'puppetry.js'): shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
+shutil.copytree(os.path.join(HERE, 'puppetry-assets'), os.path.join(OUT, 'assets', 'puppetry'), dirs_exist_ok=True)
 pv = os.path.join(SRC, 'About', 'Preview.png')
 if os.path.exists(pv):
     from PIL import Image

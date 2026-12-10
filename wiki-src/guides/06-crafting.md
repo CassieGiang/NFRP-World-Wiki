@@ -54,3 +54,6 @@ Toujitakumi bombs spend clay. Use **Sankuchi clay**, flavoured clay or training 
 
 ## Animal keeping
 The **Animal Pen** and **Breeding Kennel** hold and feed animals: five small, three medium or one large animal. The kennel pairs a fertile female with a male of her kind for breeding.
+
+## Puppet workshop
+The normal **Puppet Workshop** builds the three base puppets. With the separate **Puppetry Expansion** test addon enabled, its **Puppet designer** button opens blueprints, frame/materials, mechanisms, human donors and construction/service bills. Refitting, repair/reload, poison loading and core reconstruction all use real bills and materials. See [Puppetry and human puppets](puppetry.html) for the interactive UI, costs and requirements; this optional addon is separate from the main Workshop release.
