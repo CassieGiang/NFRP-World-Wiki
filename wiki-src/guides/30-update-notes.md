@@ -3,11 +3,11 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
-## 10 December 2026: optional Puppetry Expansion guide
+## 10 December 2026: puppetry merged into NFRP World
 
 - Added [Puppetry and human puppets](puppetry.html), with a five-page interactive designer mockup, a control-panel example, directional chassis art, the core and shield art, and a real game screenshot.
 - Covers thirteen mechanisms, workshop construction/refitting/service, finite ammunition and poison, control-load/range budgets, donor eligibility, retained elemental attacks and unique-core recovery.
-- This documents a **separate test addon**, not an automatic addition to the main Workshop release. The main technique catalog below remains based on u706; this guide update does not claim a new full catalog refresh.
+- The system is now included in the **updated main NFRP World build**, and the separate addon is retired. The local merge has not been uploaded to Steam Workshop. The main technique catalog below remains based on u706; this guide update does not claim a new full catalog refresh.
 
 ## Updates 648–706: forge, forbidden arts and new techniques
 

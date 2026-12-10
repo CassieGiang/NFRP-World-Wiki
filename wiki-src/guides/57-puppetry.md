@@ -1,17 +1,17 @@
 # Puppetry and human puppets
-Build a puppet, fit its mechanisms, and keep it working through battles. The optional Puppetry Expansion adds a workshop designer, control roster and preserved human puppets.
+Build a puppet, fit its mechanisms, and keep it working through battles. NFRP World includes a workshop designer, control roster and preserved human puppets in the updated main-mod build.
 
-@@summary The base mod has Crow, Black Ant and Salamander. The separate Puppetry Expansion test addon adds the designer and human preservation described here. It must be supplied and enabled separately; these features are not included in the main Workshop release just because they appear in this guide.
+@@summary Puppetry is now merged into NFRP World. The updated main-mod build contains the designer, 20 materials, armour-point pools and human preservation; no separate Puppetry Expansion is required. The local merge is not a Steam Workshop publication: Workshop users receive it when that main-mod update is uploaded.
 
 ## Getting started
 
 - Take **Puppeteer** in the Ninja build's **Miscellaneous** section. It trades a mastery, like the other miscellaneous professions.
 - Research **puppet making**, build a **Puppet Workshop**, and learn **Puppet Technique**.
-- Without the expansion, use the normal workshop bills for Crow, Black Ant and Salamander. See [the base Puppeteer profession](professions.html#puppeteer).
-- With the expansion enabled after NFRP World, select the workshop and press **Puppet designer**. Designed frames need **B-class Advanced Puppet Construction**, plus **Crafting 8** to work their bills. Advanced Puppet Construction follows Two-Puppet Control.
+- Normal workshop bills for Crow, Black Ant and Salamander remain available. See [the Puppeteer profession](professions.html#puppeteer).
+- In the updated NFRP World, select the workshop and press **Puppet designer**. Designed frames need **B-class Advanced Puppet Construction**, plus **Crafting 8** to work their bills. Advanced Puppet Construction follows Two-Puppet Control.
 - Learn the new progression under **Other → Professions → Advanced Puppetry**. It uses the existing ninja interface, not a second Ninja tab.
 
-Existing puppets remain legacy puppets until deliberately refitted. Merely loading the addon does not replace them, heal them or reload them.
+Existing puppets remain legacy puppets until deliberately refitted. Merely loading the update does not replace them, heal them or reload them.
 
 ## Designer
 
@@ -88,7 +88,7 @@ Designed puppets use the main NFRP armour-point damage dispatch: **1 AP absorbs 
 | Armoured | 60 |
 | Human | 40 |
 
-Maximum AP is `round(base × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus **20** for reinforced plating. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional addon balance values, not verified archive puppet statistics.
+Maximum AP is `round(base × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus **20** for reinforced plating. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional puppet balance values, not verified archive puppet statistics.
 
 **Workshop servicing and body reconstruction restore AP.** Folding, deploying, rest, saving/loading and a module/material refit preserve remaining AP (clamped to the new maximum); they do not refill it. Unlike living ninja, mechanical frames do not regain armour points through sleep. Old designed puppets receive their initial pool once on migration. Legacy puppets without a designer profile keep their existing behaviour.
 
@@ -134,7 +134,7 @@ A standard Crow preset uses two load; a Trap with a capture chamber uses four; a
 
 Deployment costs **3 + control load** chakra. Upkeep per puppet is **0.08 + 0.07 × control load per second of simulation**. Beyond reach, a visible warning gives two seconds to correct the position before the puppet folds. Losing the controller, changing maps, incapacitation or exhausted chakra also triggers safe folding. **Recall** walks back before sealing; **Seal** folds immediately. Failed placement keeps the item in recovery storage for later safe placement.
 
-These are the initial expansion's balance values, not a claim that dedicated human-puppetry rules were recovered from the archive.
+These are the initial system's balance values, not a claim that dedicated human-puppetry rules were recovered from the archive.
 
 ## Human puppets
 
@@ -165,7 +165,7 @@ If the human body breaks while the core survives, recover its unique core and re
 
 @@mock puppetry-art
 
-- **No Puppet designer button?** Check that the separate expansion is enabled after NFRP World and that you selected a player-owned Puppet Workshop. The base mod alone has ordinary crafting bills.
+- **No Puppet designer button?** Check that your NFRP World build includes the puppetry merge and that you selected a player-owned Puppet Workshop. There is no separate addon to enable.
 - **Bill waiting?** Check materials, access, Crafting 8 and the Puppeteer's required training/class. Human preservation additionally needs Medicine 12 and a still-eligible donor.
 - **Cannot deploy?** Check chakra, both control limits, controller availability and human-preservation training.
 - **No attack?** Check the fitted module, its condition, ammunition/charges, range and cooldown. A human signature also needs an intact core and controller chakra.
@@ -173,3 +173,7 @@ If the human body breaks while the core survives, recover its unique core and re
 - **Old puppet behaves as before?** That is expected until deliberately refitted. Base puppetry and expanded designed puppets have different range/control rules.
 
 See [professions](professions.html), [crafting](crafting.html) and [the window overview](windows.html) for the surrounding systems.
+
+## Migration from the former addon
+
+The main package preserves the former assembly/type identities, definition IDs, profiles and saved bills. The standalone addon is removed from the active mod list to avoid loading its definitions twice. If an old save asks about the changed mod list, use the current list rather than restoring the retired addon. New saves record puppetry as part of NFRP World.

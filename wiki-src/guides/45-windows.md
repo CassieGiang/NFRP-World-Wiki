@@ -17,7 +17,7 @@ Every NFRP World window has a clickable mockup on the guide that explains it. Cl
 - **Kit:** pick or edit a tool kit, and the sidearm. See [ninja tool kit](ninja-tool-kit.html).
 
 ## From letters and buildings
-- **Puppet designer** at a player-owned Puppet Workshop, with the separate Puppetry Expansion enabled: blueprints, frame/materials, mechanisms, human donors and construction/service bills. See [puppetry](puppetry.html#designer) for the interactive mockup.
+- **Puppet designer** at a player-owned Puppet Workshop, in the updated main NFRP World build: blueprints, frame/materials, mechanisms, human donors and construction/service bills. See [puppetry](puppetry.html#designer) for the interactive mockup.
 - **Puppet control** on a Puppeteer or deployed designed puppet: health, mechanisms, ammunition, control limits and orders. See [puppetry control](puppetry.html#control-and-chakra).
 - **Send a squad and the live mission:** see [live squad missions](live-squad-missions.html).
 - **Chūnin exam:** pick the genin to send. See [ranks](ranks.html).
