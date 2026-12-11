@@ -5,6 +5,8 @@
   const data=JSON.parse(document.getElementById('puppetry-modules').textContent);
   const materialData=JSON.parse(document.getElementById('puppetry-materials').textContent);
   const materials=Object.fromEntries(materialData.map(m=>[m.id,m]));
+  const atlasCanvas=document.createElement('canvas');atlasCanvas.width=512;atlasCanvas.height=512;atlasCanvas.hidden=true;atlasCanvas.setAttribute('role','img');atlasCanvas.style.cssText='width:100%;height:100%;object-fit:contain';$('[data-pp-image]').parentNode.append(atlasCanvas);
+  const artFrames=['Duelist','Artillery','Bulwark','Support','Sentinel'];
   const modules=Object.fromEntries(data.map(m=>[m.id,m]));
   const frames=Object.fromEntries(JSON.parse(document.getElementById('puppetry-frames').textContent).map(f=>[f.id,f]));
   const grades=['Awful','Poor','Normal','Good','Excellent','Masterwork','Legendary'];
@@ -30,6 +32,14 @@
   function render(){
     const body=frames[state.frame].kind;
     const im=$('[data-pp-image]');im.src='../assets/puppetry/'+body+'_'+facings[face]+'.png';im.alt=labels[face]+'-facing '+body+' chassis';im.style.transform=face===3?'scaleX(-1)':'';
+    const usesAtlas=artFrames.includes(state.frame);im.hidden=usesAtlas;atlasCanvas.hidden=!usesAtlas;
+    if(usesAtlas){
+      im.src='../assets/puppetry/Frame_'+state.frame+'.png';
+      atlasCanvas.setAttribute('aria-label',labels[face]+'-facing '+state.frame+' puppet');
+      const paint=()=>{const ctx=atlasCanvas.getContext('2d');ctx.clearRect(0,0,512,512);ctx.save();if(face===3){ctx.translate(512,0);ctx.scale(-1,1);}const cell=im.naturalWidth/3;ctx.drawImage(im,(face===2?2:face===1||face===3?1:0)*cell,0,cell,im.naturalHeight,0,0,512,512);ctx.restore();};
+      im.onload=paint;if(im.complete&&im.naturalWidth)paint();
+    }else im.onload=null;
+
     const mat=materials[state.material];
     im.style.filter=state.material==='Steel'?'saturate(.35) brightness(.8)':state.material==='Plasteel'?'saturate(.6) hue-rotate(15deg)':'';
     $('[data-ppface]').textContent='Facing: '+labels[face];$('[data-pp-headnote]').hidden=!state.human;

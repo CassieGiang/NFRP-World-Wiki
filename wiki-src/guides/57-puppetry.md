@@ -85,7 +85,7 @@ Human preservation and reconstruction keep their base package and add **60 selec
 
 ## Socket capacity and construction quality
 
-Each category is **base frame sockets + material reinforcement + construction quality**. Each mechanism fits once. Extra mounts still count toward the controller's control-load limit. Mechanical archetypes reuse compatible Crow, Black Ant and Salamander bodies; they are not new creature sprites.
+Each category is **base frame sockets + material reinforcement + construction quality**. Each mechanism fits once. Extra mounts still count toward the controller's control-load limit. The five additional archetypes have their own directional wooden puppet artwork: Duelist, Artillery, Bulwark, Support and Sentinel. Their underlying body families remain compatible with existing mechanics and saves.
 
 Good adds one utility socket; Excellent also adds one weapon socket; Masterwork adds one defence socket; Legendary adds another utility socket. Crafting requirements are **8 / 8 / 8 / 10 / 14 / 18 / 20**, from Awful to Legendary. This is a chosen engineering grade, guaranteed by its bill requirements, rather than a random vanilla quality roll. Old designs default to Normal.
 
@@ -115,6 +115,30 @@ Designed puppets use the main NFRP armour-point damage dispatch: **1 AP absorbs 
 Maximum AP is `round(base × quality strength × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus **20** for reinforced plating and **35** for an ablative shell. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional puppet balance values, not verified archive puppet statistics.
 
 **Workshop servicing and body reconstruction restore AP.** Folding, deploying, rest, saving/loading and a module/material refit preserve remaining AP (clamped to the new maximum); they do not refill it. Unlike living ninja, mechanical frames do not regain armour points through sleep. Old designed puppets receive their initial pool once on migration. Legacy puppets without a designer profile keep their existing behaviour.
+
+## New frame artwork
+
+Each new frame has a front, side and rear sprite. West mirrors east. The designer and deployed puppets select the matching view from the same transparent atlas; construction material tint still applies. These appearances do not automatically add the weapons or utilities pictured: fit the actual mechanisms in the designer.
+
+### Duelist
+
+![Duelist directional artwork](../assets/puppetry/Frame_Duelist.png)
+
+### Artillery
+
+![Artillery directional artwork](../assets/puppetry/Frame_Artillery.png)
+
+### Bulwark
+
+![Bulwark directional artwork](../assets/puppetry/Frame_Bulwark.png)
+
+### Support
+
+![Support directional artwork](../assets/puppetry/Frame_Support.png)
+
+### Sentinel
+
+![Sentinel directional artwork](../assets/puppetry/Frame_Sentinel.png)
 
 ## Additional mechanisms in the capacity upgrade
 
