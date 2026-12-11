@@ -3,6 +3,14 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## 11 December 2026: breeding market
+
+- Added the main-mod [breeding market](crafting.html#breeding-market) under Ninja World → Trade: buy and sell animals, compare traits/genes/feratypes, reserve real breeding stock and arrange collection.
+- Custom breeder orders allow species/sex plus compatible requested traits and genes, with exact saved specimens, a visible premium and two-day delivery. Gau and all tailed beasts are excluded.
+- Market, custom orders, puppet designer and roster now share the NFRP slate style.
+- Stock refreshes every two in-game days; reservations and exact animal data persist through refresh and save/reload. Bonded pets are protected by default.
+- The local update is installed and tested; Steam Workshop publication is separate. The full catalog baseline below remains u706.
+
 ## 10 December 2026: puppetry merged into NFRP World
 
 - Added [Puppetry and human puppets](puppetry.html), with a five-page interactive designer mockup, a control-panel example, directional chassis art, the core and shield art, and a real game screenshot.

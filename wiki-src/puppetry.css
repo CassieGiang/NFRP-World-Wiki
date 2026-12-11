@@ -29,3 +29,7 @@
 .pp-game-shot{margin:20px 0}.pp-game-shot img{max-width:100%;height:auto;display:block}
 @media(max-width:1100px){#puppetry-demo .pp-layout{grid-template-columns:minmax(0,1fr)}#puppetry-demo .pp-preview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 16px}#puppetry-demo .pp-preview .pp-stage{grid-row:2/6;grid-column:1}#puppetry-demo .pp-preview h4,#puppetry-demo .pp-preview>p{grid-column:1/-1}#puppetry-demo .pp-preview dl{grid-column:2;grid-row:2/5}#puppetry-demo [data-ppface]{grid-column:2}.puppetry-art{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){#puppetry-demo .mwin,#puppetry-roster .mwin{padding:12px}#puppetry-demo .pp-preview{display:block}#puppetry-demo .pp-stage{height:200px}#puppetry-demo .pp-module{grid-template-columns:minmax(0,1fr)}#puppetry-demo .pp-module button{width:100%}.puppetry-art{grid-template-columns:minmax(0,1fr)}}
+
+/* Shared NFSlate palette with warm selected choices, matching the native windows. */
+#puppetry-demo,#puppetry-roster{--w-sel:#382e1f}
+#puppetry-demo button[aria-selected="true"]{background:linear-gradient(#3a3d45,#2b2d33);border-color:#c7cdd8}

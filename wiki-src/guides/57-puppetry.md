@@ -15,6 +15,8 @@ Existing puppets remain legacy puppets until deliberately refitted. Merely loadi
 
 ## Designer
 
+The designer and control roster share the NFRP slate look: charcoal panels, fine grey borders, muted controls and warm gold selections.
+
 The mockup below follows the five pages of the installed designer. Try a preset, change the frame/material, remove a mechanism before fitting another in its socket, turn the preview, or choose the example human donor. The buttons are a browser demonstration: they do not create items, spend materials or change your save.
 
 @@mock puppetry

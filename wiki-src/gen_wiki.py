@@ -801,8 +801,10 @@ for g, d, l in GUIDE_GROUPS:
           ''.join(f'<a href="{x}.html"><b>{E(GUIDE_TITLES[x])}{" <span class=new>NEW</span>" if x in GUIDE_NEW else ""}</b><small>{E(short(GBLURB.get(x, ""), 110))}</small></a>' for x in l) + '</div></section>'
 page('guides/index.html', 'Guides', gi)
 index.extend([
-    ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Optional Puppetry Expansion'],
+    ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Included in updated NFRP World'],
     ['Human puppet preservation', 'Guide', 'guides/puppetry.html#human-puppets', 'Donors, signatures and unique cores'],
+    ['Breeding market', 'Guide', 'guides/crafting.html#breeding-market', 'Buy and sell living animals, two-day restock'],
+    ['Animal traits and genes', 'Guide', 'guides/crafting.html#breeding-market', 'Inspect breeding stock before purchase'],
     ['Puppet control', 'Guide', 'guides/puppetry.html#control-and-chakra', 'Orders, ammunition and control capacity'],
 ])
 
@@ -844,6 +846,7 @@ page('index.html', 'Home', hero + stats + '<h2>Find it by what you are doing</h2
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
 for f in ('style.css', 'search.js', 'mock.css', 'mock.js', 'puppetry.css', 'puppetry.js'): shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
 shutil.copytree(os.path.join(HERE, 'puppetry-assets'), os.path.join(OUT, 'assets', 'puppetry'), dirs_exist_ok=True)
+shutil.copytree(os.path.join(HERE, 'market-assets'), os.path.join(OUT, 'assets', 'market'), dirs_exist_ok=True)
 pv = os.path.join(SRC, 'About', 'Preview.png')
 if os.path.exists(pv):
     from PIL import Image

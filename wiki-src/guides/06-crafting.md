@@ -55,5 +55,28 @@ Toujitakumi bombs spend clay. Use **Sankuchi clay**, flavoured clay or training 
 ## Animal keeping
 The **Animal Pen** and **Breeding Kennel** hold and feed animals: five small, three medium or one large animal. The kennel pairs a fertile female with a male of her kind for breeding.
 
+## Breeding market
+
+In the updated main NFRP World build, open **Ninja World → Trade → Open breeding market**. Sell surplus animals without slaughtering or releasing them, or buy new breeding stock. A peaceful faction’s agent comes to collect and deliver the selected animals. No separate addon is required. This local main-mod update must be uploaded before Workshop users receive it.
+
+- **Stock refreshes every two in-game days.** Opening the window and reloading do not reroll it. Animals reserved in an order survive a refresh.
+- The selection window shows species, sex, biological age, health, traits, animal/Biotech genes and feratype where supported. Select an animal’s name for full details and health conditions. Search also matches traits and genes.
+- Supports **Animal Traits System** and **Vanilla Ranching Expanded / VEF animal genes**. The market keeps real saved animals: buying one preserves the exact identity, traits and genome you inspected.
+- **Bonded pets are protected by default.** Selling them requires explicit permission and confirmation. Quest/non-tradeable animals and animals that are downed, in a mental state or below 80% health cannot be collected.
+- Collection is scheduled in about **six hours**, then the agent walks in from the map edge. There is a **25-silver fee**, one booking per day, and a **12,000-silver** gross sale budget per visit. Quotes are 70% of market value selling / 130% buying, including installed animal-value modifiers.
+- Net purchases are prepaid; sales are paid on collection. Use **Orders → Cancel** for a refund and to release reservations. Failed collection also refunds prepaid silver. Sold animals transfer alive to the supplier.
+
+<figure><a href="../assets/market/breeding-market.png"><img src="../assets/market/breeding-market.png" alt="Native breeding-market window showing stock, traits, animal genes, feratypes and detailed animal information" style="max-width:100%;height:auto" loading="lazy"></a><figcaption>Actual in-game market with Animal Traits System and Vanilla Ranching Expanded enabled.</figcaption></figure>
+
+### Custom breeder orders
+
+Press **Custom breeder order**, choose an animal/breed and sex, then select the traits and animal genes you want. **Gau and all tailed beasts are excluded** from the entire market, including sales and normal offers.
+
+Only gene families supported by the chosen animal are offered. One gene per family is allowed; incompatible traits/combinations are rejected before booking. Trait choices come from Animal Traits System, and requested animal genes use the installed VEF genetics provider. Unspecified gene families retain their normal generated values. Inspect the complete actual animal in the quote before confirming.
+
+The breeder premium is **100 silver + 75 per requested trait + 50 per requested gene**, included in the displayed animal quote, plus the normal **25-silver** collection fee. Custom orders arrive in about **two days**, plus the agent’s travel. The exact preview animal and its requested traits/genes are reserved and saved; refreshing or reloading does not reroll it. Cancellation refunds prepaid silver.
+
+<figure><a href="../assets/market/custom-breeder.png"><img src="../assets/market/custom-breeder.png" alt="Custom breeder order with species and sex selection, trait and gene choices, and an exact animal quote in the NFRP slate style" style="max-width:100%;height:auto" loading="lazy"></a><figcaption>Custom breeder order: compatible animal traits and genes, exact saved preview, and transparent quote.</figcaption></figure>
+
 ## Puppet workshop
 The normal **Puppet Workshop** builds the three base puppets. In the updated main NFRP World build, its **Puppet designer** button opens blueprints, frame/materials, mechanisms, human donors and construction/service bills. Refitting, repair/reload, poison loading and core reconstruction all use real bills and materials. See [Puppetry and human puppets](puppetry.html) for the interactive UI, costs and requirements; the merged main-mod update must be uploaded before Workshop users receive it.
