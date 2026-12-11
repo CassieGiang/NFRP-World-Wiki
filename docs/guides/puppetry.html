@@ -3,8 +3,8 @@
 <title>Puppetry and human puppets · NFRP World</title><meta name="description" content="Build a puppet, fit its mechanisms, and keep it working through battles. NFRP World includes a workshop designer, control roster and preserved human puppets in ">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=cb885f56"><link rel="stylesheet" href="../assets/mock.css?v=cb885f56"><link rel="icon" href="../assets/icon.png">
-<link rel="stylesheet" href="../assets/puppetry.css?v=cb885f56"></head><body>
+<link rel="stylesheet" href="../assets/style.css?v=cbda9944"><link rel="stylesheet" href="../assets/mock.css?v=cbda9944"><link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/puppetry.css?v=cbda9944"></head><body>
 <header><div class="hin"><a class="brand" href="../index.html"><img src="../assets/icon.png" alt=""><span>NFRP World</span></a>
 <nav><a href="../index.html">Home</a><a href="../guides/index.html" class=on>Guides</a><a href="../trees/index.html">Techniques</a><a href="../items.html">Items &amp; gear</a><a href="../world.html">World</a><a href="../guides/update-notes.html">What changed</a></nav>
 <div class="search"><input id="q" type="search" placeholder="Search techniques, guides, items…" autocomplete="off" aria-label="Search"><kbd>/</kbd><div id="hits"></div></div>
@@ -13,7 +13,7 @@
 <p>Build a puppet, fit its mechanisms, and keep it working through battles. NFRP World includes a workshop designer, control roster and preserved human puppets in the updated main-mod build.</p>
 <div class="insum"><b>In short</b><p>Puppetry is now merged into NFRP World. The updated main-mod build contains the designer, 20 materials, armour-point pools and human preservation; no separate Puppetry Expansion is required. The local merge is not a Steam Workshop publication: Workshop users receive it when that main-mod update is uploaded.</p></div>
 <div class="toolbar"><button type="button" data-act="open">Expand all</button><button type="button" data-act="close">Collapse all</button></div><details class="sec gsec" open id="getting-started"><summary><span class="st">Getting started</span></summary><div class="body">
-<ul><li>Take <b>Puppeteer</b> in the Ninja build&#x27;s <b>Miscellaneous</b> section. It trades a mastery, like the other miscellaneous professions.</li><li>Research <b>puppet making</b>, build a <b><img class="gic" src="../img/NFRP/Things/PuppetWorkshop_south.png" width="22" height="22" alt="" loading="lazy">Puppet Workshop</b>, and learn <b>Puppet Technique</b>.</li><li>Normal workshop bills for Crow, Black Ant and Salamander remain available. See <a href="../guides/professions.html#puppeteer">the Puppeteer profession</a>.</li><li>In the updated NFRP World, select the workshop and press <b>Puppet designer</b>. Designed frames need <b>B-class Advanced Puppet Construction</b>, plus <b>Crafting 8</b> to work their bills. Advanced Puppet Construction follows Two-Puppet Control.</li><li>Learn the new progression under <b>Other → Professions → Advanced Puppetry</b>. It uses the existing ninja interface, not a second Ninja tab.</li></ul>
+<ul><li>Take <b>Puppeteer</b> in the Ninja build&#x27;s <b>Miscellaneous</b> section. It trades a mastery, like the other miscellaneous professions.</li><li>Research <b>puppet making</b>, build a <b><img class="gic" src="../img/NFRP/Things/PuppetWorkshop_south.png" width="22" height="22" alt="" loading="lazy">Puppet Workshop</b>, and learn <b>Puppet Technique</b>.</li><li>Normal workshop bills for Crow, Black Ant and Salamander remain available. See <a href="../guides/professions.html#puppeteer">the Puppeteer profession</a>.</li><li>In the updated NFRP World, select the workshop and press <b>Puppet designer</b>. Designed frames need <b>B-class Advanced Puppet Construction</b>, plus <b>Crafting 8–20</b>, depending on construction quality, to work their bills. Advanced Puppet Construction follows Two-Puppet Control.</li><li>Learn the new progression under <b>Other → Professions → Advanced Puppetry</b>. It uses the existing ninja interface, not a second Ninja tab.</li></ul>
 <p>Existing puppets remain legacy puppets until deliberately refitted. Merely loading the update does not replace them, heal them or reload them.</p>
 </div></details>
 <details class="sec gsec" open id="designer"><summary><span class="st">Designer</span></summary><div class="body">
@@ -34,13 +34,13 @@
       <div class="pp-editor">
         <section id="pp-blueprints" role="tabpanel" aria-labelledby="pp-tab-blueprints" data-pppage="blueprints">
           <h4>Ready-made frames</h4><p>Choose a starting point. Existing puppets stay unchanged until explicitly refitted.</p>
-          <div class="pp-buttons"><button type="button" class="mbtn" data-preset="Standard">Crow</button><button type="button" class="mbtn" data-preset="Trap">Black Ant</button><button type="button" class="mbtn" data-preset="Armoured">Salamander</button><button type="button" class="mbtn" data-preset="Light">Light scout</button></div>
+          <div class="pp-buttons"><button type="button" class="mbtn" data-preset="Standard">Crow</button><button type="button" class="mbtn" data-preset="Trap">Black Ant</button><button type="button" class="mbtn" data-preset="Armoured">Salamander</button><button type="button" class="mbtn" data-preset="Duelist">Duelist</button><button type="button" class="mbtn" data-preset="Artillery">Artillery</button><button type="button" class="mbtn" data-preset="Bulwark">Bulwark</button><button type="button" class="mbtn" data-preset="Support">Support</button><button type="button" class="mbtn" data-preset="Sentinel">Sentinel</button><button type="button" class="mbtn" data-preset="Light">Light scout</button></div>
           <h4>Saved blueprints</h4><div data-pp-saved><p>No plans saved in this demonstration yet.</p></div>
         </section>
         <section id="pp-frame" role="tabpanel" aria-labelledby="pp-tab-frame" data-pppage="frame" hidden>
           <label for="pp-name">Name</label><input id="pp-name" maxlength="64" value="Crow" autocomplete="off">
-          <h4>Frame</h4><div class="pp-buttons" data-ppframes><button type="button" class="mbtn" data-frame="Light">Light</button><button type="button" class="mbtn" data-frame="Standard">Standard</button><button type="button" class="mbtn" data-frame="Trap">Trap</button><button type="button" class="mbtn" data-frame="Armoured">Armoured</button></div>
-          <label for="pp-material">Construction material</label><select id="pp-material" class="mbtn"><option value="Wood">wood</option><option value="Steel">steel</option><option value="Plasteel">plasteel</option><option value="NF_Metal_FireSteel">fire-forged steel</option><option value="NF_Metal_FrostSteel">frost-forged steel</option><option value="NF_Metal_Stormium">stormium</option><option value="NF_Metal_Darksteel">darksteel</option><option value="NF_Metal_ColdIron">cold iron</option><option value="NF_Metal_AlchSilver">alchemical silver</option><option value="NF_Metal_Mithral">mithral</option><option value="NF_Metal_Adamantine">adamantine</option><option value="NF_Metal_Dragonsteel">dragonsteel</option><option value="NF_Metal_VenatorAlloy">venator's alloy</option><option value="NF_Metal_Glassteel">glassteel</option><option value="NF_Metal_Starmetal">starmetal</option><option value="NF_IronwoodLog">ironwood</option><option value="NF_SilverbarkWood">silverbark wood</option><option value="NF_ChakraMetal">chakra metal</option><option value="NF_ZalantarWood">zalantar wood</option><option value="NF_GoldenBeechWood">golden beech wood</option></select><p data-pp-materialstats></p><p>Chassis material changes mechanism durability, packed mass, armour-point capacity and tint. Weapon/apparel seal effects are not copied.</p>
+          <h4>Frame</h4><div class="pp-buttons" data-ppframes><button type="button" class="mbtn" data-frame="Light">Light</button><button type="button" class="mbtn" data-frame="Standard">Standard</button><button type="button" class="mbtn" data-frame="Trap">Trap</button><button type="button" class="mbtn" data-frame="Armoured">Armoured</button><button type="button" class="mbtn" data-frame="Duelist">Duelist</button><button type="button" class="mbtn" data-frame="Artillery">Artillery</button><button type="button" class="mbtn" data-frame="Bulwark">Bulwark</button><button type="button" class="mbtn" data-frame="Support">Support</button><button type="button" class="mbtn" data-frame="Sentinel">Sentinel</button></div>
+          <label for="pp-quality">Construction quality</label><select id="pp-quality" class="mbtn"><option value="0">Awful</option><option value="1">Poor</option><option value="2" selected>Normal</option><option value="3">Good</option><option value="4">Excellent</option><option value="5">Masterwork</option><option value="6">Legendary</option></select><label for="pp-material">Construction material</label><select id="pp-material" class="mbtn"><option value="Wood">wood</option><option value="Steel">steel</option><option value="Plasteel">plasteel</option><option value="NF_Metal_FireSteel">fire-forged steel</option><option value="NF_Metal_FrostSteel">frost-forged steel</option><option value="NF_Metal_Stormium">stormium</option><option value="NF_Metal_Darksteel">darksteel</option><option value="NF_Metal_ColdIron">cold iron</option><option value="NF_Metal_AlchSilver">alchemical silver</option><option value="NF_Metal_Mithral">mithral</option><option value="NF_Metal_Adamantine">adamantine</option><option value="NF_Metal_Dragonsteel">dragonsteel</option><option value="NF_Metal_VenatorAlloy">venator's alloy</option><option value="NF_Metal_Glassteel">glassteel</option><option value="NF_Metal_Starmetal">starmetal</option><option value="NF_IronwoodLog">ironwood</option><option value="NF_SilverbarkWood">silverbark wood</option><option value="NF_ChakraMetal">chakra metal</option><option value="NF_ZalantarWood">zalantar wood</option><option value="NF_GoldenBeechWood">golden beech wood</option></select><p data-pp-materialstats></p><p>Chassis material changes mechanism durability, packed mass, armour-point capacity and tint. Weapon/apparel seal effects are not copied.</p>
           <p>Light favours movement; Trap carries the capture chamber; Armoured carries the shield frill. Select a donor on Human puppets for a preserved body.</p>
         </section>
         <section id="pp-modules" role="tabpanel" aria-labelledby="pp-tab-modules" data-pppage="modules" hidden><h4>Fit mechanisms</h4><p>Remove an occupied socket before fitting another module.</p><div data-pp-modules></div></section>
@@ -67,296 +67,17 @@
   </div>
   <figcaption>Designer mockup based on the 9 December expansion. Names and donor records are examples; socket limits, costs and control-load calculation follow the installed code. Plans saved here last only until the page is reloaded.</figcaption>
 </figure>
-<script type="application/json" id="puppetry-modules">[{"id": "Joints", "label": "Reinforced joints", "description": "Halves wear on the mechanism frame. Competes with plating or a shield frill.", "socket": "Defence", "load": 0}, {"id": "Plating", "label": "Reinforced plating", "description": "Adds 20 armour points to the puppet pool. Workshop servicing restores spent armour points.", "socket": "Defence", "load": 0}, {"id": "Shield", "label": "Shield frill", "description": "Armoured frames only. Requires the controller's Salamander Shield technique.", "socket": "Defence", "load": 1}, {"id": "AmmoRack", "label": "Ammunition rack", "description": "Doubles carried needle ammunition to 72 rounds.", "socket": "Utility", "load": 1}, {"id": "Capture", "label": "Capture chamber", "description": "Barrel/trap frames only. Releases captives safely when folded or destroyed.", "socket": "Utility", "load": 1}, {"id": "Explosive", "label": "Explosive compartment", "description": "Three explosive charges. ALL pawns in the blast can be hit, including allies and the controller.", "socket": "Utility", "load": 1}, {"id": "RepairKit", "label": "Field repair kit", "description": "Two repair charges for adjacent friendly puppets. Workshop service reloads them.", "socket": "Utility", "load": 0}, {"id": "Poison", "label": "Poison reservoir", "description": "Twelve poisoned hits per load. Load at the workshop with 2 neutroamine and 1 medicine; competes with smoke/capture.", "socket": "Utility", "load": 0}, {"id": "Smoke", "label": "Poison smoke launcher", "description": "Three charges. Poisons flesh in its area, including allies.", "socket": "Utility", "load": 0}, {"id": "CrushingArm", "label": "Crushing arm", "description": "A slow close-range crushing blow with a short stun. Uses one weapon socket.", "socket": "Weapon", "load": 1}, {"id": "Blade", "label": "Hidden blades", "description": "A dedicated close-range blade strike. Mount damage reduces its force.", "socket": "Weapon", "load": 0}, {"id": "Needles", "label": "Needle launcher", "description": "Three needles per volley; 36 rounds. Refill at the workshop.", "socket": "Weapon", "load": 0}, {"id": "Cable", "label": "Retracting cable", "description": "Catch an enemy within eight cells and pull them beside the puppet.", "socket": "Weapon", "load": 1}]</script>
+<script type="application/json" id="puppetry-modules">[{"id": "Blade", "label": "Hidden blades", "description": "A dedicated close-range blade strike. Mount damage reduces its force.", "socket": "Weapon", "load": 0}, {"id": "CrushingArm", "label": "Crushing arm", "description": "A slow close-range crushing blow with a short stun. Uses one weapon socket.", "socket": "Weapon", "load": 1}, {"id": "Needles", "label": "Needle launcher", "description": "Three needles per volley; 36 rounds. Refill at the workshop.", "socket": "Weapon", "load": 0}, {"id": "Cable", "label": "Retracting cable", "description": "Catch an enemy within eight cells and pull them beside the puppet.", "socket": "Weapon", "load": 1}, {"id": "Plating", "label": "Reinforced plating", "description": "Adds 20 armour points to the puppet pool. Workshop servicing restores spent armour points.", "socket": "Defence", "load": 0}, {"id": "Joints", "label": "Reinforced joints", "description": "Halves wear on the mechanism frame. Uses one defence socket.", "socket": "Defence", "load": 0}, {"id": "Shield", "label": "Shield frill", "description": "Armoured or Bulwark frames only. Requires the controller's Salamander Shield technique.", "socket": "Defence", "load": 1}, {"id": "Smoke", "label": "Poison smoke launcher", "description": "Three charges. Poisons flesh in its area, including allies.", "socket": "Utility", "load": 0}, {"id": "Capture", "label": "Capture chamber", "description": "Trap or Sentinel frames only. Releases captives safely when folded or destroyed.", "socket": "Utility", "load": 1}, {"id": "Poison", "label": "Poison reservoir", "description": "Twelve physical cutting, stabbing or bullet hits per load. Flames and lingering burns do not spend poison. Load with 2 neutroamine and 1 medicine.", "socket": "Utility", "load": 0}, {"id": "AmmoRack", "label": "Ammunition rack", "description": "Doubles carried needle ammunition to 72 rounds.", "socket": "Utility", "load": 1}, {"id": "RepairKit", "label": "Field repair kit", "description": "Two repair charges for adjacent friendly puppets. Workshop service reloads them.", "socket": "Utility", "load": 0}, {"id": "Explosive", "label": "Explosive compartment", "description": "Three explosive charges. ALL pawns in the blast can be hit, including allies and the controller.", "socket": "Utility", "load": 1}, {"id": "Spear", "label": "Telescoping spear", "description": "A 4-cell thrust for 16 stab damage. Requires clear line of sight; 2.5 second recovery.", "socket": "Weapon", "load": 0}, {"id": "Saw", "label": "Rotary saw", "description": "A close-range 28 damage cutting strike. Slow, with a 4 second recovery.", "socket": "Weapon", "load": 1}, {"id": "Scattershot", "label": "Scattershot launcher", "description": "Six rounds for three 7-damage pellets at a target within 6 cells. A loaded poison reservoir coats each hit; 3 second recovery.", "socket": "Weapon", "load": 1}, {"id": "FlameJet", "label": "Flame sprayer", "description": "Spends one shared charge to scorch ALL pawns in a 5-cell cone for 14 flame damage. Allies can be hit. 8 second recovery.", "socket": "Weapon", "load": 1}, {"id": "Ablative", "label": "Ablative shell", "description": "Adds 35 armour points. Can be combined with plating when sockets allow; service restores AP.", "socket": "Defence", "load": 1}, {"id": "CoreCage", "label": "Core shock cage", "description": "Halves damage-induced wear on a human puppet core. Does not grant extra signatures or restore a destroyed core.", "socket": "Defence", "load": 0}, {"id": "Flash", "label": "Flash-charge launcher", "description": "Spends one shared charge: a 2-cell flash stuns ALL visible pawns for 60 ticks. Range 7; 10 second recovery.", "socket": "Utility", "load": 0}, {"id": "AmmoDrum", "label": "Ammunition drum", "description": "Carries 108 rounds; incompatible with the smaller ammunition rack. Adds two control load.", "socket": "Utility", "load": 2}, {"id": "Springs", "label": "Quick-return springs", "description": "Reduces recovery of designed blade, spear, saw, crushing-arm, scattershot, cable and explosive actions by 15%.", "socket": "Utility", "load": 1}]</script>
 
-<script type="application/json" id="puppetry-materials">[
-  {
-    "id": "Wood",
-    "defn": "WoodLog",
-    "label": "wood",
-    "metal": false,
-    "durability": 1,
-    "massFactor": 1,
-    "sharp": 0,
-    "blunt": 0,
-    "heat": 0,
-    "color": "(1,1,1)",
-    "buildCost": "120 wood \u00b7 90 steel \u00b7 40 cloth",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine"
-  },
-  {
-    "id": "Steel",
-    "defn": "Steel",
-    "label": "steel",
-    "metal": true,
-    "durability": 1,
-    "massFactor": 1.3,
-    "sharp": 0.15,
-    "blunt": 0.15,
-    "heat": 0,
-    "color": "(.72,.73,.78)",
-    "buildCost": "60 wood \u00b7 180 steel \u00b7 40 cloth",
-    "humanCost": "Selected donor \u00b7 140 steel \u00b7 20 plasteel \u00b7 20 industrial medicine"
-  },
-  {
-    "id": "Plasteel",
-    "defn": "Plasteel",
-    "label": "plasteel",
-    "metal": true,
-    "durability": 1,
-    "massFactor": 1.15,
-    "sharp": 0.3,
-    "blunt": 0.3,
-    "heat": 0,
-    "color": "(.78,.86,.96)",
-    "buildCost": "40 wood \u00b7 90 steel \u00b7 60 plasteel \u00b7 40 cloth",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 80 plasteel \u00b7 20 industrial medicine"
-  },
-  {
-    "id": "NF_Metal_FireSteel",
-    "defn": "NF_Metal_FireSteel",
-    "label": "fire-forged steel",
-    "metal": true,
-    "durability": 1.0,
-    "massFactor": 1.3,
-    "sharp": 0.165,
-    "blunt": 0.165,
-    "heat": 0.135,
-    "color": "(0.7843,0.4314,0.2745)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 fire-forged steel",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 fire-forged steel"
-  },
-  {
-    "id": "NF_Metal_FrostSteel",
-    "defn": "NF_Metal_FrostSteel",
-    "label": "frost-forged steel",
-    "metal": true,
-    "durability": 1.0,
-    "massFactor": 1.3,
-    "sharp": 0.165,
-    "blunt": 0.165,
-    "heat": 0.06,
-    "color": "(0.6667,0.7843,0.902)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 frost-forged steel",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 frost-forged steel"
-  },
-  {
-    "id": "NF_Metal_Stormium",
-    "defn": "NF_Metal_Stormium",
-    "label": "stormium",
-    "metal": true,
-    "durability": 1.0,
-    "massFactor": 1.3,
-    "sharp": 0.15,
-    "blunt": 0.18,
-    "heat": 0.075,
-    "color": "(0.2745,0.3529,0.6275)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 stormium",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 stormium"
-  },
-  {
-    "id": "NF_Metal_Darksteel",
-    "defn": "NF_Metal_Darksteel",
-    "label": "darksteel",
-    "metal": true,
-    "durability": 1.2,
-    "massFactor": 1.3,
-    "sharp": 0.195,
-    "blunt": 0.18,
-    "heat": 0.0675,
-    "color": "(0.1765,0.1569,0.2157)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 darksteel",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 darksteel"
-  },
-  {
-    "id": "NF_Metal_ColdIron",
-    "defn": "NF_Metal_ColdIron",
-    "label": "cold iron",
-    "metal": true,
-    "durability": 1.1,
-    "massFactor": 1.3,
-    "sharp": 0.135,
-    "blunt": 0.15,
-    "heat": 0.06,
-    "color": "(0.4706,0.4706,0.4902)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 cold iron",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 cold iron"
-  },
-  {
-    "id": "NF_Metal_AlchSilver",
-    "defn": "NF_Metal_AlchSilver",
-    "label": "alchemical silver",
-    "metal": true,
-    "durability": 0.9,
-    "massFactor": 1.3,
-    "sharp": 0.1425,
-    "blunt": 0.15,
-    "heat": 0.075,
-    "color": "(0.8627,0.8824,0.9216)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 alchemical silver",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 alchemical silver"
-  },
-  {
-    "id": "NF_Metal_Mithral",
-    "defn": "NF_Metal_Mithral",
-    "label": "mithral",
-    "metal": true,
-    "durability": 1.2,
-    "massFactor": 0.39,
-    "sharp": 0.18,
-    "blunt": 0.18,
-    "heat": 0.09,
-    "color": "(0.902,0.9216,0.9608)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 mithral",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 mithral"
-  },
-  {
-    "id": "NF_Metal_Adamantine",
-    "defn": "NF_Metal_Adamantine",
-    "label": "adamantine",
-    "metal": true,
-    "durability": 2.0,
-    "massFactor": 1.3,
-    "sharp": 0.24,
-    "blunt": 0.27,
-    "heat": 0.12,
-    "color": "(0.1569,0.2353,0.1961)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 adamantine",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 adamantine"
-  },
-  {
-    "id": "NF_Metal_Dragonsteel",
-    "defn": "NF_Metal_Dragonsteel",
-    "label": "dragonsteel",
-    "metal": true,
-    "durability": 1.4,
-    "massFactor": 1.3,
-    "sharp": 0.195,
-    "blunt": 0.21,
-    "heat": 0.18,
-    "color": "(0.7451,0.3529,0.1961)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 dragonsteel",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 dragonsteel"
-  },
-  {
-    "id": "NF_Metal_VenatorAlloy",
-    "defn": "NF_Metal_VenatorAlloy",
-    "label": "venator's alloy",
-    "metal": true,
-    "durability": 1.2,
-    "massFactor": 1.3,
-    "sharp": 0.165,
-    "blunt": 0.18,
-    "heat": 0.09,
-    "color": "(0.5882,0.5098,0.3922)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 venator's alloy",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 venator's alloy"
-  },
-  {
-    "id": "NF_Metal_Glassteel",
-    "defn": "NF_Metal_Glassteel",
-    "label": "glassteel",
-    "metal": true,
-    "durability": 0.55,
-    "massFactor": 1.3,
-    "sharp": 0.2175,
-    "blunt": 0.135,
-    "heat": 0.075,
-    "color": "(0.7843,0.8824,0.902)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 glassteel",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 glassteel"
-  },
-  {
-    "id": "NF_Metal_Starmetal",
-    "defn": "NF_Metal_Starmetal",
-    "label": "starmetal",
-    "metal": true,
-    "durability": 1.6,
-    "massFactor": 1.3,
-    "sharp": 0.21,
-    "blunt": 0.24,
-    "heat": 0.15,
-    "color": "(0.2353,0.2157,0.3137)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 starmetal",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 starmetal"
-  },
-  {
-    "id": "NF_IronwoodLog",
-    "defn": "NF_IronwoodLog",
-    "label": "ironwood",
-    "metal": false,
-    "durability": 1.6,
-    "massFactor": 1.75,
-    "sharp": 0.135,
-    "blunt": 0.27,
-    "heat": 0.075,
-    "color": "(0.2745,0.2353,0.2157)",
-    "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 ironwood",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 ironwood"
-  },
-  {
-    "id": "NF_SilverbarkWood",
-    "defn": "NF_SilverbarkWood",
-    "label": "silverbark wood",
-    "metal": false,
-    "durability": 0.8,
-    "massFactor": 1.0,
-    "sharp": 0.0675,
-    "blunt": 0.135,
-    "heat": 0.06,
-    "color": "(0.7843,0.8039,0.8235)",
-    "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 silverbark wood",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 silverbark wood"
-  },
-  {
-    "id": "NF_ChakraMetal",
-    "defn": "NF_ChakraMetal",
-    "label": "chakra metal",
-    "metal": true,
-    "durability": 1.3,
-    "massFactor": 1.04,
-    "sharp": 0.1725,
-    "blunt": 0.15,
-    "heat": 0.06,
-    "color": "(0.3922,0.5098,0.6471)",
-    "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 chakra metal",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 chakra metal"
-  },
-  {
-    "id": "NF_ZalantarWood",
-    "defn": "NF_ZalantarWood",
-    "label": "zalantar wood",
-    "metal": false,
-    "durability": 1.0,
-    "massFactor": 1.125,
-    "sharp": 0.105,
-    "blunt": 0.21,
-    "heat": 0.06,
-    "color": "(0.2157,0.1765,0.1765)",
-    "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 zalantar wood",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 zalantar wood"
-  },
-  {
-    "id": "NF_GoldenBeechWood",
-    "defn": "NF_GoldenBeechWood",
-    "label": "golden beech wood",
-    "metal": false,
-    "durability": 0.7,
-    "massFactor": 1.0,
-    "sharp": 0.0825,
-    "blunt": 0.165,
-    "heat": 0.06,
-    "color": "(0.8039,0.6471,0.2745)",
-    "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 golden beech wood",
-    "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 golden beech wood"
-  }
-]</script>
+<script type="application/json" id="puppetry-materials">[{"id": "Wood", "defn": "WoodLog", "label": "wood", "metal": false, "durability": 1, "massFactor": 1, "sharp": 0, "blunt": 0, "heat": 0, "color": "(1,1,1)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "120 wood \u00b7 90 steel \u00b7 40 cloth", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine"}, {"id": "Steel", "defn": "Steel", "label": "steel", "metal": true, "durability": 1, "massFactor": 1.3, "sharp": 0.15, "blunt": 0.15, "heat": 0, "color": "(.72,.73,.78)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 180 steel \u00b7 40 cloth", "humanCost": "Selected donor \u00b7 140 steel \u00b7 20 plasteel \u00b7 20 industrial medicine"}, {"id": "Plasteel", "defn": "Plasteel", "label": "plasteel", "metal": true, "durability": 1, "massFactor": 1.15, "sharp": 0.3, "blunt": 0.3, "heat": 0, "color": "(.78,.86,.96)", "weaponSockets": 0, "defenceSockets": 1, "utilitySockets": 0, "buildCost": "40 wood \u00b7 90 steel \u00b7 60 plasteel \u00b7 40 cloth", "humanCost": "Selected donor \u00b7 80 steel \u00b7 80 plasteel \u00b7 20 industrial medicine"}, {"id": "NF_Metal_FireSteel", "defn": "NF_Metal_FireSteel", "label": "fire-forged steel", "metal": true, "durability": 1.0, "massFactor": 1.3, "sharp": 0.165, "blunt": 0.165, "heat": 0.135, "color": "(0.7843,0.4314,0.2745)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 fire-forged steel", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 fire-forged steel"}, {"id": "NF_Metal_FrostSteel", "defn": "NF_Metal_FrostSteel", "label": "frost-forged steel", "metal": true, "durability": 1.0, "massFactor": 1.3, "sharp": 0.165, "blunt": 0.165, "heat": 0.06, "color": "(0.6667,0.7843,0.902)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 frost-forged steel", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 frost-forged steel"}, {"id": "NF_Metal_Stormium", "defn": "NF_Metal_Stormium", "label": "stormium", "metal": true, "durability": 1.0, "massFactor": 1.3, "sharp": 0.15, "blunt": 0.18, "heat": 0.075, "color": "(0.2745,0.3529,0.6275)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 stormium", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 stormium"}, {"id": "NF_Metal_Darksteel", "defn": "NF_Metal_Darksteel", "label": "darksteel", "metal": true, "durability": 1.2, "massFactor": 1.3, "sharp": 0.195, "blunt": 0.18, "heat": 0.0675, "color": "(0.1765,0.1569,0.2157)", "weaponSockets": 1, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 darksteel", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 darksteel"}, {"id": "NF_Metal_ColdIron", "defn": "NF_Metal_ColdIron", "label": "cold iron", "metal": true, "durability": 1.1, "massFactor": 1.3, "sharp": 0.135, "blunt": 0.15, "heat": 0.06, "color": "(0.4706,0.4706,0.4902)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 cold iron", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 cold iron"}, {"id": "NF_Metal_AlchSilver", "defn": "NF_Metal_AlchSilver", "label": "alchemical silver", "metal": true, "durability": 0.9, "massFactor": 1.3, "sharp": 0.1425, "blunt": 0.15, "heat": 0.075, "color": "(0.8627,0.8824,0.9216)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 alchemical silver", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 alchemical silver"}, {"id": "NF_Metal_Mithral", "defn": "NF_Metal_Mithral", "label": "mithral", "metal": true, "durability": 1.2, "massFactor": 0.39, "sharp": 0.18, "blunt": 0.18, "heat": 0.09, "color": "(0.902,0.9216,0.9608)", "weaponSockets": 1, "defenceSockets": 0, "utilitySockets": 1, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 mithral", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 mithral"}, {"id": "NF_Metal_Adamantine", "defn": "NF_Metal_Adamantine", "label": "adamantine", "metal": true, "durability": 2.0, "massFactor": 1.3, "sharp": 0.24, "blunt": 0.27, "heat": 0.12, "color": "(0.1569,0.2353,0.1961)", "weaponSockets": 1, "defenceSockets": 1, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 adamantine", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 adamantine"}, {"id": "NF_Metal_Dragonsteel", "defn": "NF_Metal_Dragonsteel", "label": "dragonsteel", "metal": true, "durability": 1.4, "massFactor": 1.3, "sharp": 0.195, "blunt": 0.21, "heat": 0.18, "color": "(0.7451,0.3529,0.1961)", "weaponSockets": 1, "defenceSockets": 1, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 dragonsteel", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 dragonsteel"}, {"id": "NF_Metal_VenatorAlloy", "defn": "NF_Metal_VenatorAlloy", "label": "venator's alloy", "metal": true, "durability": 1.2, "massFactor": 1.3, "sharp": 0.165, "blunt": 0.18, "heat": 0.09, "color": "(0.5882,0.5098,0.3922)", "weaponSockets": 1, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 venator's alloy", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 venator's alloy"}, {"id": "NF_Metal_Glassteel", "defn": "NF_Metal_Glassteel", "label": "glassteel", "metal": true, "durability": 0.55, "massFactor": 1.3, "sharp": 0.2175, "blunt": 0.135, "heat": 0.075, "color": "(0.7843,0.8824,0.902)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 glassteel", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 glassteel"}, {"id": "NF_Metal_Starmetal", "defn": "NF_Metal_Starmetal", "label": "starmetal", "metal": true, "durability": 1.6, "massFactor": 1.3, "sharp": 0.21, "blunt": 0.24, "heat": 0.15, "color": "(0.2353,0.2157,0.3137)", "weaponSockets": 1, "defenceSockets": 1, "utilitySockets": 0, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 starmetal", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 starmetal"}, {"id": "NF_IronwoodLog", "defn": "NF_IronwoodLog", "label": "ironwood", "metal": false, "durability": 1.6, "massFactor": 1.75, "sharp": 0.135, "blunt": 0.27, "heat": 0.075, "color": "(0.2745,0.2353,0.2157)", "weaponSockets": 0, "defenceSockets": 1, "utilitySockets": 0, "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 ironwood", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 ironwood"}, {"id": "NF_SilverbarkWood", "defn": "NF_SilverbarkWood", "label": "silverbark wood", "metal": false, "durability": 0.8, "massFactor": 1.0, "sharp": 0.0675, "blunt": 0.135, "heat": 0.06, "color": "(0.7843,0.8039,0.8235)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 silverbark wood", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 silverbark wood"}, {"id": "NF_ChakraMetal", "defn": "NF_ChakraMetal", "label": "chakra metal", "metal": true, "durability": 1.3, "massFactor": 1.04, "sharp": 0.1725, "blunt": 0.15, "heat": 0.06, "color": "(0.3922,0.5098,0.6471)", "weaponSockets": 1, "defenceSockets": 0, "utilitySockets": 1, "buildCost": "60 wood \u00b7 40 cloth \u00b7 180 chakra metal", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 chakra metal"}, {"id": "NF_ZalantarWood", "defn": "NF_ZalantarWood", "label": "zalantar wood", "metal": false, "durability": 1.0, "massFactor": 1.125, "sharp": 0.105, "blunt": 0.21, "heat": 0.06, "color": "(0.2157,0.1765,0.1765)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 zalantar wood", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 zalantar wood"}, {"id": "NF_GoldenBeechWood", "defn": "NF_GoldenBeechWood", "label": "golden beech wood", "metal": false, "durability": 0.7, "massFactor": 1.0, "sharp": 0.0825, "blunt": 0.165, "heat": 0.06, "color": "(0.8039,0.6471,0.2745)", "weaponSockets": 0, "defenceSockets": 0, "utilitySockets": 0, "buildCost": "90 steel \u00b7 40 cloth \u00b7 120 golden beech wood", "humanCost": "Selected donor \u00b7 80 steel \u00b7 20 plasteel \u00b7 20 industrial medicine \u00b7 60 golden beech wood"}]</script>
 
-<div class="tw"><table class="gt"><tr><th>Page</th><th>What to do</th></tr><tr><td><b>Blueprints</b></td><td>Start with Crow, Black Ant, Salamander or Light scout, or choose a saved design. A blueprint is a reusable plan, not an extra finished puppet.</td></tr><tr><td><b>Frame</b></td><td>Name the puppet; choose Light, Standard, Trap or Armoured and wood, steel or plasteel. Human bodies are selected on the Human puppets page.</td></tr><tr><td><b>Mechanisms</b></td><td>Fit weapons, a defence and a utility. Socket limits and body requirements prevent incompatible builds.</td></tr><tr><td><b>Human puppets</b></td><td>Select eligible remains, review their supported learned techniques and choose which signatures to preserve. Excluded techniques are listed separately.</td></tr><tr><td><b>Build &amp; service</b></td><td>Save the plan or queue a real bill. Select an existing packed puppet for refitting, service or poison loading; select a recovered core or human wreck for reconstruction.</td></tr></table></div>
+<script type="application/json" id="puppetry-frames">[{"id": "Light", "kind": "Crow", "weapons": 2, "defence": 1, "utility": 1, "load": 1, "armour": 20, "description": "Low control load; a compact scouting chassis."}, {"id": "Standard", "kind": "Crow", "weapons": 2, "defence": 1, "utility": 1, "load": 2, "armour": 30, "description": "Balanced general-purpose chassis."}, {"id": "Trap", "kind": "BlackAnt", "weapons": 1, "defence": 1, "utility": 1, "load": 3, "armour": 40, "description": "Barrel body; supports a capture chamber."}, {"id": "Armoured", "kind": "Salamander", "weapons": 2, "defence": 1, "utility": 1, "load": 3, "armour": 60, "description": "Shield-frill chassis with heavy frontal protection."}, {"id": "Duelist", "kind": "Crow", "weapons": 3, "defence": 1, "utility": 1, "load": 3, "armour": 30, "description": "Three weapon mounts for close-combat combinations."}, {"id": "Artillery", "kind": "Crow", "weapons": 3, "defence": 1, "utility": 2, "load": 4, "armour": 25, "description": "Ranged weapons and ammunition support; high control load."}, {"id": "Bulwark", "kind": "Salamander", "weapons": 1, "defence": 3, "utility": 1, "load": 4, "armour": 75, "description": "Three defence mounts and shield-frill compatibility."}, {"id": "Support", "kind": "Crow", "weapons": 1, "defence": 1, "utility": 3, "load": 2, "armour": 25, "description": "Three utility mounts for field maintenance and supplies."}, {"id": "Sentinel", "kind": "BlackAnt", "weapons": 2, "defence": 2, "utility": 2, "load": 4, "armour": 45, "description": "Expanded barrel chassis; supports capture and mixed equipment."}, {"id": "Human", "kind": "Human", "weapons": 2, "defence": 1, "utility": 1, "load": 3, "armour": 40, "description": "Preserved donor body and its unique chakra core."}]</script>
+
+<div class="tw"><table class="gt"><tr><th>Page</th><th>What to do</th></tr><tr><td><b>Blueprints</b></td><td>Choose any of nine mechanical frame presets, or choose a saved design. A blueprint is a reusable plan, not an extra finished puppet.</td></tr><tr><td><b>Frame</b></td><td>Name the puppet; choose one of nine mechanical archetypes, 20 materials and seven engineering quality grades. Human bodies are selected on the Human puppets page.</td></tr><tr><td><b>Mechanisms</b></td><td>Fit weapons, defence mechanisms and utilities up to the displayed capacities. Socket limits and body requirements prevent incompatible builds.</td></tr><tr><td><b>Human puppets</b></td><td>Select eligible remains, review their supported learned techniques and choose which signatures to preserve. Excluded techniques are listed separately.</td></tr><tr><td><b>Build &amp; service</b></td><td>Save the plan or queue a real bill. Select an existing packed puppet for refitting, service or poison loading; select a recovered core or human wreck for reconstruction.</td></tr></table></div>
 <p>The side panel shows the current facing, frame/material, control load, weapon sockets, signature count and construction package. The real game adds the donor&#x27;s head and hair to a preserved human body; the chassis artwork in this mockup is shown separately.</p>
 </div></details>
 <details class="sec gsec" open id="frames-and-construction"><summary><span class="st">Frames and construction</span></summary><div class="body">
-<div class="tw"><table class="gt"><tr><th>Frame</th><th>Body family</th><th>Base control load</th><th>Weapon / defence / utility sockets</th></tr><tr><td>Light</td><td>Crow family</td><td>1</td><td>2 / 1 / 1</td></tr><tr><td>Standard</td><td>Crow family</td><td>2</td><td>2 / 1 / 1</td></tr><tr><td>Trap</td><td>Black Ant</td><td>3</td><td>1 / 1 / 1</td></tr><tr><td>Armoured</td><td>Salamander</td><td>3</td><td>2 / 1 / 1</td></tr><tr><td>Human</td><td>Preserved humanoid</td><td>3</td><td>2 / 1 / 1</td></tr></table></div>
+<div class="tw"><table class="gt"><tr><th>Frame</th><th>Body family</th><th>Base control load</th><th>Weapon / defence / utility sockets</th></tr><tr><td>Light</td><td>Crow</td><td>1</td><td>2 / 1 / 1</td></tr><tr><td>Standard</td><td>Crow</td><td>2</td><td>2 / 1 / 1</td></tr><tr><td>Trap</td><td>BlackAnt</td><td>3</td><td>1 / 1 / 1</td></tr><tr><td>Armoured</td><td>Salamander</td><td>3</td><td>2 / 1 / 1</td></tr><tr><td>Duelist</td><td>Crow</td><td>3</td><td>3 / 1 / 1</td></tr><tr><td>Artillery</td><td>Crow</td><td>4</td><td>3 / 1 / 2</td></tr><tr><td>Bulwark</td><td>Salamander</td><td>4</td><td>1 / 3 / 1</td></tr><tr><td>Support</td><td>Crow</td><td>2</td><td>1 / 1 / 3</td></tr><tr><td>Sentinel</td><td>BlackAnt</td><td>4</td><td>2 / 2 / 2</td></tr><tr><td>Human</td><td>Human</td><td>3</td><td>2 / 1 / 1</td></tr></table></div>
 <p>Light frames move faster and their mechanisms wear faster. Armoured frames move more slowly. Damaged mechanisms reduce movement. The material selector supports <b>20 materials</b>: the original wood, steel and plasteel, plus 17 NFRP resources. Material changes packed mass, mechanism/module wear resistance, armour-point capacity and chassis tint. It does not multiply chakra damage or copy weapon/apparel seal effects. Donor skin and hair retain their original colours. The durability column below describes mechanism wear resistance, not a multiplier to pawn health or core survival.</p>
 <div class="tw"><table class="gt"><tr><th>Construction bill</th><th>Materials</th></tr><tr><td>Wooden designed frame</td><td>120 wood, 90 steel, 40 cloth</td></tr><tr><td>Steel designed frame</td><td>60 wood, 180 steel, 40 cloth</td></tr><tr><td>Plasteel designed frame</td><td>40 wood, 90 steel, 60 plasteel, 40 cloth</td></tr><tr><td>Human preservation</td><td>Selected donor, 80 steel, 20 plasteel, 20 industrial medicine</td></tr></table></div>
 <p>The work is performed at the workshop. Queuing a bill does not instantly spawn a puppet. A refit changes the mechanisms/material of an existing body family: it cannot turn Black Ant into a Salamander or transfer a human donor into another identity.</p>
@@ -364,18 +85,29 @@
 <details class="sec gsec" open id="nfrp-construction-materials"><summary><span class="st">NFRP construction materials</span></summary><div class="body">
 <div class="tw"><table class="gt"><tr><th>Material</th><th>Mechanism durability</th><th>Packed mass multiplier</th></tr><tr><td>fire-forged steel</td><td>100%</td><td>×1.3</td></tr><tr><td>frost-forged steel</td><td>100%</td><td>×1.3</td></tr><tr><td>stormium</td><td>100%</td><td>×1.3</td></tr><tr><td>darksteel</td><td>120%</td><td>×1.3</td></tr><tr><td>cold iron</td><td>110%</td><td>×1.3</td></tr><tr><td>alchemical silver</td><td>90%</td><td>×1.3</td></tr><tr><td>mithral</td><td>120%</td><td>×0.39</td></tr><tr><td>adamantine</td><td>200%</td><td>×1.3</td></tr><tr><td>dragonsteel</td><td>140%</td><td>×1.3</td></tr><tr><td>venator&#x27;s alloy</td><td>120%</td><td>×1.3</td></tr><tr><td>glassteel</td><td>55%</td><td>×1.3</td></tr><tr><td>starmetal</td><td>160%</td><td>×1.3</td></tr><tr><td>ironwood</td><td>160%</td><td>×1.75</td></tr><tr><td>silverbark wood</td><td>80%</td><td>×1.0</td></tr><tr><td>chakra metal</td><td>130%</td><td>×1.04</td></tr><tr><td>zalantar wood</td><td>100%</td><td>×1.125</td></tr><tr><td>golden beech wood</td><td>70%</td><td>×1.0</td></tr></table></div>
 <p>NFRP timber frames use <b>120 of the selected wood, 90 steel and 40 cloth</b>. NFRP metal frames use <b>180 of the selected metal, 60 wood and 40 cloth</b>. These are puppet-specific recipes. Durability uses the resource’s MaxHitPoints factor; mass is scaled from its resource mass. Material armour-point capacity uses its durability factor and sharp/blunt StuffPower values at 0.15/0.30. It does not add percentage armour ratings. This is a chassis mapping, not automatic inheritance of every equipment property.</p>
-<p>Human preservation and reconstruction keep their base package and add <b>60 selected material</b> when using a non-wood frame. Changing an existing frame’s material costs the normal refit package <b>plus 60 of the new material</b>; changing only modules keeps the old refit cost. NFRP-material servicing adds <b>6 of that material</b> to the normal service package. The queued bill lists its exact ingredients. Existing saved bills and Wood/Steel/Plasteel blueprints retain their identifiers.</p>
+<p>Human preservation and reconstruction keep their base package and add <b>60 selected material</b> when using a non-wood frame. Changing an existing frame’s material costs the normal refit package <b>plus 60 of the new material</b>; Normal-quality module-only refits keep the old refit cost; other grades also pay their grade surcharge. NFRP-material servicing adds <b>6 of that material</b> to the normal service package. The queued bill lists its exact ingredients. Existing saved bills and Wood/Steel/Plasteel blueprints retain their identifiers.</p>
+</div></details>
+<details class="sec gsec" open id="socket-capacity-and-construction-quality"><summary><span class="st">Socket capacity and construction quality</span></summary><div class="body">
+<p>Each category is <b>base frame sockets + material reinforcement + construction quality</b>. Each mechanism fits once. Extra mounts still count toward the controller&#x27;s control-load limit. Mechanical archetypes reuse compatible Crow, Black Ant and Salamander bodies; they are not new creature sprites.</p>
+<p>Good adds one utility socket; Excellent also adds one weapon socket; Masterwork adds one defence socket; Legendary adds another utility socket. Crafting requirements are <b>8 / 8 / 8 / 10 / 14 / 18 / 20</b>, from Awful to Legendary. This is a chosen engineering grade, guaranteed by its bill requirements, rather than a random vanilla quality roll. Old designs default to Normal.</p>
+<p>Higher grades cost more materials and work. Good adds 20 steel; Excellent adds 40 steel and 10 components; Masterwork adds 60 steel, 20 components and 15 plasteel; Legendary adds 80 steel, 30 components and 30 plasteel. These surcharges also apply to grade refits and reconstruction. Servicing preserves the grade. Existing paid-for socket contents are never silently removed; an overfilled proposed refit is rejected.</p>
+<p>Reinforced metals with durability at least 120% add one weapon socket. Durability at least 140%, or plasteel, adds one defence socket. Chakra metal and durable lightweight materials add one utility socket. Examples: adamantine adds one weapon and one defence; mithral adds one weapon and one utility; ironwood adds one defence. The designer shows the exact breakdown before queuing.</p>
+<p>Quality multiplies the frame portion of AP and mechanism wear resistance by <b>0.70 / 0.85 / 1 / 1.10 / 1.20 / 1.35 / 1.50</b>. It does not increase signature counts or bypass the controller&#x27;s training.</p>
 </div></details>
 <details class="sec gsec" open id="puppet-armour-points"><summary><span class="st">Puppet armour points</span></summary><div class="body">
 <p>Designed puppets use the main NFRP armour-point damage dispatch: <b>1 AP absorbs 2.7 damage before wounds</b>. The health tab and Puppet control show current / maximum AP. A 27-damage hit spends 10 AP; once the pool is empty, the remaining damage reaches the body and mechanisms normally. This respects the main mod’s Saves and Armour setting and its existing damage exclusions.</p>
-<div class="tw"><table class="gt"><tr><th>Frame</th><th>Base AP before material/plating</th></tr><tr><td>Light</td><td>20</td></tr><tr><td>Standard</td><td>30</td></tr><tr><td>Trap</td><td>40</td></tr><tr><td>Armoured</td><td>60</td></tr><tr><td>Human</td><td>40</td></tr></table></div>
-<p>Maximum AP is `round(base × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus <b>20</b> for reinforced plating. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional puppet balance values, not verified archive puppet statistics.</p>
+<div class="tw"><table class="gt"><tr><th>Frame</th><th>Base AP before material/plating</th></tr><tr><td>Light</td><td>20</td></tr><tr><td>Standard</td><td>30</td></tr><tr><td>Trap</td><td>40</td></tr><tr><td>Armoured</td><td>60</td></tr><tr><td>Human</td><td>40</td></tr><tr><td>Duelist</td><td>30</td></tr><tr><td>Artillery</td><td>25</td></tr><tr><td>Bulwark</td><td>75</td></tr><tr><td>Support</td><td>25</td></tr><tr><td>Sentinel</td><td>45</td></tr></table></div>
+<p>Maximum AP is `round(base × quality strength × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus <b>20</b> for reinforced plating and <b>35</b> for an ablative shell. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional puppet balance values, not verified archive puppet statistics.</p>
 <p><b>Workshop servicing and body reconstruction restore AP.</b> Folding, deploying, rest, saving/loading and a module/material refit preserve remaining AP (clamped to the new maximum); they do not refill it. Unlike living ninja, mechanical frames do not regain armour points through sleep. Old designed puppets receive their initial pool once on migration. Legacy puppets without a designer profile keep their existing behaviour.</p>
 </div></details>
+<details class="sec gsec" open id="additional-mechanisms-in-the-capacity-upgrade"><summary><span class="st">Additional mechanisms in the capacity upgrade</span></summary><div class="body">
+<p>The catalogue now has <b>22 mechanisms</b>, including nine additions:</p>
+<div class="tw"><table class="gt"><tr><th>Mechanism</th><th>Socket</th><th>Added control load</th><th>Behaviour</th></tr><tr><td>Telescoping spear</td><td>Weapon</td><td>0</td><td>A 4-cell thrust for 16 stab damage. Requires clear line of sight; 2.5 second recovery.</td></tr><tr><td>Rotary saw</td><td>Weapon</td><td>1</td><td>A close-range 28 damage cutting strike. Slow, with a 4 second recovery.</td></tr><tr><td>Scattershot launcher</td><td>Weapon</td><td>1</td><td>Six rounds for three 7-damage pellets at a target within 6 cells. A loaded poison reservoir coats each hit; 3 second recovery.</td></tr><tr><td>Flame sprayer</td><td>Weapon</td><td>1</td><td>Spends one shared charge to scorch ALL pawns in a 5-cell cone for 14 flame damage. Allies can be hit. 8 second recovery.</td></tr><tr><td>Ablative shell</td><td>Defence</td><td>1</td><td>Adds 35 armour points. Can be combined with plating when sockets allow; service restores AP.</td></tr><tr><td>Core shock cage</td><td>Defence</td><td>0</td><td>Halves damage-induced wear on a human puppet core. Does not grant extra signatures or restore a destroyed core.</td></tr><tr><td>Flash-charge launcher</td><td>Utility</td><td>0</td><td>Spends one shared charge: a 2-cell flash stuns ALL visible pawns for 60 ticks. Range 7; 10 second recovery.</td></tr><tr><td>Ammunition drum</td><td>Utility</td><td>2</td><td>Carries 108 rounds; incompatible with the smaller ammunition rack. Adds two control load.</td></tr><tr><td>Quick-return springs</td><td>Utility</td><td>1</td><td>Reduces recovery of designed blade, spear, saw, crushing-arm, scattershot, cable and explosive actions by 15%.</td></tr></table></div>
+</div></details>
 <details class="sec gsec" open id="mechanisms"><summary><span class="st">Mechanisms</span></summary><div class="body">
-<p>Each mechanism can be fitted once. Cable, crushing arm, shield frill, capture chamber, ammunition rack and explosive compartment each add <b>one</b> control load. The other modules add no extra load.</p>
-<div class="tw"><table class="gt"><tr><th>Socket</th><th>Mechanism</th><th>Use and limitation</th></tr><tr><td>Weapon</td><td>Hidden blades</td><td>A dedicated close-range cut; frame condition reduces its force.</td></tr><tr><td>Weapon</td><td>Crushing arm</td><td>A slower blunt blow with a short stun.</td></tr><tr><td>Weapon</td><td>Needle launcher</td><td>Three needles per volley; 36 rounds before reloading.</td></tr><tr><td>Weapon</td><td>Retracting cable</td><td>Pull a foe within eight cells to a clear space beside the puppet.</td></tr><tr><td>Defence</td><td>Reinforced plating</td><td>Adds 20 armour points to the chassis pool.</td></tr><tr><td>Defence</td><td>Reinforced joints</td><td>Halves mechanism-frame wear; competes with plating/shield.</td></tr><tr><td>Defence</td><td>Shield frill</td><td>Armoured bodies only; needs the controller&#x27;s Salamander Shield technique.</td></tr><tr><td>Utility</td><td>Poison smoke launcher</td><td>Three charges; the area can poison allies as well as enemies.</td></tr><tr><td>Utility</td><td>Capture chamber</td><td>Trap bodies only; releases the captive when folded or destroyed.</td></tr><tr><td>Utility</td><td>Poison reservoir</td><td>Starts empty. Twelve poisoned hits per reagent load.</td></tr><tr><td>Utility</td><td>Ammunition rack</td><td>Increases needle capacity to 72.</td></tr><tr><td>Utility</td><td>Field repair kit</td><td>Two charges for limited injury repair on a nearby friendly puppet.</td></tr><tr><td>Utility</td><td>Explosive compartment</td><td>Three explosive charges; friendly fire is possible.</td></tr></table></div>
-<p>Smoke, capture, poison, the ammunition rack, repair kit and explosives compete for the same utility socket. A damaged mechanism can become unusable. The roster displays each module&#x27;s condition.</p>
+<p>Each mechanism can be fitted once. Cable, crushing arm, shield frill, capture chamber, ammunition rack and explosive compartment each add <b>one</b> control load. Among the original mechanisms listed below, the others add no extra load; the additional mechanisms above have their own load values.</p>
+<div class="tw"><table class="gt"><tr><th>Socket</th><th>Mechanism</th><th>Use and limitation</th></tr><tr><td>Weapon</td><td>Hidden blades</td><td>A dedicated close-range cut; frame condition reduces its force.</td></tr><tr><td>Weapon</td><td>Crushing arm</td><td>A slower blunt blow with a short stun.</td></tr><tr><td>Weapon</td><td>Needle launcher</td><td>Three needles per volley; 36 rounds before reloading.</td></tr><tr><td>Weapon</td><td>Retracting cable</td><td>Pull a foe within eight cells to a clear space beside the puppet.</td></tr><tr><td>Defence</td><td>Reinforced plating</td><td>Adds 20 armour points to the chassis pool.</td></tr><tr><td>Defence</td><td>Reinforced joints</td><td>Halves mechanism-frame wear; uses one defence socket.</td></tr><tr><td>Defence</td><td>Shield frill</td><td>Armoured or Bulwark bodies; needs the controller&#x27;s Salamander Shield technique.</td></tr><tr><td>Utility</td><td>Poison smoke launcher</td><td>Three charges; the area can poison allies as well as enemies.</td></tr><tr><td>Utility</td><td>Capture chamber</td><td>Trap or Sentinel bodies; releases the captive when folded or destroyed.</td></tr><tr><td>Utility</td><td>Poison reservoir</td><td>Starts empty. Twelve physical cutting, stabbing or bullet hits per reagent load; flames do not drain it.</td></tr><tr><td>Utility</td><td>Ammunition rack</td><td>Increases needle capacity to 72.</td></tr><tr><td>Utility</td><td>Field repair kit</td><td>Two charges for limited injury repair on a nearby friendly puppet.</td></tr><tr><td>Utility</td><td>Explosive compartment</td><td>Three explosive charges; friendly fire is possible.</td></tr></table></div>
+<p>Smoke, capture, poison, the ammunition rack, repair kit and explosives share the available utility sockets. A damaged mechanism can become unusable. The roster displays each module&#x27;s condition.</p>
 </div></details>
 <details class="sec gsec" open id="control-and-chakra"><summary><span class="st">Control and chakra</span></summary><div class="body">
 <p>Select a Puppeteer or a deployed designed puppet and open <b>Puppet control</b>. Each row shows health, frame/mechanism condition, ammunition, charges and its fitted modules. Use <b>Select</b>, <b>Recall</b>, <b>Seal</b>, <b>Hold</b>, <b>Follow</b> or <b>Guard</b>. Special attacks still require explicit orders.</p>
@@ -412,7 +144,7 @@
 </div></details>
 <details class="sec gsec" open id="migration-from-the-former-addon"><summary><span class="st">Migration from the former addon</span></summary><div class="body">
 <p>The main package preserves the former assembly/type identities, definition IDs, profiles and saved bills. The standalone addon is removed from the active mod list to avoid loading its definitions twice. If an old save asks about the changed mod list, use the current list rather than restoring the retired addon. New saves record puppetry as part of NFRP World.</p>
-</div></details><nav class="pn" aria-label="More in this group"><a href="professions.html"><small>Previous in Village and crafting</small>‹ Professions, ANBU and gear</a><a class="nx" href="ninja-research.html"><small>Next in Village and crafting</small>Ninja research ›</a></nav></article><aside class="otp"><b>On this page</b><a href="#getting-started">Getting started</a><a href="#designer">Designer</a><a href="#frames-and-construction">Frames and construction</a><a href="#nfrp-construction-materials">NFRP construction materials</a><a href="#puppet-armour-points">Puppet armour points</a><a href="#mechanisms">Mechanisms</a><a href="#control-and-chakra">Control and chakra</a><a href="#human-puppets">Human puppets</a><a href="#repair-reload-and-core-recovery">Repair, reload and core recovery</a><a href="#artwork-and-troubleshooting">Artwork and troubleshooting</a><a href="#migration-from-the-former-addon">Migration from the former addon</a></aside></div></div></div></main>
+</div></details><nav class="pn" aria-label="More in this group"><a href="professions.html"><small>Previous in Village and crafting</small>‹ Professions, ANBU and gear</a><a class="nx" href="ninja-research.html"><small>Next in Village and crafting</small>Ninja research ›</a></nav></article><aside class="otp"><b>On this page</b><a href="#getting-started">Getting started</a><a href="#designer">Designer</a><a href="#frames-and-construction">Frames and construction</a><a href="#nfrp-construction-materials">NFRP construction materials</a><a href="#socket-capacity-and-construction-quality">Socket capacity and construction quality</a><a href="#puppet-armour-points">Puppet armour points</a><a href="#additional-mechanisms-in-the-capacity-upgrade">Additional mechanisms in the capacity upgrade</a><a href="#mechanisms">Mechanisms</a><a href="#control-and-chakra">Control and chakra</a><a href="#human-puppets">Human puppets</a><a href="#repair-reload-and-core-recovery">Repair, reload and core recovery</a><a href="#artwork-and-troubleshooting">Artwork and troubleshooting</a><a href="#migration-from-the-former-addon">Migration from the former addon</a></aside></div></div></div></main>
 <footer>NFRP World is a RimWorld mod by Cassie, an add-on for World of Naruto and Taran Magic Framework. Technique and clan material from the Naruto Forum Role-play (NFRP) community archive. The Kazeraikou clan was created by Marii from NFRP and is used with her permission. This wiki is generated from the mod's files.</footer>
-<script>window.ROOT="../";</script><script src="../assets/search.js?v=cb885f56"></script><script src="../assets/mock.js?v=cb885f56"></script>
-<script src="../assets/puppetry.js?v=cb885f56"></script></body></html>
+<script>window.ROOT="../";</script><script src="../assets/search.js?v=cbda9944"></script><script src="../assets/mock.js?v=cbda9944"></script>
+<script src="../assets/puppetry.js?v=cbda9944"></script></body></html>

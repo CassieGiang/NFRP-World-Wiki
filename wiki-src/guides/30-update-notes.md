@@ -3,6 +3,13 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## 12 December 2026: puppet capacity upgrade
+
+- Expanded the designer to nine mechanical frame archetypes plus preserved human bodies, and 22 mechanisms.
+- Socket capacity now combines frame layout, material reinforcement and engineered construction quality. Better grades cost more materials/work and require higher Crafting; normal saved designs retain their prior capacity.
+- Added spear, rotary saw, scattershot, flame sprayer, ablative shell, core cage, flash charges, ammunition drum and quick-return springs. Control-load limits still apply.
+- Flames and lingering burns no longer drain physical poison charges. Updated the interactive puppetry mockup and material/quality explanations.
+
 ## 11 December 2026: breeding market
 
 - Added the main-mod [breeding market](crafting.html#breeding-market) under Ninja World → Trade: buy and sell animals, compare traits/genes/feratypes, reserve real breeding stock and arrange collection.

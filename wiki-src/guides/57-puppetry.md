@@ -8,7 +8,7 @@ Build a puppet, fit its mechanisms, and keep it working through battles. NFRP Wo
 - Take **Puppeteer** in the Ninja build's **Miscellaneous** section. It trades a mastery, like the other miscellaneous professions.
 - Research **puppet making**, build a **Puppet Workshop**, and learn **Puppet Technique**.
 - Normal workshop bills for Crow, Black Ant and Salamander remain available. See [the Puppeteer profession](professions.html#puppeteer).
-- In the updated NFRP World, select the workshop and press **Puppet designer**. Designed frames need **B-class Advanced Puppet Construction**, plus **Crafting 8** to work their bills. Advanced Puppet Construction follows Two-Puppet Control.
+- In the updated NFRP World, select the workshop and press **Puppet designer**. Designed frames need **B-class Advanced Puppet Construction**, plus **Crafting 8–20**, depending on construction quality, to work their bills. Advanced Puppet Construction follows Two-Puppet Control.
 - Learn the new progression under **Other → Professions → Advanced Puppetry**. It uses the existing ninja interface, not a second Ninja tab.
 
 Existing puppets remain legacy puppets until deliberately refitted. Merely loading the update does not replace them, heal them or reload them.
@@ -23,9 +23,9 @@ The mockup below follows the five pages of the installed designer. Try a preset,
 
 | Page | What to do |
 |---|---|
-| **Blueprints** | Start with Crow, Black Ant, Salamander or Light scout, or choose a saved design. A blueprint is a reusable plan, not an extra finished puppet. |
-| **Frame** | Name the puppet; choose Light, Standard, Trap or Armoured and wood, steel or plasteel. Human bodies are selected on the Human puppets page. |
-| **Mechanisms** | Fit weapons, a defence and a utility. Socket limits and body requirements prevent incompatible builds. |
+| **Blueprints** | Choose any of nine mechanical frame presets, or choose a saved design. A blueprint is a reusable plan, not an extra finished puppet. |
+| **Frame** | Name the puppet; choose one of nine mechanical archetypes, 20 materials and seven engineering quality grades. Human bodies are selected on the Human puppets page. |
+| **Mechanisms** | Fit weapons, defence mechanisms and utilities up to the displayed capacities. Socket limits and body requirements prevent incompatible builds. |
 | **Human puppets** | Select eligible remains, review their supported learned techniques and choose which signatures to preserve. Excluded techniques are listed separately. |
 | **Build & service** | Save the plan or queue a real bill. Select an existing packed puppet for refitting, service or poison loading; select a recovered core or human wreck for reconstruction. |
 
@@ -35,11 +35,16 @@ The side panel shows the current facing, frame/material, control load, weapon so
 
 | Frame | Body family | Base control load | Weapon / defence / utility sockets |
 |---|---|---|---|
-| Light | Crow family | 1 | 2 / 1 / 1 |
-| Standard | Crow family | 2 | 2 / 1 / 1 |
-| Trap | Black Ant | 3 | 1 / 1 / 1 |
+| Light | Crow | 1 | 2 / 1 / 1 |
+| Standard | Crow | 2 | 2 / 1 / 1 |
+| Trap | BlackAnt | 3 | 1 / 1 / 1 |
 | Armoured | Salamander | 3 | 2 / 1 / 1 |
-| Human | Preserved humanoid | 3 | 2 / 1 / 1 |
+| Duelist | Crow | 3 | 3 / 1 / 1 |
+| Artillery | Crow | 4 | 3 / 1 / 2 |
+| Bulwark | Salamander | 4 | 1 / 3 / 1 |
+| Support | Crow | 2 | 1 / 1 / 3 |
+| Sentinel | BlackAnt | 4 | 2 / 2 / 2 |
+| Human | Human | 3 | 2 / 1 / 1 |
 
 Light frames move faster and their mechanisms wear faster. Armoured frames move more slowly. Damaged mechanisms reduce movement. The material selector supports **20 materials**: the original wood, steel and plasteel, plus 17 NFRP resources. Material changes packed mass, mechanism/module wear resistance, armour-point capacity and chassis tint. It does not multiply chakra damage or copy weapon/apparel seal effects. Donor skin and hair retain their original colours. The durability column below describes mechanism wear resistance, not a multiplier to pawn health or core survival.
 
@@ -76,7 +81,19 @@ The work is performed at the workshop. Queuing a bill does not instantly spawn a
 
 NFRP timber frames use **120 of the selected wood, 90 steel and 40 cloth**. NFRP metal frames use **180 of the selected metal, 60 wood and 40 cloth**. These are puppet-specific recipes. Durability uses the resource’s MaxHitPoints factor; mass is scaled from its resource mass. Material armour-point capacity uses its durability factor and sharp/blunt StuffPower values at 0.15/0.30. It does not add percentage armour ratings. This is a chassis mapping, not automatic inheritance of every equipment property.
 
-Human preservation and reconstruction keep their base package and add **60 selected material** when using a non-wood frame. Changing an existing frame’s material costs the normal refit package **plus 60 of the new material**; changing only modules keeps the old refit cost. NFRP-material servicing adds **6 of that material** to the normal service package. The queued bill lists its exact ingredients. Existing saved bills and Wood/Steel/Plasteel blueprints retain their identifiers.
+Human preservation and reconstruction keep their base package and add **60 selected material** when using a non-wood frame. Changing an existing frame’s material costs the normal refit package **plus 60 of the new material**; Normal-quality module-only refits keep the old refit cost; other grades also pay their grade surcharge. NFRP-material servicing adds **6 of that material** to the normal service package. The queued bill lists its exact ingredients. Existing saved bills and Wood/Steel/Plasteel blueprints retain their identifiers.
+
+## Socket capacity and construction quality
+
+Each category is **base frame sockets + material reinforcement + construction quality**. Each mechanism fits once. Extra mounts still count toward the controller's control-load limit. Mechanical archetypes reuse compatible Crow, Black Ant and Salamander bodies; they are not new creature sprites.
+
+Good adds one utility socket; Excellent also adds one weapon socket; Masterwork adds one defence socket; Legendary adds another utility socket. Crafting requirements are **8 / 8 / 8 / 10 / 14 / 18 / 20**, from Awful to Legendary. This is a chosen engineering grade, guaranteed by its bill requirements, rather than a random vanilla quality roll. Old designs default to Normal.
+
+Higher grades cost more materials and work. Good adds 20 steel; Excellent adds 40 steel and 10 components; Masterwork adds 60 steel, 20 components and 15 plasteel; Legendary adds 80 steel, 30 components and 30 plasteel. These surcharges also apply to grade refits and reconstruction. Servicing preserves the grade. Existing paid-for socket contents are never silently removed; an overfilled proposed refit is rejected.
+
+Reinforced metals with durability at least 120% add one weapon socket. Durability at least 140%, or plasteel, adds one defence socket. Chakra metal and durable lightweight materials add one utility socket. Examples: adamantine adds one weapon and one defence; mithral adds one weapon and one utility; ironwood adds one defence. The designer shows the exact breakdown before queuing.
+
+Quality multiplies the frame portion of AP and mechanism wear resistance by **0.70 / 0.85 / 1 / 1.10 / 1.20 / 1.35 / 1.50**. It does not increase signature counts or bypass the controller's training.
 
 ## Puppet armour points
 
@@ -89,14 +106,35 @@ Designed puppets use the main NFRP armour-point damage dispatch: **1 AP absorbs 
 | Trap | 40 |
 | Armoured | 60 |
 | Human | 40 |
+| Duelist | 30 |
+| Artillery | 25 |
+| Bulwark | 75 |
+| Support | 25 |
+| Sentinel | 45 |
 
-Maximum AP is `round(base × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus **20** for reinforced plating. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional puppet balance values, not verified archive puppet statistics.
+Maximum AP is `round(base × quality strength × material durability × (1 + 0.15 × sharp StuffPower + 0.30 × blunt StuffPower))`, plus **20** for reinforced plating and **35** for an ablative shell. For example, a standard wooden frame has 30 AP, or 50 with plating. These frame capacities are provisional puppet balance values, not verified archive puppet statistics.
 
 **Workshop servicing and body reconstruction restore AP.** Folding, deploying, rest, saving/loading and a module/material refit preserve remaining AP (clamped to the new maximum); they do not refill it. Unlike living ninja, mechanical frames do not regain armour points through sleep. Old designed puppets receive their initial pool once on migration. Legacy puppets without a designer profile keep their existing behaviour.
 
+## Additional mechanisms in the capacity upgrade
+
+The catalogue now has **22 mechanisms**, including nine additions:
+
+| Mechanism | Socket | Added control load | Behaviour |
+|---|---|---|---|
+| Telescoping spear | Weapon | 0 | A 4-cell thrust for 16 stab damage. Requires clear line of sight; 2.5 second recovery. |
+| Rotary saw | Weapon | 1 | A close-range 28 damage cutting strike. Slow, with a 4 second recovery. |
+| Scattershot launcher | Weapon | 1 | Six rounds for three 7-damage pellets at a target within 6 cells. A loaded poison reservoir coats each hit; 3 second recovery. |
+| Flame sprayer | Weapon | 1 | Spends one shared charge to scorch ALL pawns in a 5-cell cone for 14 flame damage. Allies can be hit. 8 second recovery. |
+| Ablative shell | Defence | 1 | Adds 35 armour points. Can be combined with plating when sockets allow; service restores AP. |
+| Core shock cage | Defence | 0 | Halves damage-induced wear on a human puppet core. Does not grant extra signatures or restore a destroyed core. |
+| Flash-charge launcher | Utility | 0 | Spends one shared charge: a 2-cell flash stuns ALL visible pawns for 60 ticks. Range 7; 10 second recovery. |
+| Ammunition drum | Utility | 2 | Carries 108 rounds; incompatible with the smaller ammunition rack. Adds two control load. |
+| Quick-return springs | Utility | 1 | Reduces recovery of designed blade, spear, saw, crushing-arm, scattershot, cable and explosive actions by 15%. |
+
 ## Mechanisms
 
-Each mechanism can be fitted once. Cable, crushing arm, shield frill, capture chamber, ammunition rack and explosive compartment each add **one** control load. The other modules add no extra load.
+Each mechanism can be fitted once. Cable, crushing arm, shield frill, capture chamber, ammunition rack and explosive compartment each add **one** control load. Among the original mechanisms listed below, the others add no extra load; the additional mechanisms above have their own load values.
 
 | Socket | Mechanism | Use and limitation |
 |---|---|---|
@@ -105,16 +143,16 @@ Each mechanism can be fitted once. Cable, crushing arm, shield frill, capture ch
 | Weapon | Needle launcher | Three needles per volley; 36 rounds before reloading. |
 | Weapon | Retracting cable | Pull a foe within eight cells to a clear space beside the puppet. |
 | Defence | Reinforced plating | Adds 20 armour points to the chassis pool. |
-| Defence | Reinforced joints | Halves mechanism-frame wear; competes with plating/shield. |
-| Defence | Shield frill | Armoured bodies only; needs the controller's Salamander Shield technique. |
+| Defence | Reinforced joints | Halves mechanism-frame wear; uses one defence socket. |
+| Defence | Shield frill | Armoured or Bulwark bodies; needs the controller's Salamander Shield technique. |
 | Utility | Poison smoke launcher | Three charges; the area can poison allies as well as enemies. |
-| Utility | Capture chamber | Trap bodies only; releases the captive when folded or destroyed. |
-| Utility | Poison reservoir | Starts empty. Twelve poisoned hits per reagent load. |
+| Utility | Capture chamber | Trap or Sentinel bodies; releases the captive when folded or destroyed. |
+| Utility | Poison reservoir | Starts empty. Twelve physical cutting, stabbing or bullet hits per reagent load; flames do not drain it. |
 | Utility | Ammunition rack | Increases needle capacity to 72. |
 | Utility | Field repair kit | Two charges for limited injury repair on a nearby friendly puppet. |
 | Utility | Explosive compartment | Three explosive charges; friendly fire is possible. |
 
-Smoke, capture, poison, the ammunition rack, repair kit and explosives compete for the same utility socket. A damaged mechanism can become unusable. The roster displays each module's condition.
+Smoke, capture, poison, the ammunition rack, repair kit and explosives share the available utility sockets. A damaged mechanism can become unusable. The roster displays each module's condition.
 
 ## Control and chakra
 
