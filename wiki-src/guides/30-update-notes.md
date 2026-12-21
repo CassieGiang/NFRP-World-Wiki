@@ -3,6 +3,15 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## 17 December 2026 — Tactical Sight guide
+
+- The [Tactical Sight guide](tactical-sight.html) covers the optional add-on, its three display modes and how to sneak past guards or follow a scent trail.
+
+## 12 December 2026 — Breeding market sales
+
+- Sell animals without a cooldown. Each buyer can spend up to 100,000 silver per visit. Orders that include purchases still have a one-day cooldown.
+- The market checks the order before confirmation. Use **Fit buyer budget** to keep an affordable selection, then review and confirm. Scroll through **Orders** to manage pending collections.
+
 ## 12 December 2026: puppet capacity upgrade
 
 - Expanded the designer to nine mechanical frame archetypes plus preserved human bodies, and 22 mechanisms.

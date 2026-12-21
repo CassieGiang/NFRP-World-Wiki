@@ -275,12 +275,12 @@ NAV = [('index.html', 'Home'), ('guides/index.html', 'Guides'), ('trees/index.ht
 GUIDE_GROUPS = [
     ('Start here', 'Read these first.', ['getting-started', 'questions-and-answers', 'becoming-a-ninja', 'builds', 'training-points', 'saves-and-armour-points', 'impact-l-stats', 'ranks', 'the-academy', 'windows', 'recommended-mods', 'mounts-and-flying', 'reporting-bugs', 'coming-next']),
     ('Your ninja', 'What a ninja can become.', ['bloodlines', 'tree-scrolls', 'world-of-naruto-techniques', 'rare-arts-and-legendary-blades', 'signature-techniques', 'custom-mangekyou', 'more-arts', 'genjutsu-schools', 'beast-and-skill-arts', 'eight-gates', 'hand-signs', 'chakra-paper', 'kazeraikou', 'names-and-backstories']),
-    ('Fighting', 'How fights work, and how to win them.', ['break-and-combos', 'jutsu-chains-and-solo-combos', 'elemental-combos', 'stances-and-squads', 'ninja-tool-kit', 'shinobi-weapons', 'summons', 'contract-bonds', 'creatures-and-undead', 'visual-effects']),
+    ('Fighting', 'How fights work, and how to win them.', ['break-and-combos', 'jutsu-chains-and-solo-combos', 'elemental-combos', 'stances-and-squads', 'tactical-sight', 'ninja-tool-kit', 'shinobi-weapons', 'summons', 'contract-bonds', 'creatures-and-undead', 'visual-effects']),
     ('The world', 'Villages, missions and the people in them.', ['factions', 'world', 'diplomacy', 'living-world', 'live-squad-missions', 'fame-bingo-book-and-rivals', 'reputation-duels-and-intel', 'storytellers']),
     ('Village and crafting', 'Building your hidden village.', ['crafting', 'seals', 'gear', 'professions', 'puppetry', 'ninja-research', 'rituals', 'ideology', 'stronghold-rooms']),
     ('More', '', ['for-modders', 'update-notes']),
 ]
-GUIDE_NEW = {'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
+GUIDE_NEW = {'tactical-sight', 'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
 REFERENCE = [('trees/index.html', 'Technique trees'), ('items.html', 'Items and gear'), ('seals.html', 'Seals'), ('creatures.html', 'Creatures'),
              ('plants.html', 'Plants'), ('factions.html', 'Factions')]
 def _guide_titles():
@@ -801,6 +801,9 @@ for g, d, l in GUIDE_GROUPS:
           ''.join(f'<a href="{x}.html"><b>{E(GUIDE_TITLES[x])}{" <span class=new>NEW</span>" if x in GUIDE_NEW else ""}</b><small>{E(short(GBLURB.get(x, ""), 110))}</small></a>' for x in l) + '</div></section>'
 page('guides/index.html', 'Guides', gi)
 index.extend([
+    ['Sneak and guard detection', 'Guide', 'guides/tactical-sight.html#passing-a-guard', 'Tactical Sight add-on'],
+    ['Inuzuka scent tracking and Strong Nose', 'Guide', 'guides/tactical-sight.html#tracking-by-scent', 'Tactical Sight add-on'],
+    ['Fog of war and vision cones', 'Guide', 'guides/tactical-sight.html#display-and-performance', 'Tactical Sight add-on'],
     ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Included in updated NFRP World'],
     ['Human puppet preservation', 'Guide', 'guides/puppetry.html#human-puppets', 'Donors, signatures and unique cores'],
     ['Breeding market', 'Guide', 'guides/crafting.html#breeding-market', 'Buy and sell living animals, two-day restock'],
@@ -846,6 +849,7 @@ page('index.html', 'Home', hero + stats + '<h2>Find it by what you are doing</h2
 os.makedirs(os.path.join(OUT, 'assets'), exist_ok=True)
 for f in ('style.css', 'search.js', 'mock.css', 'mock.js', 'puppetry.css', 'puppetry.js'): shutil.copy(os.path.join(HERE, f), os.path.join(OUT, 'assets', f))
 shutil.copytree(os.path.join(HERE, 'puppetry-assets'), os.path.join(OUT, 'assets', 'puppetry'), dirs_exist_ok=True)
+shutil.copytree(os.path.join(HERE, 'tactical-assets'), os.path.join(OUT, 'assets', 'tactical'), dirs_exist_ok=True)
 shutil.copytree(os.path.join(HERE, 'market-assets'), os.path.join(OUT, 'assets', 'market'), dirs_exist_ok=True)
 pv = os.path.join(SRC, 'About', 'Preview.png')
 if os.path.exists(pv):

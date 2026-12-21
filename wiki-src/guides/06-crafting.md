@@ -63,14 +63,14 @@ In the updated main NFRP World build, open **Ninja World → Trade → Open bree
 - The selection window shows species, sex, biological age, health, traits, animal/Biotech genes and feratype where supported. Select an animal’s name for full details and health conditions. Search also matches traits and genes.
 - Supports **Animal Traits System** and **Vanilla Ranching Expanded / VEF animal genes**. The market keeps real saved animals: buying one preserves the exact identity, traits and genome you inspected.
 - **Bonded pets are protected by default.** Selling them requires explicit permission and confirmation. Quest/non-tradeable animals and animals that are downed, in a mental state or below 80% health cannot be collected.
-- Collection is scheduled in about **six hours**, then the agent walks in from the map edge. There is a **25-silver fee**, one booking per day, and a **12,000-silver** gross sale budget per visit. Quotes are 70% of market value selling / 130% buying, including installed animal-value modifiers.
+- Collection is scheduled in about **six hours**, then the agent walks in from the map edge. Each visit costs **25 silver**. Book as many sales as you like, up to **100,000 silver** per visit before fees. Orders that include purchases still have a one-day cooldown. If you exceed the budget, **Fit buyer budget** keeps the cheapest selected animals first. Review the selection before confirming. You can book another sale immediately for the rest. Quotes are 70% of market value selling / 130% buying, including installed animal-value modifiers.
 - Net purchases are prepaid; sales are paid on collection. Use **Orders → Cancel** for a refund and to release reservations. Failed collection also refunds prepaid silver. Sold animals transfer alive to the supplier.
 
 <figure><a href="../assets/market/breeding-market.png"><img src="../assets/market/breeding-market.png" alt="Native breeding-market window showing stock, traits, animal genes, feratypes and detailed animal information" style="max-width:100%;height:auto" loading="lazy"></a><figcaption>Actual in-game market with Animal Traits System and Vanilla Ranching Expanded enabled.</figcaption></figure>
 
 ### Custom breeder orders
 
-Press **Custom breeder order**, choose an animal/breed and sex, then select the traits and animal genes you want. **Gau and all tailed beasts are excluded** from the entire market, including sales and normal offers.
+Press **Custom breeder order**, choose an animal/breed and sex, then select the traits and animal genes you want. Look for **(NFRP)** beside the 76 native species. **Gau and all tailed beasts are excluded** from the entire market, including sales and normal offers.
 
 Only gene families supported by the chosen animal are offered. One gene per family is allowed; incompatible traits/combinations are rejected before booking. Trait choices come from Animal Traits System, and requested animal genes use the installed VEF genetics provider. Unspecified gene families retain their normal generated values. Inspect the complete actual animal in the quote before confirming.
 
