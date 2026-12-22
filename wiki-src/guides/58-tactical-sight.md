@@ -23,7 +23,7 @@ If spotted, break sight behind a wall or use a thick screen of smoke. A guard ma
 
 ## Tracking by scent
 
-Cast **Strong Nose** to find a recent hostile scent within **20 cells** of your ninja or a bonded dog within **12 cells** of the ninja. A dog on the far side of a wall can pick up a trail you would otherwise miss.
+Cast **Tsuyoi Hana (Strong Nose)** to find a recent hostile scent within **20 cells** of your ninja or a bonded dog within **12 cells** of the ninja. A dog on the far side of a wall can pick up a trail you would otherwise miss.
 
 - **Green** marks the latest local print. Learn **Tracking** to see earlier nearby prints from the same target in **yellow**. The display lasts seven seconds.
 - Ordinary prints last **30 seconds** in dry weather or **10 seconds** in rain. Blood scent lasts three times as long. Sampling the target in water clears its trail.

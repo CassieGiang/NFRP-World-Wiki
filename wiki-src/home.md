@@ -5,11 +5,11 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 
 New here? Read [Getting started](guides/getting-started.html), check the [recommended mods](guides/recommended-mods.html), learn about [mounts and flying](guides/mounts-and-flying.html), then browse the [technique trees](trees/index.html), the [creatures](creatures.html) and the [plants](plants.html).
 
-**Up to date with update 721 (22 December 2026).** New since the last refresh:
+**Up to date with update 724 (22 December 2026).** New in the latest updates:
+- [Puppets on draft](guides/puppetry.html#puppets-on-draft): draft the Puppeteer and the puppets come out ready to fight
+- [Thread range](guides/puppetry.html#thread-range), shown as a circle, with puppets that keep up
 - [Saddilia](guides/crafting.html#saddilia), a rare tree whose nuts raise maximum chakra
 - [Inuzuka pack arts](guides/bloodlines.html#inuzuka-pack-arts) and the [Hyuuga Gentle Fist](guides/bloodlines.html#hyuuga-gentle-fist)
-- [Earth Grudge Fear](guides/bloodlines.html#earth-grudge-fear): heart masks and paired elements
-- [16 more riding techniques](guides/mounts-and-flying.html#bajutsu-riders-saddle-warfare)
-- [Who can build a puppet](guides/puppetry.html#who-can-build-a-design), shown in the designer
+- [Earth Grudge Fear](guides/bloodlines.html#earth-grudge-fear) and [16 more riding techniques](guides/mounts-and-flying.html#bajutsu-riders-saddle-warfare)
 
-The [technique trees](trees/index.html), items and plants were refreshed too. See the [update notes](guides/update-notes.html) for everything.
+See the [update notes](guides/update-notes.html) for everything.

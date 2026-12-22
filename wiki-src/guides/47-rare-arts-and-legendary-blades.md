@@ -67,7 +67,7 @@ Once Chibaku Tensei is learned, buy up to **10 additional trainings at 50 TP eac
 
 The sphere can also pull loose ground weapons and items, then crush them. Surviving objects drop when the sphere crumbles. This can destroy loot, so aim carefully. Retraining requires a living, unsuspended Rinnegan user with a Training Points build.
 
-Normal Kirin and the combined **Planetary Devastation: Kirin** have dedicated effects; ordinary Chibaku Tensei remains available. The old separate Chibaku retraining addon is now included in the main mod.
+Normal Kirin and the combined **Chibaku Tensei: Kirin (Planetary Devastation: Kirin)** have dedicated effects; ordinary Chibaku Tensei remains available. The old separate Chibaku retraining addon is now included in the main mod.
 
 ## Tailed-beast control
 Wood Release can subdue a rampaging tailed beast and calm a jinchūriki losing control. Sharingan has a calming technique; Mangekyō can maintain control of one beast with ongoing chakra upkeep. Rinnegan chakra receivers bind a beast for the user's lifetime. Ordinary animal taming and generic control techniques cannot tame a tailed beast.

@@ -809,6 +809,8 @@ index.extend([
     ['Earth Grudge Fear and heart masks', 'Guide', 'guides/bloodlines.html#earth-grudge-fear', 'Ritual of Wires, stolen hearts and mask pairs'],
     ['Inuzuka pack arts', 'Guide', 'guides/bloodlines.html#inuzuka-pack-arts', 'Canine companions, wolf forms and Four Legs stances'],
     ['Gentle Fist', 'Guide', 'guides/bloodlines.html#hyuuga-gentle-fist', 'Eight Trigrams palms and Twin Lion Fists'],
+    ['Puppets on draft', 'Guide', 'guides/puppetry.html#puppets-on-draft', 'Puppets come out when the Puppeteer is drafted'],
+    ['Chakra thread range', 'Guide', 'guides/puppetry.html#thread-range', 'How far puppets can go and when they fall'],
     ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Frames, mechanisms and who can build them'],
     ['Human puppet preservation', 'Guide', 'guides/puppetry.html#human-puppets', 'Donors, signatures and unique cores'],
     ['Breeding market', 'Guide', 'guides/crafting.html#breeding-market', 'Buy and sell living animals, two-day restock'],

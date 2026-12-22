@@ -3,6 +3,19 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 722–724: puppets in battle
+
+### New
+- **Puppets on draft:** a switch on each Puppeteer, off by default. Draft them and their puppets come out on Guard; undraft and they pack themselves away. See [Puppets on draft](puppetry.html#puppets-on-draft).
+- **Thread range:** a circle shows how far the chakra threads reach. Puppets stop at the edge and come along when the Puppeteer walks off, instead of falling. See [Thread range](puppetry.html#thread-range).
+
+### Changed
+- **Guard** uses the puppet's own weapons before plain melee. See [How Guard fights](puppetry.html#how-guard-fights).
+- **Follow, Guard and Recall** head for where the Puppeteer is now, and slow puppets speed up to catch up.
+- Every button in **Puppet control** explains itself, and the current order is marked.
+- **Base puppets** can be recalled.
+- The newest Inuzuka, Hyuuga, Earth Grudge Fear, riding and puppetry techniques have **Japanese names**, with the English in brackets.
+
 ## Updates 707–721: Saddilia, pack arts, Gentle Fist, riding and heart masks
 
 ### New

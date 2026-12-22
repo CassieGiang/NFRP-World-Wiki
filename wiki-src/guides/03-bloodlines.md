@@ -49,8 +49,8 @@ See the [Kedōin technique tree](../trees/nf-clankedoin.html) for ranks, icons a
 ## Inuzuka pack arts
 The [Inuzuka tree](../trees/nf-claninuzuka.html) now has 78 techniques. Most of the newer ones are passives that depend on a bonded dog.
 
-- **Finding a partner:** **Kenshin no Kizuna (Canine Bond)** bonds with a tame dog. **Canine Companion** recruits and bonds with a healthy wild canine, and **Packmaster** allows a second one. Quest animals and animals that belong to a faction can't be recruited.
-- **Pack range:** pack bonuses work while a bonded dog is **within eight cells**. With **Pack Leader**, friendly colonists that close count as packmates too.
+- **Finding a partner:** **Kenshin no Kizuna (Canine Bond)** bonds with a tame dog. **Inu no Aibō (Canine Companion)** recruits and bonds with a healthy wild canine, and **Mure no Nushi (Packmaster)** allows a second one. Quest animals and animals that belong to a faction can't be recruited.
+- **Pack range:** pack bonuses work while a bonded dog is **within eight cells**. With **Mure no Kashira (Pack Leader)**, friendly colonists that close count as packmates too.
 - **Team attacks:** keep the dogs **within two cells** before you cast. Double Violent Fang needs one bonded dog, Triple Piercing Fang needs two.
 - **Wolf forms:** Double-Headed Wolf joins you with one dog. Triple-Headed Wolf takes two dogs, or one dog and your clone. The partners stay on the map, hidden beside you, with their own health. If one is removed, the form ends. Great, Super and Rotating Fang need a wolf form, and Tail Chasing Fang needs the three-headed one.
 - **Wolf Style:** a 30-second style of its own that opens Wolf Elusion and Wolf Trickery.
@@ -72,10 +72,10 @@ Four more palm techniques in the [Hyuuga tree](../trees/nf-clanhyuuga.html). All
 
 | Technique | Rank | What it does |
 |---|---|---|
-| Eight Trigrams 32 Palms | C | Four bursts on an adjacent enemy: seals chakra points for 6 seconds and removes up to 16 chakra |
-| Eight Trigrams Vacuum Wall Palm | B | A widening 60° wave, 10 cells long, that pushes enemies back up to four cells. Walls shelter whoever is behind them, and allies are spared |
-| Gentle Step Twin Lion Fists | A | A 30-second stance. Each melee hit stuns briefly and steals up to 8 chakra |
-| Gentle Step Twin Lion Fists • Eight Trigrams 64 Palms | S | Six bursts on an adjacent enemy: seals chakra points for 12 seconds and steals up to 48 chakra |
+| Hakke Sanjūni Shō (Eight Trigrams 32 Palms) | C | Four bursts on an adjacent enemy: seals chakra points for 6 seconds and removes up to 16 chakra |
+| Hakke Kūhekishō (Eight Trigrams Vacuum Wall Palm) | B | A widening 60° wave, 10 cells long, that pushes enemies back up to four cells. Walls shelter whoever is behind them, and allies are spared |
+| Jūho Sōshiken (Gentle Step Twin Lion Fists) | A | A 30-second stance. Each melee hit stuns briefly and steals up to 8 chakra |
+| Jūho Sōshiken: Hakke Rokujūyon Shō (Gentle Step Twin Lion Fists: Eight Trigrams 64 Palms) | S | Six bursts on an adjacent enemy: seals chakra points for 12 seconds and steals up to 48 chakra |
 
 - The palm flurries stop if the target is no longer adjacent, if either fighter goes down, or if the line of sight breaks.
 - Start Twin Lion Fists before the S-rank finisher and its last strike hits harder and throws the enemy back.
@@ -109,26 +109,26 @@ The [Ritual of Wires tree](../trees/nf-wireritual.html) is under **Other** and h
 - **Shinzō Seigyo (Heart Control)** can be learned four times and works two, three, four, then five hearts together. A heart whose release the user doesn't have opens that release's tree beyond the normal build limit.
 
 ### Masks
-Learn Human Wires, Advanced Tendril Control and Heart Control, then **Mask Separation**. Open the panel with the **Earth Grudge Fear** button on the wire user.
+Learn Human Wires, Advanced Tendril Control and Heart Control, then **Men Bunri (Mask Separation)**. Open the panel with the **Earth Grudge Fear** button on the wire user.
 
 - A separated mask strikes in melee. If its owner knows the matching signature technique, it also fires a smaller pulse of it.
-- **Heart Chakra Channeling** moves 99% of your current chakra into a mask, outside combat. A mask spends its own reserve before it draws from you.
+- **Shinzō Chakra Tensō (Heart Chakra Channeling)** moves 99% of your current chakra into a mask, outside combat. A mask spends its own reserve before it draws from you.
 - **Losing a deployed mask costs its heart.** If you would die with no attached heart left, an available mask is given up instead.
 - A mask won't attack on its own while drafted.
 - **Recall your masks before forming a caravan.**
 
 ### Fused pairs
-**Two Mask Combination** recalls two different elemental masks together. While both hearts are active, that pair's S-rank technique can be used:
+**Nimen Gattai (Two Mask Combination)** recalls two different elemental masks together. While both hearts are active, that pair's S-rank technique can be used:
 
 | Pair | Technique |
 |---|---|
-| Earth and water | Swamp of the Underworld |
-| Fire and lightning | Hellzone Grenade |
-| Wind and lightning | Light Grenade |
-| Fire and earth | Meteor Storm |
-| Wind and earth | Rock Storm |
-| Wind and water | Ice Shard Storm |
-| Lightning and earth | Thunder Dome |
-| Lightning and water | Lightning Pool |
+| Earth and water | Doton: Yomi Numa (Earth Release: Swamp of the Underworld) |
+| Fire and lightning | Jigoku Tekidan (Hellzone Grenade) |
+| Wind and lightning | Hikari Tekidan (Light Grenade) |
+| Fire and earth | Ryūsei Arashi (Meteor Storm) |
+| Wind and earth | Ganseki Arashi (Rock Storm) |
+| Wind and water | Hyōhen Arashi (Ice Shard Storm) |
+| Lightning and earth | Raimei Dōmu (Thunder Dome) |
+| Lightning and water | Inazuma no Ike (Lightning Pool) |
 
 With all five hearts attached, **Mobile Mode** pulls you up to twelve cells along a clear path. **Elementalist** empowers your melee with your first active elemental heart for 30 seconds, and locks the other wire elements while it lasts.

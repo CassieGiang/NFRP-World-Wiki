@@ -28,24 +28,24 @@ The Riders tree has 55 techniques, drawn from the NFRP archive's mounted-combat 
 ### Mounted passives
 | Technique | In the saddle | Needs |
 |---|---|---|
-| Improved Mounted Combat | Melee cooldown 12% shorter | Fighting from the Saddle |
-| Mounted Expertise | +4 melee hit, +4 dodge | Improved Mounted Combat |
-| Battlefield Agility | +3 dodge for rider and mount | Mounted Expertise |
-| Legendary Rider | +6 dodge, and the mount gains 1 move speed | Mounted Expertise |
-| Improved Mounted Range | Aim 15% faster | Mounted Archery and Fighting from the Saddle |
-| Mounted Range Mastery | +4 shooting accuracy, 10% shorter aiming | Improved Mounted Range |
-| Master Aerial Rider | Fly order reaches a further 25% on a flying mount | Aerial Perfection |
+| Kiba Kassen: Jō (Improved Mounted Combat) | Melee cooldown 12% shorter | Fighting from the Saddle |
+| Bajutsu Jukuren (Mounted Expertise) | +4 melee hit, +4 dodge | Kiba Kassen: Jō (Improved Mounted Combat) |
+| Senjō no Kibin (Battlefield Agility) | +3 dodge for rider and mount | Bajutsu Jukuren (Mounted Expertise) |
+| Densetsu no Kishu (Legendary Rider) | +6 dodge, and the mount gains 1 move speed | Bajutsu Jukuren (Mounted Expertise) |
+| Yabusame: Jō (Improved Mounted Range) | Aim 15% faster | Mounted Archery and Fighting from the Saddle |
+| Yabusame: Kyoku (Mounted Range Mastery) | +4 shooting accuracy, 10% shorter aiming | Yabusame: Jō (Improved Mounted Range) |
+| Kūchū no Tatsujin (Master Aerial Rider) | Fly order reaches a further 25% on a flying mount | Aerial Perfection |
 
 ### Charges and dashes
 | Technique | Reach | Effect |
 |---|---|---|
-| Counter Charge | 8 cells | Starting next to an enemy doubles the impact and the stun |
-| Leaping Charge | 10 cells | Bounds through enemies along a clear ground route |
-| Improved Trample | 12 cells | Stuns enemies in the path for 2.5 seconds |
-| Powerful Charge | 14 cells | A heavy hit that grows with the mount's size, and a one-second stun |
-| Trample Mastery | 15 cells | A stronger impact and a three-second stun |
-| Trampling Fury | 19 cells | A crushing hit and a four-second stun |
-| Lightning Spur | 12 cells | A dash along a clear path that strikes nobody |
-| Lightning Rider | 20 cells | A longer dash that leaves afterimages |
+| Gyaku Totsugeki (Counter Charge) | 8 cells | Starting next to an enemy doubles the impact and the stun |
+| Chōyaku Totsugeki (Leaping Charge) | 10 cells | Bounds through enemies along a clear ground route |
+| Fumitsubushi: Jō (Improved Trample) | 12 cells | Stuns enemies in the path for 2.5 seconds |
+| Kyōryoku Totsugeki (Powerful Charge) | 14 cells | A heavy hit that grows with the mount's size, and a one-second stun |
+| Fumitsubushi: Kyoku (Trample Mastery) | 15 cells | A stronger impact and a three-second stun |
+| Fumitsubushi no Ikari (Trampling Fury) | 19 cells | A crushing hit and a four-second stun |
+| Inazuma no Hakusha (Lightning Spur) | 12 cells | A dash along a clear path that strikes nobody |
+| Inazuma no Kishu (Lightning Rider) | 20 cells | A longer dash that leaves afterimages |
 
-**Skyhook** vaults onto a nearby mount, or off it, with no wind-up. It is ready again after five seconds. The dashes and Leaping Charge need a clear ground route and stop short of obstacles.
+**Sora Kagi (Skyhook)** vaults onto a nearby mount, or off it, with no wind-up. It is ready again after five seconds. The dashes and Leaping Charge need a clear ground route and stop short of obstacles.

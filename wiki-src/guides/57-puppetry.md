@@ -1,7 +1,7 @@
 # Puppetry and human puppets
 Build a puppet, fit its mechanisms, and keep it working through battles. NFRP World includes a workshop designer, control roster and preserved human puppets.
 
-@@summary Puppetry is part of NFRP World, with no separate add-on. Take Puppeteer, learn B-class Advanced Puppet Construction, then design frames at the Puppet Workshop. The designer shows which of your Puppeteers can build a design and what the others are missing.
+@@summary Puppetry is part of NFRP World, with no separate add-on. Take Puppeteer, learn B-class Advanced Puppet Construction, then design frames at the Puppet Workshop. The designer shows who can build a design. In a fight, a switch on the Puppeteer brings puppets out when you draft, and the chakra threads keep them in range.
 
 ## Getting started
 
@@ -35,7 +35,7 @@ The side panel shows the current facing, frame/material, control load, weapon so
 One colonist has to meet **every** requirement:
 
 - **Puppet Technique**
-- **B class** and **Advanced Puppet Construction**
+- **B class** and **Jōkyū Kugutsu Seisaku (Advanced Puppet Construction)**
 - **Crafting** switched on in the Work tab
 - enough Crafting skill for the construction quality:
 
@@ -200,11 +200,50 @@ Smoke, capture, poison, the ammunition rack, repair kit and explosives share the
 
 ## Control and chakra
 
-Select a Puppeteer or a deployed designed puppet and open **Puppet control**. Each row shows health, frame/mechanism condition, ammunition, charges and its fitted modules. Use **Select**, **Recall**, **Seal**, **Hold**, **Follow** or **Guard**. Special attacks still require explicit orders.
+Select a Puppeteer or a deployed designed puppet and open **Puppet control**. Each row shows health, frame/mechanism condition, ammunition, charges and its fitted modules. Hover over a button to see what it does. ✓ marks the current order.
+
+| Button | What the puppet does |
+|---|---|
+| **Select** | Selects the puppet and moves the camera to it. |
+| **Recall** | Walks back to the Puppeteer and packs itself away. The next time you deploy it, it returns to its earlier order. |
+| **Seal** | Packs up at once. Within about three cells of the Puppeteer it goes into their pack, farther away it is left on the ground. |
+| **Hold** | Stays on the spot. |
+| **Follow** | Stays within about four cells of the Puppeteer and keeps pace with them. |
+| **Guard** | Stays close and fights enemies that come near. |
 
 @@mock puppet-control
 
-Both limits apply: the number of puppets you can control and the combined control load. The original techniques allow one, two and three puppets. **Five-Puppet Control** raises the unit limit to five only at S class; it does not remove the load limit.
+Base puppets can be recalled and sealed, but only puppets from the designer take the Hold, Follow and Guard orders.
+
+### How Guard fights
+A guarding puppet takes the first of these that fits, in this order:
+
+- **Ranged:** scattershot or needles, at enemies up to 10 cells from the Puppeteer.
+- **Area:** flame, flash or smoke, only on two or more enemies together and with nobody friendly in the way.
+- **Close:** crushing arm, saw, blades or spear.
+- **Plain melee**, against enemies within six cells of the Puppeteer.
+
+It spends the same ammunition as you would, so service guarding puppets regularly. Explosives, the cable, the capture chamber, the shield frill, repair kits and human signatures always need your order.
+
+### Puppets on draft
+Each Puppeteer has a **Puppets on draft** switch, off by default.
+
+- **Draft** the Puppeteer and their carried puppets come out on Guard, as many as they can control. Designed puppets come first. It works while the game is paused.
+- **Undraft** and they walk back into the pack. A puppet you have put on Hold stays, and so does one you deployed yourself.
+- Each puppet costs the same chakra as casting Puppet Technique. If the chakra runs out, the rest stay packed. So do puppets too damaged to stand.
+
+### Thread range
+Select the Puppeteer or a deployed puppet to see the range as a **circle**. It is blue, and turns orange when a puppet is near the edge.
+
+- A puppet sent too far stops at the edge.
+- When the Puppeteer walks out of range, the puppet comes along, whatever its order. On Hold it stops again just inside the circle.
+- While catching up it moves a little faster than the Puppeteer. Attacks and your own move orders use its normal speed.
+- It still falls if it is stuck, stunned or downed for two seconds out of range, after 15 seconds out of range, or when the Puppeteer is suddenly more than twice the range away. Pick it up where it fell.
+- Base puppets follow the same rules within 12 cells.
+
+### Limits
+
+Both limits apply: the number of puppets you can control and the combined control load. The original techniques allow one, two and three puppets. **Gotai Sōsa (Five-Puppet Control)** raises the unit limit to five only at S class; it does not remove the load limit.
 
 | Controller class | Control capacity | Thread reach |
 |---|---|---|
@@ -216,18 +255,18 @@ Both limits apply: the number of puppets you can control and the combined contro
 
 A standard Crow preset uses two load; a Trap with a capture chamber uses four; an Armoured puppet with a shield frill also uses four. Five fully equipped human puppets will not fit into an S-class budget.
 
-Deployment costs **3 + control load** chakra. Upkeep per puppet is **0.08 + 0.07 × control load per second of simulation**. Beyond reach, a visible warning gives two seconds to correct the position before the puppet folds. The puppet drops where it stood, so go and pick it up. Losing the controller, changing maps, incapacitation or exhausted chakra also triggers safe folding. **Recall** walks back before sealing, and the puppet returns to its earlier order the next time you deploy it; **Seal** folds immediately. Failed placement keeps the item in recovery storage for later safe placement.
+Deployment costs **3 + control load** chakra on top of the technique's own cost. Upkeep per puppet is **0.08 + 0.07 × control load per second of simulation**. Losing the controller, changing maps, incapacitation or running out of chakra folds the puppet safely. Failed placement keeps the item in recovery storage for later safe placement.
 
 These are the initial system's balance values, not a claim that dedicated human-puppetry rules were recovered from the archive.
 
 ## Human puppets
 
-Human preservation needs **A class**, **Human Puppet Preservation**, **Medicine 12** and the normal workshop crafting requirement. Choose a fresh dead humanlike donor with an intact head and torso. Living prisoners, rotten remains and bodies without those required structures cannot be converted.
+Human preservation needs **A class**, **Hitokugutsu no Hozon (Human Puppet Preservation)**, **Medicine 12** and the normal workshop crafting requirement. Choose a fresh dead humanlike donor with an intact head and torso. Living prisoners, rotten remains and bodies without those required structures cannot be converted.
 
 - Pick from the donor's supported learned elemental attacks at their recorded tiers. The designer also lists excluded techniques.
 - Complete the preservation bill to consume that exact corpse once and create one unique puppet identity.
 - The puppet keeps a donor record, recognisable head/hair/colours and the chosen signatures. It does not become an ordinary colonist or inherit the person's skills, relationships and professions.
-- Basic preservation holds **two** signatures. **Advanced Preservation** allows **three**; **Master Preservation** allows **four**.
+- Basic preservation holds **two** signatures. **Hitokugutsu no Hozon: Jō (Advanced Preservation)** allows **three**; **Hitokugutsu no Hozon: Kyoku (Master Preservation)** allows **four**.
 - The controller pays **125% of the normal chakra charge**, including normal per-shot charges for bursts. Recorded technique tiers and controller limits still apply. Cooldowns persist across folding and saves.
 
 This first version uses an explicit elemental whitelist. It does not copy every bloodline or gene, crafting passives, summons, clones, evolving eyes, Mangekyō/Rinnegan systems or resurrection. Body-specific bloodline adapters, weapon inheritance, living conversion and self-puppetry are not implemented by this release.
