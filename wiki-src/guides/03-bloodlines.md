@@ -28,13 +28,13 @@ Yuki and Senju retain their inherited head starts and their own Clan trees. Senj
 See the [Kedōin technique tree](../trees/nf-clankedoin.html) for ranks, icons and base costs.
 
 ### Born without a face
-A Kedōin is born with no eyes, ears, nose or mouth. Starting Kedōin and babies are blind and deaf, can't speak, and eat slowly through the skin. They grow a face step by step, all at C rank:
+A Kedōin is born with no eyes, ears, nose or mouth. Starting Kedōin and babies are blind and deaf, can't speak, and eat slowly through the skin. They grow a face step by step in this order, all at C rank:
 
-1. **Mass Alteration** opens the way, and lets Warped Visage change the build.
-2. **Growth of Maw** gives a mouth and a normal eating speed.
-3. **Growth of Ear** gives hearing.
-4. **Growth of Nose** gives lungs and a full voice.
-5. **Growth of Eyes** gives sight.
+- **Mass Alteration** opens the way, and lets Warped Visage change the build.
+- **Growth of Maw** gives a mouth and a normal eating speed.
+- **Growth of Ear** gives hearing.
+- **Growth of Nose** gives lungs and a full voice.
+- **Growth of Eyes** gives sight.
 
 A new ninja has enough Training Points for all five. Used later, each Growth restores a lost organ of its kind. Kedōin you meet in the world already have a face, and so do Kedōin from saves made before update 729.
 

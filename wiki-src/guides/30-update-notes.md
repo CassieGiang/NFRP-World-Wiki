@@ -3,7 +3,7 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
-## Updates 726–732: the Kedōin, complete
+## Updates 726–731: the Kedōin, complete
 
 ### New
 - **Kedōin are born without a face** and grow eyes, ears, nose and mouth with techniques. Existing saves keep their faces. See [Born without a face](bloodlines.html#born-without-a-face).
