@@ -1,7 +1,7 @@
 # Clans and bloodlines
 Bloodlimits are inherited powers. Clan membership is a separate status, with its own joining rules and techniques.
 
-@@summary Bloodlines remain genes; clans use membership, gained by birth, initiation or a clan ritual. Old clan genes are converted on load. Ice, Wood, Crystal and Paper can be learned through prerequisites; Yuki and Senju keep their own inherited advantages.
+@@summary Bloodlines remain genes; clans use membership, gained by birth, initiation or a clan ritual. Old clan genes are converted on load. Ice, Wood, Crystal and Paper can be learned through prerequisites; Yuki and Senju keep their own inherited advantages. Also here: Inuzuka pack arts, the Hyuuga Gentle Fist and Earth Grudge Fear.
 
 ## Clan membership
 - Clans that use membership can be born into or joined. Their old clan genes are converted into membership when generating pawns or loading older saves, and existing technique requirements continue to recognise the member.
@@ -46,6 +46,40 @@ See the [Kedōin technique tree](../trees/nf-clankedoin.html) for ranks, icons a
 - **Hyperactive Immunity** purges poison and toxins at C. B adds one hour of toxic resistance, A also reduces immunizable sickness, and S strengthens both the protection and the purge. Existing A-rank mastery carries forward.
 - **Throat Pocket** and **Stomach Pocket** each hold one nearby stack, with limits of 0.5 kg and 5 kg respectively. **Corpse Conceal** holds one fresh corpse for an hour. **Organ Host** holds one harvested natural organ for six hours. Target the object to store it, then target yourself to release it. The techniques reject quest-tagged items and bodies.
 
+## Inuzuka pack arts
+The [Inuzuka tree](../trees/nf-claninuzuka.html) now has 78 techniques. Most of the newer ones are passives that depend on a bonded dog.
+
+- **Finding a partner:** **Kenshin no Kizuna (Canine Bond)** bonds with a tame dog. **Canine Companion** recruits and bonds with a healthy wild canine, and **Packmaster** allows a second one. Quest animals and animals that belong to a faction can't be recruited.
+- **Pack range:** pack bonuses work while a bonded dog is **within eight cells**. With **Pack Leader**, friendly colonists that close count as packmates too.
+- **Team attacks:** keep the dogs **within two cells** before you cast. Double Violent Fang needs one bonded dog, Triple Piercing Fang needs two.
+- **Wolf forms:** Double-Headed Wolf joins you with one dog. Triple-Headed Wolf takes two dogs, or one dog and your clone. The partners stay on the map, hidden beside you, with their own health. If one is removed, the form ends. Great, Super and Rotating Fang need a wolf form, and Tail Chasing Fang needs the three-headed one.
+- **Wolf Style:** a 30-second style of its own that opens Wolf Elusion and Wolf Trickery.
+- **Strong Nose:** reveals the nearest hostile trail within 40 cells and opens the Scent tree. The [Tactical Sight](tactical-sight.html) add-on uses it for tracking.
+
+**Four Legs stances** last 30 seconds, and starting one replaces the last:
+
+| Stance | Effect |
+|---|---|
+| Earth | +20% sharp and blunt armour |
+| Fire | +25% melee damage |
+| Lightning | +1.1 move speed, +3 melee dodge |
+| Water | +4 shooting accuracy, +3 melee hit |
+| Wind | +25% learning and research speed |
+| Spirit | +25% social impact, +20% negotiation |
+
+## Hyuuga Gentle Fist
+Four more palm techniques in the [Hyuuga tree](../trees/nf-clanhyuuga.html). All of them need an **active Byakugan**.
+
+| Technique | Rank | What it does |
+|---|---|---|
+| Eight Trigrams 32 Palms | C | Four bursts on an adjacent enemy: seals chakra points for 6 seconds and removes up to 16 chakra |
+| Eight Trigrams Vacuum Wall Palm | B | A widening 60° wave, 10 cells long, that pushes enemies back up to four cells. Walls shelter whoever is behind them, and allies are spared |
+| Gentle Step Twin Lion Fists | A | A 30-second stance. Each melee hit stuns briefly and steals up to 8 chakra |
+| Gentle Step Twin Lion Fists • Eight Trigrams 64 Palms | S | Six bursts on an adjacent enemy: seals chakra points for 12 seconds and steals up to 48 chakra |
+
+- The palm flurries stop if the target is no longer adjacent, if either fighter goes down, or if the line of sight breaks.
+- Start Twin Lion Fists before the S-rank finisher and its last strike hits harder and throws the enemy back.
+
 ## Taking a bloodline
 - Only a **Medical Specialist** with medical arts at **B rank or higher** and Medicine 8 can do it.
 - **Extract bloodline tissue** from a living clan prisoner (painful, a 15% chance of death, and the colony won't like it), or from a fresh clan corpse at the butcher table.
@@ -61,6 +95,40 @@ See the [Kedōin technique tree](../trees/nf-clankedoin.html) for ranks, icons a
 ## New body and forbidden arts
 **Mabuki living weapons:** transform into a weapon that an ally can wield, and turn back when released or dropped. Mabuki and Yokushin weapon-form learning lets you choose individual forms. Temporary candy weapons cannot be crafted at workbenches.
 
-**Ritual of Wires:** replace the body with wire after a day's coma. Stolen hearts provide extra lives; Heart Control can open a stolen heart's elemental release beyond the normal build, and Wings of Wire adds its own wing appearance. The wire body has no genjutsu. Repeated death checks in the same instant are covered by the same heart rescue.
+**Ritual of Wires:** replace the body with wire and live on stolen hearts. See [Earth Grudge Fear](#earth-grudge-fear) below.
 
 **Naiseru's Dead Cell Seal:** placement and removal, egg production, tissue-hardening training and seal-child summons. Check the technique cards for ranks and egg costs.
+
+## Earth Grudge Fear
+The [Ritual of Wires tree](../trees/nf-wireritual.html) is under **Other** and has 38 techniques, 34 of them new.
+
+### Becoming a wire body
+- **Kutūrū no Motarashite (Bringer of Cthulhu)** rebuilds the user's body from black wires, followed by a day in a coma. The user can never use genjutsu again, and genjutsu no longer affects them. Every other technique in the tree needs it.
+- **Soshi Settō (Element Sealing)** tears the heart out of a downed or dead person. It takes 18 seconds with no other action. The body has four free spaces for stolen hearts.
+- **Each stolen heart is an extra life.** When the user would die, a heart gives out instead.
+- **Shinzō Seigyo (Heart Control)** can be learned four times and works two, three, four, then five hearts together. A heart whose release the user doesn't have opens that release's tree beyond the normal build limit.
+
+### Masks
+Learn Human Wires, Advanced Tendril Control and Heart Control, then **Mask Separation**. Open the panel with the **Earth Grudge Fear** button on the wire user.
+
+- A separated mask strikes in melee. If its owner knows the matching signature technique, it also fires a smaller pulse of it.
+- **Heart Chakra Channeling** moves 99% of your current chakra into a mask, outside combat. A mask spends its own reserve before it draws from you.
+- **Losing a deployed mask costs its heart.** If you would die with no attached heart left, an available mask is given up instead.
+- A mask won't attack on its own while drafted.
+- **Recall your masks before forming a caravan.**
+
+### Fused pairs
+**Two Mask Combination** recalls two different elemental masks together. While both hearts are active, that pair's S-rank technique can be used:
+
+| Pair | Technique |
+|---|---|
+| Earth and water | Swamp of the Underworld |
+| Fire and lightning | Hellzone Grenade |
+| Wind and lightning | Light Grenade |
+| Fire and earth | Meteor Storm |
+| Wind and earth | Rock Storm |
+| Wind and water | Ice Shard Storm |
+| Lightning and earth | Thunder Dome |
+| Lightning and water | Lightning Pool |
+
+With all five hearts attached, **Mobile Mode** pulls you up to twelve cells along a clear path. **Elementalist** empowers your melee with your first active elemental heart for 30 seconds, and locks the other wire elements while it lasts.

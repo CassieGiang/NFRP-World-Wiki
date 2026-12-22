@@ -280,7 +280,7 @@ GUIDE_GROUPS = [
     ('Village and crafting', 'Building your hidden village.', ['crafting', 'seals', 'gear', 'professions', 'puppetry', 'ninja-research', 'rituals', 'ideology', 'stronghold-rooms']),
     ('More', '', ['for-modders', 'update-notes']),
 ]
-GUIDE_NEW = {'tactical-sight', 'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
+GUIDE_NEW = {'bloodlines', 'mounts-and-flying', 'tactical-sight', 'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
 REFERENCE = [('trees/index.html', 'Technique trees'), ('items.html', 'Items and gear'), ('seals.html', 'Seals'), ('creatures.html', 'Creatures'),
              ('plants.html', 'Plants'), ('factions.html', 'Factions')]
 def _guide_titles():
@@ -464,7 +464,7 @@ page('trees/index.html', 'Technique trees', f'<p class="crumb"><a href="../index
 # ───────────────────────────── items
 ITEM_GROUPS = [('Brews, pills and drugs', ('MakeableDrugBase', 'DrugPillBase', 'DrugBase')), ('Bombs and grenades', ('BaseMakeableGrenade',)),
                ('Apparel and gear', ('Apparel', 'Headgear', 'Armor')), ('Weapons and instruments', ('BaseWeapon', 'BaseMelee', 'BaseHumanMakeableGun', 'Weapon')),
-               ('Workbenches and buildings', ('BenchBase', 'BuildingBase', 'Building', 'DoorBase', 'StorageShelfBase', 'TableGatherSpotBase', 'FurnitureBase', 'FurnitureWithQualityBase', 'AnimalBedFurnitureBase')), ('Other items', ('ResourceBase', 'ResourceVerbBase', 'BodyPartBase', 'OrganicProductBase'))]
+               ('Workbenches and buildings', ('BenchBase', 'BuildingBase', 'Building', 'DoorBase', 'StorageShelfBase', 'TableGatherSpotBase', 'FurnitureBase', 'FurnitureWithQualityBase', 'AnimalBedFurnitureBase')), ('Other items', ('ResourceBase', 'ResourceVerbBase', 'BodyPartBase', 'OrganicProductBase', 'MealBase'))]
 items = {g: [] for g, _ in ITEM_GROUPS}
 for dn, t in things.items():
     par = t.get('ParentName') or ''
@@ -618,7 +618,7 @@ def uses_of(item):
             lab = ', '.join((things[p].findtext('label') if p in things else re.sub(r'(?<!^)([A-Z])', r' \1', p).lower()) for p in prod) or (r.findtext('label') or rd)
             out.append(lab)
     return sorted(set(out))
-plist = sorted([dn for dn, t in things.items() if dn.startswith('NF_Plant_') and t.find('plant') is not None], key=lambda d: (things[d].findtext('label') or d).lower())
+plist = sorted([dn for dn, t in things.items() if dn.startswith(('NF_Plant_', 'NF_SaddiliaTree')) and t.find('plant') is not None], key=lambda d: (things[d].findtext('label') or d).lower())
 PL_GROUPS = ['Medicinal herbs and alchemy ingredients', 'Poisonous plants', 'Food crops', 'Flowers', 'Trees']
 pl_cards = {g: [] for g in PL_GROUPS}
 for dn in plist:
@@ -631,7 +631,7 @@ for dn in plist:
     sow = pl.find('sowTags') is not None
     facts = []
     facts.append('tree' if tree else 'plant')
-    facts.append(f'sowable at growing skill {pl.findtext("sowMinSkill") or 0}' if sow else 'wild only')
+    facts.append(f'sowable at growing skill {pl.findtext("sowMinSkill") or 0}' if sow else 'found wild or planted from a nut at Plants 18' if dn == 'NF_SaddiliaTree' else 'wild only')
     if pl.findtext('growDays'): facts.append(f'grows in {pl.findtext("growDays")} days')
     hv = pl.findtext('harvestedThingDef')
     extra = ''
@@ -804,7 +804,12 @@ index.extend([
     ['Sneak and guard detection', 'Guide', 'guides/tactical-sight.html#passing-a-guard', 'Tactical Sight add-on'],
     ['Inuzuka scent tracking and Strong Nose', 'Guide', 'guides/tactical-sight.html#tracking-by-scent', 'Tactical Sight add-on'],
     ['Fog of war and vision cones', 'Guide', 'guides/tactical-sight.html#display-and-performance', 'Tactical Sight add-on'],
-    ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Included in updated NFRP World'],
+    ['Saddilia nuts', 'Guide', 'guides/crafting.html#saddilia', 'Permanent and temporary chakra from a rare tree'],
+    ['Wayfarer\'s ration', 'Guide', 'guides/crafting.html#wayfarer-s-ration', 'Light travel food that keeps without a freezer'],
+    ['Earth Grudge Fear and heart masks', 'Guide', 'guides/bloodlines.html#earth-grudge-fear', 'Ritual of Wires, stolen hearts and mask pairs'],
+    ['Inuzuka pack arts', 'Guide', 'guides/bloodlines.html#inuzuka-pack-arts', 'Canine companions, wolf forms and Four Legs stances'],
+    ['Gentle Fist', 'Guide', 'guides/bloodlines.html#hyuuga-gentle-fist', 'Eight Trigrams palms and Twin Lion Fists'],
+    ['Puppet workshop designer', 'Guide', 'guides/puppetry.html#designer', 'Frames, mechanisms and who can build them'],
     ['Human puppet preservation', 'Guide', 'guides/puppetry.html#human-puppets', 'Donors, signatures and unique cores'],
     ['Breeding market', 'Guide', 'guides/crafting.html#breeding-market', 'Buy and sell living animals, two-day restock'],
     ['Animal traits and genes', 'Guide', 'guides/crafting.html#breeding-market', 'Inspect breeding stock before purchase'],

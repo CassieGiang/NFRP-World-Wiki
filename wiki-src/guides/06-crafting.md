@@ -42,6 +42,30 @@ Made by any alchemist at the alchemy table:
 - **Create fire** and **create stone** vials (thrown): a line of fire or a short stone wall.
 - **Sunrod**: leaves a floating light for a day.
 
+## Saddilia
+An S-rank tree whose nuts raise a ninja's maximum chakra.
+
+- **Research** Grassland botany, after Ninja alchemy.
+- **Find a tree.** In summer, autumn or permanent summer, a home map in temperate forest or grassland has a 1% chance each day while an able colonist with **Plants 10** is there. Savanna, prairie, steppe and meadow count as grassland. A letter shows where the tree is.
+- **Chop it at full growth** for 3 to 300 nuts and red Saddilia timber. Fire destroys the nuts.
+- **Prepare a nut** at a stove, then select a colonist and right-click the prepared nut to eat it.
+
+Each dose gives **+15 maximum chakra**, **+0.05 move speed** and, with [IMPACT-L](impact-l-stats.html) on, **+1 movement**.
+
+- Every nut has a **10% chance to be permanent**, with no limit on permanent doses.
+- Otherwise the dose is temporary. Up to **three** stack, and one wears off each day.
+- At three temporary doses, a nut that misses the permanent roll is used up and doesn't restart the timer.
+- It raises the maximum but doesn't refill chakra.
+
+**Planting:** a grower with **Plants 18** can plant a raw nut. Put the nuts outdoors, outside growing zones, next to a free tile with 100% fertility or more, then right-click them. The tree needs **80 growing days**.
+
+## Wayfarer's ration
+Light travel food that doesn't rot. It still wears away slowly if left outside.
+
+- One ration is **1.0 nutrition**, a full meal for an ordinary adult, and weighs 0.08 kg. They stack to 20.
+- Research **Pemmican**, then have a cook with **Cooking 6** make them at a stove from 25 rice or corn and 5 berries. A second bill makes four at once.
+- It satisfies hunger only. It doesn't restore chakra or push back fatigue.
+
 ## Artisan Forge (Kajiba)
 Design an item before crafting it at the **Artisan Forge**. Choose its material and quality, then add quality-based benefits and enchantment seals. Higher grades demand more crafting skill, more work and more silver. The design window shows the requirements before committing to the job.
 
@@ -79,4 +103,4 @@ The breeder premium is **100 silver + 75 per requested trait + 50 per requested 
 <figure><a href="../assets/market/custom-breeder.png"><img src="../assets/market/custom-breeder.png" alt="Custom breeder order with species and sex selection, trait and gene choices, and an exact animal quote in the NFRP slate style" style="max-width:100%;height:auto" loading="lazy"></a><figcaption>Custom breeder order: compatible animal traits and genes, exact saved preview, and transparent quote.</figcaption></figure>
 
 ## Puppet workshop
-The normal **Puppet Workshop** builds the three base puppets. In the updated main NFRP World build, its **Puppet designer** button opens blueprints, frame/materials, mechanisms, human donors and construction/service bills. Refitting, repair/reload, poison loading and core reconstruction all use real bills and materials. See [Puppetry and human puppets](puppetry.html) for the interactive UI, costs and requirements; the merged main-mod update must be uploaded before Workshop users receive it.
+The normal **Puppet Workshop** builds the three base puppets. Its **Puppet designer** button opens blueprints, frame/materials, mechanisms, human donors and construction/service bills. Refitting, repair/reload, poison loading and core reconstruction all use real bills and materials. See [Puppetry and human puppets](puppetry.html) for the interactive UI, costs and requirements.

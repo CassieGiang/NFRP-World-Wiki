@@ -5,6 +5,11 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 
 New here? Read [Getting started](guides/getting-started.html), check the [recommended mods](guides/recommended-mods.html), learn about [mounts and flying](guides/mounts-and-flying.html), then browse the [technique trees](trees/index.html), the [creatures](creatures.html) and the [plants](plants.html).
 
-**Wiki refreshed 4 December 2026, through u706.** Explore the [Artisan Forge](guides/crafting.html), [clan memberships and bloodlines](guides/bloodlines.html), [stasis seals](guides/seals.html), new clay and wire arts, and the expanded [technique catalog](trees/index.html). See the [update notes](guides/update-notes.html) for u606–u706.
+**Up to date with update 721 (22 December 2026).** New since the last refresh:
+- [Saddilia](guides/crafting.html#saddilia), a rare tree whose nuts raise maximum chakra
+- [Inuzuka pack arts](guides/bloodlines.html#inuzuka-pack-arts) and the [Hyuuga Gentle Fist](guides/bloodlines.html#hyuuga-gentle-fist)
+- [Earth Grudge Fear](guides/bloodlines.html#earth-grudge-fear): heart masks and paired elements
+- [16 more riding techniques](guides/mounts-and-flying.html#bajutsu-riders-saddle-warfare)
+- [Who can build a puppet](guides/puppetry.html#who-can-build-a-design), shown in the designer
 
-**New guide, 10 December:** [Puppetry and human puppets](guides/puppetry.html), including an interactive workshop designer, control-panel example and new artwork. Puppetry is merged into the updated main NFRP World build, with no separate addon required. The main Workshop upload and u706 catalog baseline are identified separately.
+The [technique trees](trees/index.html), items and plants were refreshed too. See the [update notes](guides/update-notes.html) for everything.

@@ -1,14 +1,14 @@
 # Puppetry and human puppets
-Build a puppet, fit its mechanisms, and keep it working through battles. NFRP World includes a workshop designer, control roster and preserved human puppets in the updated main-mod build.
+Build a puppet, fit its mechanisms, and keep it working through battles. NFRP World includes a workshop designer, control roster and preserved human puppets.
 
-@@summary Puppetry is now merged into NFRP World. The updated main-mod build contains the designer, 20 materials, armour-point pools and human preservation; no separate Puppetry Expansion is required. The local merge is not a Steam Workshop publication: Workshop users receive it when that main-mod update is uploaded.
+@@summary Puppetry is part of NFRP World, with no separate add-on. Take Puppeteer, learn B-class Advanced Puppet Construction, then design frames at the Puppet Workshop. The designer shows which of your Puppeteers can build a design and what the others are missing.
 
 ## Getting started
 
 - Take **Puppeteer** in the Ninja build's **Miscellaneous** section. It trades a mastery, like the other miscellaneous professions.
 - Research **puppet making**, build a **Puppet Workshop**, and learn **Puppet Technique**.
 - Normal workshop bills for Crow, Black Ant and Salamander remain available. See [the Puppeteer profession](professions.html#puppeteer).
-- In the updated NFRP World, select the workshop and press **Puppet designer**. Designed frames need **B-class Advanced Puppet Construction**, plus **Crafting 8–20**, depending on construction quality, to work their bills. Advanced Puppet Construction follows Two-Puppet Control.
+- Select the workshop and press **Puppet designer**. Designed frames need **B-class Advanced Puppet Construction**, plus **Crafting 8–20**, depending on construction quality, to work their bills. Advanced Puppet Construction follows Two-Puppet Control.
 - Learn the new progression under **Other → Professions → Advanced Puppetry**. It uses the existing ninja interface, not a second Ninja tab.
 
 Existing puppets remain legacy puppets until deliberately refitted. Merely loading the update does not replace them, heal them or reload them.
@@ -27,9 +27,29 @@ The mockup below follows the five pages of the installed designer. Try a preset,
 | **Frame** | Name the puppet; choose one of nine mechanical archetypes, 20 materials and seven engineering quality grades. Human bodies are selected on the Human puppets page. |
 | **Mechanisms** | Fit weapons, defence mechanisms and utilities up to the displayed capacities. Socket limits and body requirements prevent incompatible builds. |
 | **Human puppets** | Select eligible remains, review their supported learned techniques and choose which signatures to preserve. Excluded techniques are listed separately. |
-| **Build & service** | Save the plan or queue a real bill. Select an existing packed puppet for refitting, service or poison loading; select a recovered core or human wreck for reconstruction. |
+| **Build & service** | See who can build the design, then save the plan or queue a real bill. Select an existing packed puppet for refitting, service or poison loading; select a recovered core or human wreck for reconstruction. |
 
 The side panel shows the current facing, frame/material, control load, weapon sockets, signature count and construction package. The real game adds the donor's head and hair to a preserved human body; the chassis artwork in this mockup is shown separately.
+
+## Who can build a design
+One colonist has to meet **every** requirement:
+
+- **Puppet Technique**
+- **B class** and **Advanced Puppet Construction**
+- **Crafting** switched on in the Work tab
+- enough Crafting skill for the construction quality:
+
+| Quality | Crafting |
+|---|---|
+| Awful, Poor or Normal | 8 |
+| Good | 10 |
+| Excellent | 14 |
+| Masterwork | 18 |
+| Legendary | 20 |
+
+The **Build & service** page lists your Puppeteers: ✓ for those who can build the current design, ✗ with what's missing for the others. You can still queue a design nobody can build yet, and a message warns you. Other bills on the same workshop carry on.
+
+The three base puppets keep their normal workshop bills and don't need Advanced Puppet Construction.
 
 ## Frames and construction
 
@@ -196,7 +216,7 @@ Both limits apply: the number of puppets you can control and the combined contro
 
 A standard Crow preset uses two load; a Trap with a capture chamber uses four; an Armoured puppet with a shield frill also uses four. Five fully equipped human puppets will not fit into an S-class budget.
 
-Deployment costs **3 + control load** chakra. Upkeep per puppet is **0.08 + 0.07 × control load per second of simulation**. Beyond reach, a visible warning gives two seconds to correct the position before the puppet folds. Losing the controller, changing maps, incapacitation or exhausted chakra also triggers safe folding. **Recall** walks back before sealing; **Seal** folds immediately. Failed placement keeps the item in recovery storage for later safe placement.
+Deployment costs **3 + control load** chakra. Upkeep per puppet is **0.08 + 0.07 × control load per second of simulation**. Beyond reach, a visible warning gives two seconds to correct the position before the puppet folds. The puppet drops where it stood, so go and pick it up. Losing the controller, changing maps, incapacitation or exhausted chakra also triggers safe folding. **Recall** walks back before sealing, and the puppet returns to its earlier order the next time you deploy it; **Seal** folds immediately. Failed placement keeps the item in recovery storage for later safe placement.
 
 These are the initial system's balance values, not a claim that dedicated human-puppetry rules were recovered from the archive.
 
@@ -229,8 +249,9 @@ If the human body breaks while the core survives, recover its unique core and re
 
 @@mock puppetry-art
 
-- **No Puppet designer button?** Check that your NFRP World build includes the puppetry merge and that you selected a player-owned Puppet Workshop. There is no separate addon to enable.
-- **Bill waiting?** Check materials, access, Crafting 8 and the Puppeteer's required training/class. Human preservation additionally needs Medicine 12 and a still-eligible donor.
+- **No Puppet designer button?** Check that NFRP World is up to date and that you selected a Puppet Workshop your colony owns. There is no separate add-on to enable.
+- **Puppet runs straight back into your pack?** An older version kept the Recall order on the packed puppet. Update the mod and deploy it again: the old order clears itself.
+- **Bill waiting?** Open **Build & service** to see who can take it, or right-click the workshop with a colonist selected to see the reason. Check materials and access too. Human preservation additionally needs Medicine 12 and a still-eligible donor.
 - **Cannot deploy?** Check chakra, both control limits, controller availability and human-preservation training.
 - **No attack?** Check the fitted module, its condition, ammunition/charges, range and cooldown. A human signature also needs an intact core and controller chakra.
 - **Need more poison?** Use the dedicated reagent-loading bill. Ordinary service and sealing do not refill the poison reservoir.

@@ -1,7 +1,7 @@
 # Ninja research
-The stronger tools of NFRP World are researched: 19 projects in four tiers on World of Naruto's ninja research tab, next to World of Naruto's own projects.
+The stronger tools of NFRP World are researched: 20 projects in four tiers on World of Naruto's ninja research tab, next to World of Naruto's own projects.
 
-@@summary 19 projects in four tiers on World of Naruto's ninja research tab. Starter gear, D-rank seals, the scribe desk and training rooms need no research; the costs can be changed or skipped in the settings.
+@@summary 20 projects in four tiers on World of Naruto's ninja research tab. Starter gear, D-rank seals, the scribe desk and training rooms need no research; the costs can be changed or skipped in the settings.
 
 ## Where to find it
 - Open **Research** and pick World of Naruto's ninja tab. NFRP World's projects sit to the right of World of Naruto's own.
@@ -30,6 +30,7 @@ Weapons and furniture that already needed base-game research (smithing, long bla
 - **Sealing arts** (1,500, after scribe arts): all B-rank seals and the ritual seals.
 - **Chakra studies** (1,500, after scribe arts and ninja alchemy): chakra potion, blood-increasing pill, soldier pill, agility boost and the chakra-sealing collar. Most of tier 3 needs it.
 - **Advanced alchemy** (1,200, after ninja alchemy): bombs, grenades and poisons.
+- **Grassland botany** (1,800, after ninja alchemy): finding, preparing and planting [Saddilia](crafting.html#saddilia).
 - **Locks and restraints** (900, after smithing): locks, cuffs, collars and the lock-breaking and security kits.
 - **Ninja gadgets** (1,200, after traps and alarms and World of Naruto's ninja tools): field radio, sensors, seeker mine, grapnel gun, lenses, spyglass, gas mask, weapon sights and grips.
 - **Chakra metallurgy** (1,500, after smithing and chakra studies): fire- and frost-forged steel, stormium, darksteel, cold iron, alchemical silver, venator's alloy and glassteel.

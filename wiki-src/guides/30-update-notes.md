@@ -3,6 +3,28 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 707–721: Saddilia, pack arts, Gentle Fist, riding and heart masks
+
+### New
+- **Saddilia:** research Grassland botany, find the tree in summer or autumn, and eat its prepared nuts for more maximum chakra. See [Saddilia](crafting.html#saddilia).
+- **Inuzuka:** 64 new techniques, including Canine Companion, Wolf Style and six Four Legs stances. See [Inuzuka pack arts](bloodlines.html#inuzuka-pack-arts).
+- **Hyuuga Gentle Fist:** 32 Palms, Vacuum Wall Palm, Twin Lion Fists and its 64 Palms finisher. See [Gentle Fist](bloodlines.html#hyuuga-gentle-fist).
+- **Earth Grudge Fear:** 34 new wire techniques, separated masks that fight beside you, and eight paired-element techniques. See [Earth Grudge Fear](bloodlines.html#earth-grudge-fear).
+- **Riding:** 16 new techniques, 55 in total. Phoenix and giant bumblebee steeds can fly, and young and elder Fabled mounts have their own standing artwork. See [Mounts and flying](mounts-and-flying.html#mounted-passives).
+- **[Wayfarer's ration](crafting.html#wayfarer-s-ration):** light travel food that doesn't rot.
+
+### Changed
+- **Training Points decide the levels** of a ninja's main classes. Other mods can no longer raise them directly, which had made some ninja jump back and forth between two levels.
+- **Fighting from the Saddle** adds 3 melee hit and 2 dodge, and **Mounted Archery** adds 3 shooting accuracy.
+- The **Puppet designer** lists which Puppeteers can build a design and what the others are missing.
+
+### Fixed
+- A recalled puppet ran straight back into the pack the next time it was deployed. Puppets already stuck this way recover on their next deploy.
+- A colonist who couldn't take a designed-puppet bill gave no reason, and the bill could hold up others on the same workshop.
+- Errors when naming deities for ideologies that use NFRP World's memes.
+- Errors from Biotech generating Nightcall addiction genes with missing icons.
+- A Hyuuga generation check that could fail while the player's faction wasn't available.
+
 ## 17 December 2026 — Tactical Sight guide
 
 - The [Tactical Sight guide](tactical-sight.html) covers the optional add-on, its three display modes and how to sneak past guards or follow a scent trail.
