@@ -27,24 +27,63 @@ Yuki and Senju retain their inherited head starts and their own Clan trees. Senj
 
 See the [Kedōin technique tree](../trees/nf-clankedoin.html) for ranks, icons and base costs.
 
-### Body shaping and movement
-- **Warped Visage** changes hair and skin, restores the saved appearance and selects the form used by **Flesh Architect**. Compact moves and dodges faster with lighter strikes. Normal keeps the pawn's build and improves melee damage. Hulking gives heavier strikes and blunt resistance at the cost of speed.
-- **Shift of Organs** redirects the next hit aimed at an internal part to an outer part. The protection expires after one redirect or half an in-game hour.
-- **External Shift** moves one or two clear tiles in a straight line. **Formless Flexion** gives +0.9 move speed and improves melee dodge while active. **Gecko Grip** crosses one constructed wall to a clear tile directly beyond it.
-- **Flesh Fabric** changes the displayed colors of worn clothing. **Cowl of Kedōin** gives worn headgear a hood appearance. **Autolytic Control** restores the default look and ends active forms. The equipped items and their stats stay in place.
+### Born without a face
+A Kedōin is born with no eyes, ears, nose or mouth. Starting Kedōin and babies are blind and deaf, can't speak, and eat slowly through the skin. They grow a face step by step, all at C rank:
+
+1. **Mass Alteration** opens the way, and lets Warped Visage change the build.
+2. **Growth of Maw** gives a mouth and a normal eating speed.
+3. **Growth of Ear** gives hearing.
+4. **Growth of Nose** gives lungs and a full voice.
+5. **Growth of Eyes** gives sight.
+
+A new ninja has enough Training Points for all five. Used later, each Growth restores a lost organ of its kind. Kedōin you meet in the world already have a face, and so do Kedōin from saves made before update 729.
+
+### Looks
+- **Warped Visage** opens a menu for hair and hair colour. **Growth of Skin** adds skin colours, marks and tattoos (the marks need Ideology), and **Mass Alteration** adds the build. "Restore your default self" undoes everything, including stolen looks and grown shapes.
+- **Flesh Architect** grows wings for show, or takes the shape of any animal between 23 and 227 kg. Enemies ignore an animal until it comes within four tiles or attacks. It gives no strength, speed or flight, and lasts until switched off.
+- **Essence Theft** takes the face, hair and build of somebody within three tiles, or of a body up to 1 year old (B class 5, A class 10, S class 50). It remembers the last 30 looks: target yourself to wear one again.
+- **Flesh Fabric** grows a shirt, trousers, robe, coat, hood or plate armor in any colour. The clothes give no protection or warmth and turn to dust after four hours, two more for every class above D.
+- **Cowl of Kedōin** covers a trap, a one-tile turret or a friend for as long as Flesh Fabric lasts. Enemies don't know about a covered trap, and notice a covered turret or person only within seven tiles or once they attack. A hit of 22 damage tears it.
+
+### Hiding and lying
+| Technique | Enemies notice the user | Lasts |
+|---|---|---|
+| **Damage Deceit** (D) | within 5 tiles; ends at the first attack | half a minute |
+| **Aromatic Mislead** (B) | animals only from right beside them, and nothing hunts them | half a day |
+| **Hush** (A) | within 12 tiles | a minute, three times a day |
+| **Textured Camouflage** (A) | within 7 tiles; the Byakugan and chakra sensors see through it | six hours |
+| **Null Form** (S) | not at all: invisible, scentless, chakra hidden | 36 to 60 seconds, three times a day |
+
+- An attack shows the user for five seconds. Any technique from outside the clan ends Null Form.
+- **Deceptive Nature** disguises the user's chakra for one hour at C or four hours at B.
+- **Body of Lies** helps with negotiation, arrests and trade prices. **False Intentions** makes animals easier to tame and stops them turning on the user when hurt. **Thermal Override** widens the comfortable temperature by 17 °C both ways. All three stay on until switched off, but an A or S technique from another tree breaks them.
+- **Cardiac Control** plays dead: lie still and no enemy bothers with you, for up to six minutes, about 8 in-game hours (half that with enemies near). If the user's heart is ever destroyed, the vessels keep the blood moving for as long. Playing dead and this rescue share one use a day.
+
+### Body and movement
+- **Shift of Organs** redirects the next hit aimed at an internal part to an outer part. The protection ends after one redirect or half an in-game hour.
+- **Shift of Organs (External)** moves eyes, ears, mouth, hands and feet out of the way: for an in-game hour, the next three hits on them land on the body instead.
+- **Formless Flexion** gives +0.9 move speed and improves melee dodge while active.
+- **Malleable Morphing** softens the bones for a minute, six times a day: blunt hits land about a quarter weaker and any closed door lets the user through, but their own blows are 15% weaker.
+- **Gecko Grip** climbs straight over walls or rock up to two tiles thick, with at most three times the user's own weight in gear.
+- **Double Breath** protects from toxic air, tox gas and rot gas for up to six minutes, about 8 in-game hours (half that with enemies near).
+- **Autolytic Control** dissolves an arm, leg, hand or foot into the body and grows it back later exactly as it was, wounds included. While it is gone its wounds don't bleed. It can't bring back a limb that was cut off, and won't take one with a prosthetic.
 
 ### Maw techniques and homunculi
-- **Legion of Maw** bites one hostile pawn in reach and line of sight. Its C, B and A ranks reach 1.9, 2.9 and 3.9 tiles. Higher ranks can stagger, and Flesh Architect adds 4 bite damage.
-- **Maw Savagery** adds 1.5 tiles of reach and raises the chakra cost by 25%. **Enduring Bites** keeps your windup through a hit that deals up to 8 damage. **Mastery of Maws** halves the windup.
-- **Craft Lesser Homunculi** summons up to two draftable scouts and haulers per creator for six in-game hours each. **Craft Greater Homunculi** summons one draftable combat guardian for four hours. Dismissing a homunculus drops what it carries.
-- **Mirror Function** lets drafted homunculi echo known Kedōin arts. C adds Legion of Maw at reduced damage, B adds Shift of Organs, A adds Formless Flexion and a stronger Maw, and S raises the Maw echo to A rank if the creator knows it. The echoes share a cooldown on each homunculus.
-- **Sentient Limbs** gives a 25% chance for an arm, leg, hand or foot severed by a hostile pawn to become a Lesser Homunculus for one in-game hour. This uses one of the two Lesser slots and can happen even if the hit downs the creator.
+- **Legion of Maw** grows two maws each time it is learned, up to twelve. Every maw bites once: first the target, then other enemies in reach. What is left over goes to the target again at half force, three bites at most on one body. It needs Growth of Maw and Shift of Organs (External).
+- **Malefic Maws** adds 2 damage and a short stun to every bite. **Fiendish Maws** raises the bite from 16 to 18, 22, 32 or 45 damage at C, B, A and S, with more armour penetration.
+- **Maw Savagery** adds 0.5, 1 or 1.5 tiles of reach at D, C and B. It raises the chakra cost by 25%, and every maw counts as two, so there are half as many bites.
+- **Enduring Bites** keeps the windup through hits of up to 16, 22, 32 or 45 damage at C, B, A and S.
+- **Mastery of Maws** halves the windup. Once every six seconds it also has a 40% chance to catch a blow, a blade or an arrow, as strong as Enduring Bites can hold (10 damage without it). Techniques and explosions can't be caught.
+- **Craft Lesser Homunculi** summons draftable scouts and haulers for six in-game hours: three at once, and two more every time it is learned again. **Craft Greater Homunculi** summons draftable guardians for four hours: three at once, and one more for every relearn. Dismissing a homunculus drops what it carries.
+- **Mirror Function** lets drafted homunculi echo known Kedōin arts: Legion of Maw at C, Shift of Organs at B and Formless Flexion at A. Its rank also limits how strong the echoed bite can be. The echoes share a cooldown on each homunculus.
+- **Sentient Limbs** gives an arm, leg, hand or foot severed by an enemy a 50% chance to become a Lesser Homunculus for one in-game hour, 10% more for every class above C (80% at most). It counts towards the Lesser limit and can happen even if the hit downs the creator.
 
 ### Recovery and storage
 - **Organ Reattachment** can restore a limb lost within the last in-game hour. If it became a homunculus, bring that summon within three tiles and into sight. Reattachment consumes the summon, and the limb takes another hour to regain full function.
 - **Re-mortality Protocol** regrows the largest eligible missing body part in two in-game hours, including older losses. It excludes the head and heart and adds one year of biological age on success.
 - **Hyperactive Immunity** purges poison and toxins at C. B adds one hour of toxic resistance, A also reduces immunizable sickness, and S strengthens both the protection and the purge. Existing A-rank mastery carries forward.
-- **Throat Pocket** and **Stomach Pocket** each hold one nearby stack, with limits of 0.5 kg and 5 kg respectively. **Corpse Conceal** holds one fresh corpse for an hour. **Organ Host** holds one harvested natural organ for six hours. Target the object to store it, then target yourself to release it. The techniques reject quest-tagged items and bodies.
+- **Throat Pocket** and **Stomach Pocket** each hold one nearby stack, with limits of 0.5 kg and 5 kg respectively. **Organ Host** keeps harvested natural organs alive for a quadrum: one in D class and one more for every class above. Target the object to store it, then target yourself to release it. Quest items are refused.
+- **Corpse Conceal** absorbs a fresh corpse for good. Only the clothes are left, and the user is well fed. It takes 18 seconds for one body; every class above B is 6 seconds faster and takes one body more. Quest corpses are refused.
 
 ## Inuzuka pack arts
 The [Inuzuka tree](../trees/nf-claninuzuka.html) now has 78 techniques. Most of the newer ones are passives that depend on a bonded dog.

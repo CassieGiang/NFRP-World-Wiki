@@ -3,6 +3,24 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 726–732: the Kedōin, complete
+
+### New
+- **Kedōin are born without a face** and grow eyes, ears, nose and mouth with techniques. Existing saves keep their faces. See [Born without a face](bloodlines.html#born-without-a-face).
+- **19 Kedōin techniques**, 46 in total, among them Null Form, Hush, Cardiac Control, Malleable Morphing and Fiendish Maws. See [Hiding and lying](bloodlines.html#hiding-and-lying).
+
+### Changed
+- **Legion of Maw** grows up to twelve maws and bites several enemies at once. **Mastery of Maws** can catch a blow. See [Maw techniques](bloodlines.html#maw-techniques-and-homunculi).
+- **Flesh Architect** only changes looks: wings or an animal's shape, no combat bonus. An active combat form ends when an old save loads.
+- **Shift of Organs (External)** protects eyes, hands and feet instead of dashing. **Autolytic Control** absorbs and regrows a limb; the way back to your own looks is in Warped Visage.
+- **Essence Theft, Flesh Fabric, Cowl of Kedōin, Corpse Conceal, Organ Host, Gecko Grip, Textured Camouflage and Sentient Limbs** follow the archive more closely.
+- An old Legion of Maw at B or A also gives Malefic Maws, and at A Fiendish Maws up to A.
+
+### Fixed
+- Kedōin Organ Reattachment and Sentient Limbs, and the Karinui stuffing adjustment, worked once and then never again.
+- Clones no longer join or form caravans, and no longer leave an empty caravan behind. Empty caravans in a save are removed when it loads.
+- Ninja who start with a sealed tailed beast but none of its techniques get them back when the game starts or loads.
+
 ## Updates 722–724: puppets in battle
 
 ### New
