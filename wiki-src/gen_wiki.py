@@ -280,7 +280,7 @@ GUIDE_GROUPS = [
     ('Village and crafting', 'Building your hidden village.', ['crafting', 'seals', 'gear', 'professions', 'puppetry', 'ninja-research', 'rituals', 'ideology', 'stronghold-rooms']),
     ('More', '', ['for-modders', 'update-notes']),
 ]
-GUIDE_NEW = {'bloodlines', 'mounts-and-flying', 'tactical-sight', 'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
+GUIDE_NEW = {'stances-and-squads', 'bloodlines', 'mounts-and-flying', 'tactical-sight', 'puppetry', 'custom-mangekyou', 'impact-l-stats', 'saves-and-armour-points', 'the-academy', 'training-points', 'tree-scrolls'}
 REFERENCE = [('trees/index.html', 'Technique trees'), ('items.html', 'Items and gear'), ('seals.html', 'Seals'), ('creatures.html', 'Creatures'),
              ('plants.html', 'Plants'), ('factions.html', 'Factions')]
 def _guide_titles():
@@ -805,6 +805,11 @@ index.extend([
     ['Inuzuka scent tracking and Strong Nose', 'Guide', 'guides/tactical-sight.html#tracking-by-scent', 'Tactical Sight add-on'],
     ['Fog of war and vision cones', 'Guide', 'guides/tactical-sight.html#display-and-performance', 'Tactical Sight add-on'],
     ['Saddilia nuts', 'Guide', 'guides/crafting.html#saddilia', 'Permanent and temporary chakra from a rare tree'],
+    ['Casting in a fight', 'Guide', 'guides/stances-and-squads.html#casting-in-a-fight', 'Ninja on a stance use techniques while attacking'],
+    ['Auto combat', 'Guide', 'guides/stances-and-squads.html#auto-combat', 'Drafted ninja fight by themselves'],
+    ['Graft bloodline', 'Guide', 'guides/bloodlines.html#taking-a-bloodline', 'Extracting and grafting bloodlines'],
+    ['Shadow clone experience', 'Guide', 'guides/rare-arts-and-legendary-blades.html#what-a-shadow-clone-learns', 'What a clone learns goes to its maker'],
+    ['Food pills', 'Guide', 'guides/crafting.html#food-pills-dango-and-onigiri', 'Travel food that tastes of nothing'],
     ['Wayfarer\'s ration', 'Guide', 'guides/crafting.html#wayfarer-s-ration', 'Light travel food that keeps without a freezer'],
     ['Earth Grudge Fear and heart masks', 'Guide', 'guides/bloodlines.html#earth-grudge-fear', 'Ritual of Wires, stolen hearts and mask pairs'],
     ['Inuzuka pack arts', 'Guide', 'guides/bloodlines.html#inuzuka-pack-arts', 'Canine companions, wolf forms and Four Legs stances'],

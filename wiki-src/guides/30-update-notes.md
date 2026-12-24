@@ -3,6 +3,24 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 736 and 739: ninja who fight by themselves
+
+### New
+- **Casting in a fight:** ninja on a stance use techniques while they attack or walk up to an enemy, then go on with the attack you ordered. See [Casting in a fight](stances-and-squads.html#casting-in-a-fight).
+- **Auto combat:** every drafted ninja fights by itself, also on the Default stance. Off by default. See [Auto combat](stances-and-squads.html#auto-combat).
+- **Jinchūriki** put on their chakra cloak when outnumbered or badly hurt, ninja who know a dispel free friends from genjutsu, and 12 more genjutsu are chosen by themselves.
+- **Shadow clones** pass the skill experience they earned to the ninja who made them. See [What a shadow clone learns](rare-arts-and-legendary-blades.html#what-a-shadow-clone-learns).
+
+### Changed
+- Ninja on a stance leave sleeping mechanoids and unseen enemies alone, watch out for friends and your walls, and never use the Eight Gates or forbidden techniques by themselves.
+- **Food pills** are travel food now: ten take 120 rice instead of 10, sell for 20 silver each instead of 54, and taste of nothing. **Dango** and **onigiri** take as much rice as they are worth. See [Food pills, dango and onigiri](crafting.html#food-pills-dango-and-onigiri).
+
+### Fixed
+- **Graft bloodline** and **Extract bloodline tissue** never appeared in the list of operations, and extracting from a corpse never gave a sample. See [Taking a bloodline](bloodlines.html#taking-a-bloodline).
+- Iron cuffs, magnacuffs, security collars, chakra collars and body corsets can be taken off again.
+- A ninja could stand still and stop using techniques by itself until it got a new order. This could happen to enemy ninja as well.
+- Clones no longer ask for a Ninja build, and earn no Training Points, fame, nicknames or class levels.
+
 ## Updates 726–731: the Kedōin, complete
 
 ### New

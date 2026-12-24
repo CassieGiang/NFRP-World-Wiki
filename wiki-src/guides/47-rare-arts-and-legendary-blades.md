@@ -18,6 +18,12 @@ The most famous techniques and swords can't be bought, crafted or inherited: the
 
 After the scroll, the rest of the art is learned with [Training Points](training-points.html), as usual. Without the scroll, points can't buy it, and nothing else teaches it: no gene, no random technique scroll, no master, no scribe (a rare art can't be written down). The scroll is used up after reading.
 
+## What a shadow clone learns
+When a shadow clone fades or is struck down, the **skill experience** it earned goes to the ninja who made it, with a short message that says how much. So a clone that cooks or builds for you is training as well.
+
+- Clones of any kind have no [Ninja build](builds.html) and earn no Training Points, fame, nicknames or class levels.
+- The element shadow clones only live for 40 seconds and don't pass anything on.
+
 ## Where the scrolls come from
 - **Landmarks:** scroll caches (40%), sealed temples (30%) and clan laboratories (20%) may hold one.
 - **Missions:** an S-rank mission's bonus (15%) or an A-rank one (5%).

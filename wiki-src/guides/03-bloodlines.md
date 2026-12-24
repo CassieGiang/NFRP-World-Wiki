@@ -120,8 +120,11 @@ Four more palm techniques in the [Hyuuga tree](../trees/nf-clanhyuuga.html). All
 - Start Twin Lion Fists before the S-rank finisher and its last strike hits harder and throws the enemy back.
 
 ## Taking a bloodline
+The operations are under **Health › Operations** of the patient, once **Bloodline science** is researched. They use 2 medicine each, and grafting also uses up a sample.
+
 - Only a **Medical Specialist** with medical arts at **B rank or higher** and Medicine 8 can do it.
-- **Extract bloodline tissue** from a living clan prisoner (painful, a 15% chance of death, and the colony won't like it), or from a fresh clan corpse at the butcher table.
+- Only a **bloodline** can be taken, something a person is born with, like Airontoku, Hozuki or the Sharingan. A clan that people join, like Nara or Aburame, isn't in the blood.
+- **Extract bloodline tissue** from someone living who carries a bloodline (painful, a 15% chance of death, and the colony won't like it), or from their fresh corpse at the butcher table. The corpse is used up.
 - **Take bloodline eye**: for eye bloodlines (Sharingan, Byakugan, Ryuugan and others), remove the eye itself. The eye is lost for good, but the sample is rejected much less.
 - Success: B 40%, A 60%, S 80%, adjusted by Medicine skill. Samples rot after 4 days unless kept cold.
 - **Graft bloodline**: gives the eligible bloodline gene and its tree, capped at **B rank** (A rank when an S-rank Medical Specialist grafts living tissue).

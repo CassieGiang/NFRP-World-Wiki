@@ -5,7 +5,9 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 
 New here? Read [Getting started](guides/getting-started.html), check the [recommended mods](guides/recommended-mods.html), learn about [mounts and flying](guides/mounts-and-flying.html), then browse the [technique trees](trees/index.html), the [creatures](creatures.html) and the [plants](plants.html).
 
-**Up to date with update 731 (22 December 2026).** New in the latest updates:
+**Up to date with update 739 (24 December 2026).** New in the latest updates:
+- [Ninja cast while they fight](guides/stances-and-squads.html#casting-in-a-fight), and with [Auto combat](guides/stances-and-squads.html#auto-combat) they fight by themselves
+- [Bloodline grafting](guides/bloodlines.html#taking-a-bloodline) works, and [shadow clones](guides/rare-arts-and-legendary-blades.html#what-a-shadow-clone-learns) pass on what they learn
 - [The Kedōin, complete](guides/bloodlines.html#ked-in-in-rimworld): born without a face, 46 techniques, up to twelve maws
 - [Puppets on draft](guides/puppetry.html#puppets-on-draft): draft the Puppeteer and the puppets come out ready to fight
 - [Thread range](guides/puppetry.html#thread-range), shown as a circle, with puppets that keep up

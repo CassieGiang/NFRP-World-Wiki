@@ -41,7 +41,7 @@ Worn gadgets add a button: **grapnel gun** (pull yourself 22 cells), **line laun
 
 ## Field medicine, restraints and locks
 - **Field cauterizer**, **pressure seal bandage**, **field splint**, **anti-shock blanket**: used on anyone nearby.
-- **Restraints** (rope, iron cuffs, magnacuffs, security collar, binding corset, **chakra-sealing collar**): used on a prisoner, slave or downed enemy. They can't join prison breaks; the collar also blocks techniques. Take them off with the matching operation.
+- **Restraints** (rope, iron cuffs, magnacuffs, security collar, binding corset, **chakra-sealing collar**): used on a prisoner, slave or downed enemy. They can't join prison breaks; the collar also blocks techniques. Cuffs, collars and the corset come off with the matching operation under **Health › Operations**; rope loosens by itself after three days.
 - **Locks** fitted to your doors multiply their hit points (padlock ×1.3 up to vault lock ×3). The **lock-breaking kit** weakens a sealed casket's wards and disarms its poison; the **security kit** takes enemy traps apart.
 
 ## Containers and books

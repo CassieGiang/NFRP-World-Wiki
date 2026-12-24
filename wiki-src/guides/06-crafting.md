@@ -66,6 +66,13 @@ Light travel food that doesn't rot. It still wears away slowly if left outside.
 - Research **Pemmican**, then have a cook with **Cooking 6** make them at a stove from 25 rice or corn and 5 berries. A second bill makes four at once.
 - It satisfies hunger only. It doesn't restore chakra or push back fatigue.
 
+## Food pills, dango and onigiri
+All three are cooked at a stove or a campfire.
+
+- **Food pills** are travel food: one pill is a whole meal (0.9 nutrition), weighs almost nothing and keeps for 120 days. Ten take 6 nutrition of raw food, for example 120 rice, and **Cooking 4**. They taste of nothing: **−3 mood for a day**, except for an Ascetic. Colonists only take them when there is no real meal around.
+- **Dango** are a treat that lifts recreation. Four take 7 rice.
+- **Onigiri** are a small meal. Two take 13 rice.
+
 ## Artisan Forge (Kajiba)
 Design an item before crafting it at the **Artisan Forge**. Choose its material and quality, then add quality-based benefits and enchantment seals. Higher grades demand more crafting skill, more work and more silver. The design window shows the requirements before committing to the job.
 
