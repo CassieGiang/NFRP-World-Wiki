@@ -3,6 +3,20 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 751–754: techniques hit their target
+
+### Changed
+- **Enemy ninja are more dangerous.** Many techniques they picked never went off. Now they do, so expect harder raids.
+- **Auto combat** has no limit of 60 cells any more. Ninja go after attackers at your base or at a colonist wherever they are, and leave distant enemies alone who flee, besiege or gather. See [Auto combat](stances-and-squads.html#auto-combat).
+- **Vanguard** walks on between techniques until it stands next to the enemy.
+- **Genjutsu does nothing to puppets**, and they can't be put to sleep. See [Puppets and genjutsu](puppetry.html#puppets-and-genjutsu).
+- **Vampire Mud Dome** closes properly. Walls and rock are part of the ring, and the mud goes round doors, sandbags and furniture without damaging them. Whoever stands on the edge ends up inside, the user outside. A very long row of sandbags or furniture can still leave a way out at its far end.
+
+### Fixed
+- **Ninja stood still in a fight:** many techniques that ninja picked by themselves were aimed at the wrong place, so the wind-up played and nothing came of it. This happened on a stance, under Auto combat and to enemy ninja.
+- A ninja whose technique comes to nothing does something else for five seconds instead of starting it again.
+- **Bringer of Cthulhu:** a body of wires ignored wounds and other harmful effects of many techniques. Now it only ignores genjutsu.
+
 ## Updates 736 and 739: ninja who fight by themselves
 
 ### New

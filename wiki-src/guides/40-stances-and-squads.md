@@ -39,11 +39,23 @@ A drafted ninja on a stance uses techniques by itself: while it stands and waits
 
 They also avoid wide techniques close to your own walls.
 
+If a technique comes to nothing, for example because the target walked out of sight, the ninja does something else for five seconds. **Vanguard** walks on for a moment after each technique, until it stands next to the enemy.
+
 ## Auto combat
-Draft everybody and watch: with **Auto combat** on, every drafted ninja fights with techniques, also those on the Default stance, and goes after enemies up to 60 cells away. It is **off by default**. Turn it on in the menu of the **Stance** button or in the mod settings.
+Draft everybody and watch: with **Auto combat** on, every drafted ninja fights with techniques, also those on the Default stance, and goes after enemies by itself. It is **off by default**. Turn it on in the menu of the **Stance** button or in the mod settings.
 
 - Default and Vanguard close in, or take range if they carry a gun or a bow. Barrage and Sealer go as far as their range. Support and Assassin stay with the others.
 - A ninja below 35% health, or one who knows no attack, stays where it is.
+
+**Which enemies they go after:**
+
+| Distance | Who |
+|---|---|
+| up to 30 cells | any awake enemy |
+| 30 to 60 cells | only enemies who are attacking |
+| more than 60 cells | only attackers at your home area (within 12 cells) or near another colonist (within 20 cells) |
+
+Enemies who flee, besiege you or are still gathering don't count as attacking, so nobody runs across the map after them.
 
 ## Priority target
 Right-click an enemy with your pawns selected and choose **Mark … as priority**, or select the enemy and press **Mark as priority**. A red ring marks it. Stances aim at it and any drafted pawn whose weapon reaches it fires at it. It clears when the enemy goes down.

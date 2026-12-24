@@ -241,6 +241,9 @@ Select the Puppeteer or a deployed puppet to see the range as a **circle**. It i
 - It still falls if it is stuck, stunned or downed for two seconds out of range, after 15 seconds out of range, or when the Puppeteer is suddenly more than twice the range away. Pick it up where it fell.
 - Base puppets follow the same rules within 12 cells.
 
+### Puppets and genjutsu
+A puppet has no mind to deceive. Genjutsu does nothing to it, and it can't be put to sleep. Only a caster who knows **Infuse Truth** reaches a puppet with genjutsu. Wounds and shadow techniques work as on anybody else.
+
 ### Limits
 
 Both limits apply: the number of puppets you can control and the combined control load. The original techniques allow one, two and three puppets. **Gotai Sōsa (Five-Puppet Control)** raises the unit limit to five only at S class; it does not remove the load limit.
