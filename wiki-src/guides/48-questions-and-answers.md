@@ -19,7 +19,7 @@ Short answers to the questions players ask most, with links to the full guide.
 - **Can a ninja learn a second element?** Through a gene (born with it, or two clans), or from chakra paper: very rarely (one roll per 15 days), and once for every jōnin. A ninja with wind and water can lean to Ice, earth and water to Wood, wind and earth to Sand. Nature training makes it theirs.
 - **Can I learn another clan's techniques?** Only by carrying the bloodline: born into it, or grafted on by a Medical Specialist (capped at B rank). See [Clans and bloodlines](bloodlines.html).
 - **How do I rank up?** With Training Points and time at rank: genin at 200 TP by the academy exam, chūnin at C class by the rank exam, jōnin through the Kage's trial mission. The village leader is always the Kage. See [Ranks](ranks.html).
-- **How do I break a genjutsu?** Kai (World of Naruto's technique) tries every two seconds, an ally with Kai can break it for you, and a hard hit can snap the victim out. See [Genjutsu schools](genjutsu-schools.html).
+- **How do I break a genjutsu?** Kai tries every two seconds against every genjutsu, an ally with Kai can break it for you, and a hard hit can snap the victim out. See [Genjutsu schools](genjutsu-schools.html).
 
 ## Rare arts and gear
 - **How do I get the Rasengan, Chidori, Hiraishin, Edo Tensei, Shadow Clone or a summoning contract?** Only from a very rare forbidden scroll: landmarks, S- and A-rank mission bonuses, Bingo Book targets and the village archive request. About one or two a game-year. See [Rare arts and legendary blades](rare-arts-and-legendary-blades.html).

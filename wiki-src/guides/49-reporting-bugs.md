@@ -20,6 +20,9 @@ How to send a bug report with your log, so it can be found and fixed.
 - Pick your RimWorld version and how big your mod list is. Bugs that also happen with only the required mods are the quickest to fix.
 - **Your log is public there.** It shows your Windows user name in file paths and lists your mods. If you'd rather not share that, remove the user name with a text editor first, or ask in the Workshop comments for another way.
 
+## 4. Add the log report
+The mod writes a short report of its own errors and warnings: **NFRP_LogReport.txt**. It is in the **RimWorld by Ludeon Studios** folder, next to your saves. Attach it to the bug report too. With development mode on, **Log report: write and open** shows it in the game.
+
 ## What makes a good report
 - **One bug per report.** Two bugs in one report get mixed up.
 - **Name the technique, item or event** exactly as the game shows it, e.g. "Katon: Gōkakyū no Jutsu (Fire Release: Great Fireball)".

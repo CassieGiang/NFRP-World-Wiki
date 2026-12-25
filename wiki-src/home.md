@@ -5,7 +5,10 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 
 New here? Read [Getting started](guides/getting-started.html), check the [recommended mods](guides/recommended-mods.html), learn about [mounts and flying](guides/mounts-and-flying.html), then browse the [technique trees](trees/index.html), the [creatures](creatures.html) and the [plants](plants.html).
 
-**Up to date with update 756 (24 December 2026).** New in the latest updates:
+**Up to date with update 768 (25 December 2026).** New in the latest updates:
+- [A better Jutsu window](guides/windows.html#jutsu-window) with search and folding
+- [Boosts before the fight](guides/stances-and-squads.html#boosts-before-the-fight), and [Kai](guides/genjutsu-schools.html#kai) by itself against every genjutsu
+- [Ninja know what their rank gives them](guides/training-points.html#npc-ninja), no longer nearly every technique
 - [Fairer ninja raids](guides/factions.html#ninja-raids): fewer ninja, strong ones only in bigger raids, and a setting for raid strength
 - [Techniques hit their target](guides/update-notes.html), so enemy ninja are more dangerous, and [genjutsu does nothing to puppets](guides/puppetry.html#puppets-and-genjutsu)
 - [Ninja cast while they fight](guides/stances-and-squads.html#casting-in-a-fight), and with [Auto combat](guides/stances-and-squads.html#auto-combat) they fight by themselves

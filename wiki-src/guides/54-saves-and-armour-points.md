@@ -45,7 +45,7 @@ NFRP's "anime defence": the ability to take outrageous blows and keep fighting. 
 | Taijutsu Master | 50 | 100 | +10 | 250 (soaks 675) |
 
 - **Rest:** as in the handbook's Rest and Recovery, an **extended rest** (6 hours asleep or meditating, once in 12 hours) brings them all back, and every **hour without being hit** brings back as many as Indomitable Fortitude, or the Fortitude save if that is higher (at least 1).
-- Enemy ninja have them too, so raids with ninja take longer to wear down.
+- Enemy ninja have them too, by the class of their [rank](training-points.html#npc-ninja), so raids with ninja take longer to wear down.
 
 ## Settings
 **Saves and armour points (NFRP)** in Mod settings → Village life → Progression turns both off.

@@ -16,7 +16,15 @@ The guides explain the NFRP World windows with interactive mockups and in-game p
 - **Appoint ANBU** (on a Kage): give a ninja an ANBU division title. See [professions](professions.html#anbu).
 - **Tree scrolls:** read a scroll from its inspect window. See [tree scrolls](tree-scrolls.html).
 - **Combo and jutsu chain:** the break combo order and the jutsu chain. See [jutsu chains and solo combos](jutsu-chains-and-solo-combos.html).
+- **Jutsu:** every technique the ninja knows. See [Jutsu window](#jutsu-window).
 - **Kit:** pick or edit a tool kit, and the sidearm. See [ninja tool kit](ninja-tool-kit.html).
+
+## Jutsu window
+The **Jutsu** button of a selected ninja opens its techniques in five tabs: Ninjutsu, Taijutsu, Genjutsu, Clan and Other. A tab with nothing in it yet is dimmed.
+
+- **Search** finds techniques in all tabs by Japanese or English name, tree or heading. You don't need the marks: "gokakyu" finds Gōkakyū.
+- **Fold a heading** like Fire or Water with a click, or use **Collapse all** and **Expand all**. Each ninja remembers its own.
+- **Pin** a technique to keep its button on the bottom bar when the buttons are minimised.
 
 ## From letters and buildings
 - **Puppet designer** at a player-owned Puppet Workshop, in the updated main NFRP World build: blueprints, frame/materials, mechanisms, human donors and construction/service bills. See [puppetry](puppetry.html#designer) for the interactive mockup.

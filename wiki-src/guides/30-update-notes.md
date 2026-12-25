@@ -3,6 +3,30 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 757–768: ninja know their rank, boosts and Kai
+
+### New
+- **Jutsu window:** a search box, headings you can fold, and all five tabs always there. See [Jutsu window](windows.html#jutsu-window).
+- **Ninja strengthen themselves before the fight,** from the moment they see an enemy. Yours do it with Auto combat on, enemies always. See [Boosts](stances-and-squads.html#boosts-before-the-fight).
+- **Water Walking** is a passive with an on/off button. See [Water Walking](the-academy.html#water-walking).
+- **Log report:** the mod writes a short report of its own errors, handy for a bug report. See [Reporting bugs](reporting-bugs.html#4-add-the-log-report).
+
+### Changed
+- **Ninja no longer learn nearly every technique by themselves.** They know what their rank and clan give them. In an existing save, ninja of other factions are cut back to their rank once, when the save loads. Your colonists keep everything. See [NPC ninja](training-points.html#npc-ninja).
+- **Class goes by rank** for ninja who aren't yours, so an enemy genin no longer has the saves and armour points of an S-class ninja.
+- **Ninja who join you** bring Training Points that fit their rank.
+- **Kai works by itself against every genjutsu,** also sleep and paralysis. See [Kai](genjutsu-schools.html#kai).
+- **Sleep** only works on D class, and a wound wakes the sleeper. Fewer ninja of other factions know Sleep and Glimpse of Fear.
+- Nicknames like "Many Hands" are for ninja who really studied many trees.
+- No ninja casts Antiseptic, Water Purify or Tree Climbing by itself in a fight, and enemies don't repeat a boost that still works.
+
+### Fixed
+- Ranged ninja under Auto combat stood still when the enemy was behind a wall, one step too far away, or while their longest technique recharged.
+- Ninja sometimes used techniques like Rage or Tree Climbing on an enemy, and the enemy got the boost.
+- **Clones** have the same face as their user with the facial animation mod. Evil Twin always has the body of its target. Clones that can't fight no longer cast techniques.
+- **Medieval Overhaul:** Saddilia timber keeps its own name and picture, and its tree gives the timber itself. Generated Saddilia logs in an existing save disappear when it loads.
+- Errors from World of Naruto's crow genjutsu on a target who has just died, and at the start about the Kedōin flesh clothes.
+
 ## Updates 755–756: fairer raids
 
 ### New

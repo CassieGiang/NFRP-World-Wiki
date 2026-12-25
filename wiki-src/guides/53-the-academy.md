@@ -28,6 +28,9 @@ The Academy tree is in the Ninjutsu tab and open to everyone:
 
 A student pays their TP price. From **genin** on they are **free**, and any TP a student paid for them comes back after graduating, with a message. They never count toward the [ninja build](builds.html).
 
+### Water Walking
+A passive: on as soon as it is known, free, and switched off and on with its button. The ninja walks on water as fast as on land and doesn't get wet. Deep water still can't be crossed.
+
 ## The graduation exam
 A child's first rank exam is the **academy graduation exam**:
 - from age **13**,

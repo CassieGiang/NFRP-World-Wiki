@@ -62,3 +62,5 @@ The first time a save loads with Training Points, each colony ninja gets a TP to
 
 ## NPC ninja
 Village and enemy ninja buy their techniques from a TP budget by rank: genin 150 to 450, chūnin 500 to 1,400, jōnin 1,500 to 2,900, ANBU 500 to 3,000, elite 1,500 to 3,500, and kage, the Ink Master, the Grand Venator and the daimyo 5,500 or more.
+
+They know what their rank and clan give them and learn nothing else by themselves, apart from the simplest basics. Their **class** follows the same numbers: genin D, chūnin C, jōnin B, village heads S. A ninja who joins you brings Training Points that fit their rank.

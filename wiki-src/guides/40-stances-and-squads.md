@@ -41,6 +41,15 @@ They also avoid wide techniques close to your own walls.
 
 If a technique comes to nothing, for example because the target walked out of sight, the ninja does something else for five seconds. **Vanguard** walks on for a moment after each technique, until it stands next to the enemy.
 
+## Boosts before the fight
+With [Auto combat](#auto-combat) on, a ninja strengthens itself as soon as it sees an enemy within 40 cells: armour, rage, chakra blades and so on. Enemy ninja do the same.
+
+- **Two at most** in about 40 seconds, the strongest first, and half of its chakra stays for attacks. Eyes and other techniques you switch on don't count.
+- **Shields, ready stances and short boosts** (under 20 seconds) wait until the enemy is within 18 cells.
+- **Last resorts** wait until the ninja is below half health with an enemy near: Last Stand, Hibernation, Rebirth Seal, Absolute Boundary, Hundred-fold Seal and Burst of Vigor.
+- **Never by themselves:** the Eight Gates, forbidden techniques, disguises, hiding techniques, One-art Focus and Tree Climbing.
+- **Curse seal and Seishingan:** enemies use them, your ninja only when you say so.
+
 ## Auto combat
 Draft everybody and watch: with **Auto combat** on, every drafted ninja fights with techniques, also those on the Default stance, and goes after enemies by itself. It is **off by default**. Turn it on in the menu of the **Stance** button or in the mod settings.
 

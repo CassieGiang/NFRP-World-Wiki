@@ -12,6 +12,11 @@ Six schools of illusion from the archive, all in the **Genjutsu** tab. Each scho
 
 Illusions only affect enemies unless they are meant to help.
 
+## Kai
+A ninja who knows Kai tries to break free every two seconds, against every genjutsu, also sleep and paralysis. A friend who knows it and stands right beside them tries too. World of Naruto's Kai and our Genjutsu Kai both count, and their higher levels work better.
+
+**Sleep** (Magen: Nemuri) only takes D class: genin, and people who are no ninja. A wound wakes the sleeper.
+
 ## Techniques
 - **Figment illusions**: Figment Perception, Ghost Sound, Haze, Decoy Image, Phantom Guardians, Illusory Wall, Thousand Weapons of Death, Illusory Pit, Shifting Paths.
 - **Glamour illusions**: Glamour Perception, False Hope, Chameleon, Frightful Presence, Displacement, Blinding Colour Surge, Battle Through Pain, Dark Veil, Illusory World.
