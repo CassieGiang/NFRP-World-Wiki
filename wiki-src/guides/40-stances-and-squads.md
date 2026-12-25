@@ -44,7 +44,8 @@ If a technique comes to nothing, for example because the target walked out of si
 ## Auto combat
 Draft everybody and watch: with **Auto combat** on, every drafted ninja fights with techniques, also those on the Default stance, and goes after enemies by itself. It is **off by default**. Turn it on in the menu of the **Stance** button or in the mod settings.
 
-- Default and Vanguard close in, or take range if they carry a gun or a bow. Barrage and Sealer go as far as their range. Support and Assassin stay with the others.
+- **On the Default stance** a ninja fights by what it knows. With mostly ranged techniques it keeps its distance, with mostly close ones it goes in, and one who only knows healing and support stays back and helps. The **Stance** button shows which one it is, for example "auto: Barrage". A stance you choose yourself always stays.
+- Default ninja with a gun or a bow take range. Vanguard closes in, or takes range with such a weapon. Barrage and Sealer go as far as their range. Support and Assassin stay with the others.
 - A ninja below 35% health, or one who knows no attack, stays where it is.
 
 **Which enemies they go after:**

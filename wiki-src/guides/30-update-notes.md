@@ -3,6 +3,21 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 755–756: fairer raids
+
+### New
+- **Ninja raid strength**, a mod setting from 25% to 200%. See [Ninja raids](factions.html#ninja-raids).
+
+### Changed
+- **Ninja raids are smaller:** a little over half as many ninja as before. Rivals and bounty hunters follow the same rule.
+- **Strong ninja only come in bigger raids**, first genin and chūnin, then jōnin, then ANBU. World of Naruto's villages follow this too.
+- **ANBU** are a little weaker on average. **Village leaders** are much stronger.
+- **Auto combat:** a ninja on the Default stance fights by the techniques it knows. See [Auto combat](stances-and-squads.html#auto-combat).
+
+### Fixed
+- Big raids from the minor villages, the Black Ink Syndicate and the Cult of Jashin never arrived. Now they come with the largest group they have.
+- [Beheading a village](reputation-duels-and-intel.html#beheading-a-village) weakens its normal raids too.
+
 ## Updates 751–754: techniques hit their target
 
 ### Changed

@@ -29,6 +29,16 @@ Ninja of each village are born into its clans (and some into none). World of Nar
 - The villages and the Syndicate start hostile to you and to each other. Goodwill can still be raised normally.
 - A **one-year truce** (60 days) blocks their raids on a new colony's home map, including raids from quests, other mods' raid events and Faction Territories incursions. An alert counts down; letters mark its start and end.
 
+## Ninja raids
+How big a raid is depends on your colony, as in the base game. Which ninja it brings depends on its size:
+
+- **Small raids** are mostly genin, with chūnin soon after. **Jōnin** join in bigger ones, and **ANBU** in the biggest.
+- **World of Naruto's villages** follow the same rules.
+- **Minor villages, the Black Ink Syndicate and the Cult of Jashin** have a largest group. However rich you are, they don't send more than that.
+- **A beheaded village** sends raids 40% weaker for a season. See [Beheading a village](reputation-duels-and-intel.html#beheading-a-village).
+
+Too hard or too easy? **Ninja raid strength** in the mod settings goes from 25% to 200%. It changes only hostile ninja factions, not friends who come to help.
+
 ## Ranked missions
 - The feudal houses, the Venator, and any village or the Syndicate at goodwill 25 or more offer **D to S rank missions** against a camp of a common enemy.
 - Rewards: the usual payment plus a bonus on success: a technique scroll and seals of the mission's rank, and sometimes a clan weapon at A or S rank.
