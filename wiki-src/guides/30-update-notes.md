@@ -3,6 +3,13 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Update 779: Flash Point and the Karinui thread arts
+
+### Fixed
+- **Flash Point, Fuel the Flame and Jumping Flames** no longer close the game when used.
+- The same crash is fixed in the Karinui arts **Sewing Durability, Thread of Connection, Energy Web, Ritual of the Stuffed Body, Unravel and Fireproof**.
+- **Readjustment** now does its work instead of only opening its menu again.
+
 ## Update 778: techniques without a target
 
 ### Fixed
