@@ -5,7 +5,8 @@ A RimWorld mod that brings the clans, bloodlines and techniques of the Naruto Fo
 
 New here? Read [Getting started](guides/getting-started.html), check the [recommended mods](guides/recommended-mods.html), learn about [mounts and flying](guides/mounts-and-flying.html), then browse the [technique trees](trees/index.html), the [creatures](creatures.html) and the [plants](plants.html).
 
-**Up to date with update 768 (25 December 2026).** New in the latest updates:
+**Up to date with update 776 (26 December 2026).** New in the latest updates:
+- [Dying instead of dead](guides/update-notes.html): Soul Rip and Final Silence give a doctor six hours to save the target
 - [A better Jutsu window](guides/windows.html#jutsu-window) with search and folding
 - [Boosts before the fight](guides/stances-and-squads.html#boosts-before-the-fight), and [Kai](guides/genjutsu-schools.html#kai) by itself against every genjutsu
 - [Ninja know what their rank gives them](guides/training-points.html#npc-ninja), no longer nearly every technique

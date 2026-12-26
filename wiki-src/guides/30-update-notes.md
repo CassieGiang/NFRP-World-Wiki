@@ -3,6 +3,16 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Updates 769–776: dying instead of dead
+
+### Changed
+- **Soul Rip and Final Silence leave the target dying instead of dead.** They go down and die after six hours without treatment. Any doctor or healing chakra can save them. This goes for your people and for enemies. Machines and clones still die at once.
+- **Saves:** a natural 1 always fails and a natural 20 always succeeds. See [Saves](saves-and-armour-points.html#saves).
+- **Bloodline samples** in labs, in tombs and among the Black Ink grafters are of real bloodlines only. Clans anybody can join, like Nara, Aburame and Inuzuka, no longer turn up there. See [Taking a bloodline](bloodlines.html#taking-a-bloodline).
+
+### Fixed
+- **The Ninja world window** was an empty blue box since update 765, and the tabs of the Breeding Market and Puppetry windows were missing. All three show again. Saves are not affected.
+
 ## Updates 757–768: ninja know their rank, boosts and Kai
 
 ### New

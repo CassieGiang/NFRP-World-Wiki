@@ -7,6 +7,7 @@ NFRP's Will and Fortitude saves and armour points, from the Player's Handbook: h
 When an enemy's technique puts a status, a mind effect or a stun on a pawn, the pawn rolls a save, as in the NFRP archive's techniques ("Will Save of 10 + 2 per Class Level"):
 
 - **The roll:** d20 + the pawn's save, against **10 + 2 per caster class level + the caster's Impeccable Will** (class level D 1, C 2, B 3, A 4, S 5). So a D-class caster needs 12, an S-class caster 20, more with Impeccable Will.
+- **Natural 1 and 20:** a 1 on the die always fails and a 20 always succeeds, whatever the numbers.
 - **Will:** genjutsu statuses and every mind effect a technique causes (fear, panic, berserk, charm). A pass **negates** it.
 - **Fortitude:** every other technique's harmful status (poisons, paralysis, bleeding statuses) and stuns. A pass **negates** it too, as the archive's techniques say ("Fortitude save or be paralysed").
 - **Saving again:** as in the handbook ("each round on its turn, the subject may attempt a new save to end the effect"), a pawn who failed rolls again every **6 seconds**, one NFRP round. A pass ends the effect early.

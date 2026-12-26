@@ -126,6 +126,7 @@ The operations are under **Health › Operations** of the patient, once **Bloodl
 - Only a **bloodline** can be taken, something a person is born with, like Airontoku, Hozuki or the Sharingan. A clan that people join, like Nara or Aburame, isn't in the blood.
 - **Extract bloodline tissue** from someone living who carries a bloodline (painful, a 15% chance of death, and the colony won't like it), or from their fresh corpse at the butcher table. The corpse is used up.
 - **Take bloodline eye**: for eye bloodlines (Sharingan, Byakugan, Ryuugan and others), remove the eye itself. The eye is lost for good, but the sample is rejected much less.
+- Samples found in labs, in tombs and with the Black Ink grafters are of real bloodlines too.
 - Success: B 40%, A 60%, S 80%, adjusted by Medicine skill. Samples rot after 4 days unless kept cold.
 - **Graft bloodline**: gives the eligible bloodline gene and its tree, capped at **B rank** (A rank when an S-rank Medical Specialist grafts living tissue).
 
