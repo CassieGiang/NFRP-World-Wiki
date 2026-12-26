@@ -3,6 +3,11 @@ What changed in recent updates, newest first.
 
 @@summary What changed in recent updates, newest first.
 
+## Update 778: techniques without a target
+
+### Fixed
+- **Lightweight, Heavyweight, Mystical Palm** and eight more of World of Naruto's techniques caused an error when they started without a target, for example from a shadow clone. Lightweight now goes to the caster in that case. The others do nothing.
+
 ## Updates 769–776: dying instead of dead
 
 ### Changed
